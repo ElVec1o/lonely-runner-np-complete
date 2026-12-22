@@ -1,6 +1,6 @@
 # Deciding loneliness is NP-complete
 
-Author: Vico Bonfioli (GitHub: ElVec1o). Version 1.0.1 (in preparation; version 1.0.0 was released 2026-12-22). Not peer reviewed.
+Author: Vico Bonfioli (GitHub: ElVec1o). Version 1.0.1 (version 1.0.0 was released 2026-12-22, DOI 10.5281/zenodo.25525018). Not peer reviewed.
 Licence: code Apache-2.0, paper and text CC-BY-4.0 (see `LICENSE.md`).
 
 ## Abstract
@@ -13,7 +13,10 @@ ML(V) >= delta? It shows that LONELY is in NP and is NP-complete for every fixed
 for thresholds shrinking like |V|^(-gamma), gamma < 1, that distinguishing ML(V) >= delta from ML(V) < delta' is
 NP-hard in a range of thresholds (so ML cannot be approximated within a factor below 5/3 unless P = NP), and, by a
 separate reduction from 3-SAT, that for every fixed rational c > 1 the question "is ML(V) >= c/(|V|+1)?" is
-NP-complete. All hardness is of the weak kind: the problem is solvable in time polynomial in |V|, max V and the
+NP-complete. Under SETH the classical O(n^2 max V) algorithm cannot be improved in its dependence on max V
+(for fixed c > 1); a good time is found in polynomial time for delta <= 1/(2n) (search version, with a TFNP
+statement under the conjecture); and a barrier proposition limits the clock method to c = 1 + Omega(1/log(bit length)).
+All hardness is of the weak kind: the problem is solvable in time polynomial in |V|, max V and the
 bit length of delta. Nothing here bears on the truth of the conjecture. The paper is in `paper/`.
 
 ## What is proved and what is not
@@ -43,7 +46,8 @@ Not formalised (paper proofs, reviewed by hand and tested by exact computation, 
 - Everything of complexity-theoretic nature: polynomial-time computability of the constructed sets, polynomial size and
   bit-length bounds, NP membership and NP-hardness as complexity-class statements, the corollaries (Turing reductions,
   coNP). No cost model is used in Lean; only the combinatorial equivalences are checked.
-- The gap and shrinking-threshold theorems and the single chain lemma on the wider window.
+- The gap and shrinking-threshold theorems, the single chain lemma on the wider window, Theorem F (fine-grained
+  optimality), the search and TFNP propositions and the barrier proposition.
 - For the section on thresholds c/(n+1): the choice of h and of the constants and the existence of the primes, the size
   requirements, the count |V|+1 = cM and the padding count, the theorem as a complexity statement, the corollary parts
   and the remark on covering systems (the dictionary itself is `RSys.regime_iff_dstar`). The 3-SAT passage in Lean takes
@@ -93,7 +97,7 @@ been machine-checked.
 ## Citation and version history
 
 - 1.0.0, 2026-12-22: archived release, https://doi.org/10.5281/zenodo.25525018.
-- 1.0.1: in preparation (adds `LonelyNPRegime.lean`, further exact checks, and the revised paper).
+- 1.0.1, 2026-12-22: adds `LonelyNPRegime.lean`, further exact checks, and the revised paper (fine-grained optimality, search version, barrier). Version DOI: see the Zenodo record linked from the concept DOI https://doi.org/10.5281/zenodo.25525017.
 
 Concept DOI for all versions: https://doi.org/10.5281/zenodo.25525017. See `CITATION.cff`.
 No priority claim is made.
