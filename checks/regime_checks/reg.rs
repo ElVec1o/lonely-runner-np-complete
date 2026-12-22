@@ -1,4 +1,4 @@
-// D052_regime_fable: exact checks for the "clock + reference + single speeds" reduction.
+// regime checks: exact checks for the "clock + reference + single speeds" reduction.
 // All arithmetic i128, every product checked (overflow aborts). Build: rustc -O -C overflow-checks=on reg.rs
 use std::env;
 type I = i128;

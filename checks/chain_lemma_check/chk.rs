@@ -1,4 +1,4 @@
-// D056 independent exact check of the "Chain, extended range" lemma. Exact rationals on i128 with checked ops.
+// chain lemma check independent exact check of the "Chain, extended range" lemma. Exact rationals on i128 with checked ops.
 use std::panic;
 
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]

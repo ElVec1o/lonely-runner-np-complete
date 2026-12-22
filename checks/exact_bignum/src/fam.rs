@@ -1,4 +1,4 @@
-// D053: two-parameter families { c_i*a + d_i*b }. For all coprime 1 <= a, b <= B (a != b, distinct positive speeds):
+// exact bignum decider: two-parameter families { c_i*a + d_i*b }. For all coprime 1 <= a, b <= B (a != b, distinct positive speeds):
 // exact ML (max over t = k/d, d <= 2*max speed), compared with 1/n.
 use std::env;
 fn gcd(a: u64, b: u64) -> u64 { if b == 0 { a } else { gcd(b, a % b) } }

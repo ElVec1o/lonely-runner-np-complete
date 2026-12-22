@@ -1,4 +1,4 @@
-// D053: exhaustive small-n spectrum table. For every n-subset V of [1,N] with gcd 1:
+// exact bignum decider: exhaustive small-n spectrum table. For every n-subset V of [1,N] with gcd 1:
 // ML(V) = max over t = k/d, d <= 2N (superset of the pair-sum denominators v_i+v_j, where the max is attained), exact integers.
 // Bins: ML = 1/(n+1); (1/(n+1), 11/(10n)]; (.., 5/(4n)]; (.., 3/(2n)]; (.., 2/n].  Also flags ML < 1/(n+1) (must be 0).
 use std::env;

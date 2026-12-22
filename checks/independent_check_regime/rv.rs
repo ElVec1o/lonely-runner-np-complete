@@ -1,4 +1,4 @@
-// D060 own exact decider + generators.  i128 with checked arithmetic everywhere, no floats.
+// independent regime check own exact decider + generators.  i128 with checked arithmetic everywhere, no floats.
 // ML(V) = max_t min_v ||t v||.  decide(V, p/q): is ML(V) >= p/q ?   (closed condition)
 use std::cmp::Ordering;
 use std::env;

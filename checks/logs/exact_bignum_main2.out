@@ -55,8 +55,8 @@ BATCH gap K=3 eps=21/2000 eps'=1/20 kappa=exact m=2 amax=3 instances=6 agree=6 d
 BATCH gap K=3 eps=21/2000 eps'=1/20 kappa=exact m=3 amax=2 instances=4 agree=4 disagree=0 yes=1 no=3
 == far-lower threshold results (non-vacuity), all gap results of this job:
 == CROSS
-CROSS red: distinct D050 instances replayed=120 all four answers equal=120 different=0
-CROSS gap: distinct D050 instances replayed=37 all answers equal=37 different=0 (far-lower threshold not compared because of the interval cap in 10 of them)
+CROSS red: distinct first decider instances replayed=120 all four answers equal=120 different=0
+CROSS gap: distinct first decider instances replayed=37 all answers equal=37 different=0 (far-lower threshold not compared because of the interval cap in 10 of them)
 == SCAN
 SCAN K=1 formula exact (depth 1..3) for f/1000 in [1000..1495] contiguous=true first failing f=Some(1500) (eps = f/1000 /(M(M+1)))
 SCAN K=2 formula exact (depth 1..3) for f/1000 in [1000..1595] contiguous=true first failing f=Some(1600) (eps = f/1000 /(M(M+1)))

@@ -1,4 +1,4 @@
-// D067 own exact test of the barrier proposition and corollary.
+// independent review checks own exact test of the barrier proposition and corollary.
 fn gcd(a:u128,b:u128)->u128{ if b==0 {a} else {gcd(b,a%b)} }
 fn phi(n:u128)->u128{ (1..=n).filter(|&k|gcd(k,n)==1).count() as u128 }
 struct Rng(u64);

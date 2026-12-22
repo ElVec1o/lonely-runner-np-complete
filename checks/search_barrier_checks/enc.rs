@@ -1,4 +1,4 @@
-// D067 own exact test of block-grouped encoding (Lemma block) end to end + size chain.
+// independent review checks own exact test of block-grouped encoding (Lemma block) end to end + size chain.
 use std::collections::BTreeSet;
 type U=u128;
 fn gcd(a:U,b:U)->U{ if b==0 {a} else {gcd(b,a%b)} }

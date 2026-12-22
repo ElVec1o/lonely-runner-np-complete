@@ -1,4 +1,4 @@
-// D067 own exact test of the dyadic search (Prop. search). i128 fractions with checked ops.
+// independent review checks own exact test of the dyadic search (Prop. search). i128 fractions with checked ops.
 use std::cmp::Ordering;
 #[derive(Clone,Copy,Debug,PartialEq,Eq)]
 struct F{n:i128,d:i128}

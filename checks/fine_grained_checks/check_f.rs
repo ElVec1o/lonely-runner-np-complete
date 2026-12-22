@@ -1,4 +1,4 @@
-// D066_theoremF_fable: exact checks for Theorem F (A), the dyadic search (B), the barrier proposition (C).
+// fine-grained checks: exact checks for Theorem F (A), the dyadic search (B), the barrier proposition (C).
 // Exact integer arithmetic only (u128/i128 with checked operations, a small bignum for the sums of
 // fractions in B). The only floating point is in the size table A2, which is labelled approximate.
 // Usage: check_f [seed]

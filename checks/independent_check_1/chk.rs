@@ -1,4 +1,4 @@
-// D051 own checker: exact decider, reduction generator, lemma grid tester, gap generator. i128, every op checked.
+// independent check 1 own checker: exact decider, reduction generator, lemma grid tester, gap generator. i128, every op checked.
 use std::env;
 fn cm(a:i128,b:i128)->i128{ a.checked_mul(b).expect("OVERFLOW mul") }
 fn ca(a:i128,b:i128)->i128{ a.checked_add(b).expect("OVERFLOW add") }

@@ -1,4 +1,4 @@
-// D050_np_fable: exact checks. i128 with checked arithmetic everywhere (overflow aborts).
+// first decider: exact checks. i128 with checked arithmetic everywhere (overflow aborts).
 // modes: lemma | selftest | red K p q strict tvar nosum pad a1 a2 ...
 use std::env;
 type I = i128;

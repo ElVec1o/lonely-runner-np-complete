@@ -1,4 +1,4 @@
-// D053: all n-subsets V of [1,N] with ML(V) < 1/n, by hitting-set search (exact integers, u128 masks, N <= 127).
+// exact bignum decider: all n-subsets V of [1,N] with ML(V) < 1/n, by hitting-set search (exact integers, u128 masks, N <= 127).
 // ML(V) < 1/n  iff  for every time t = k/d (d <= 2N, which contains every pair-sum denominator) some v in V has ||t v|| < 1/n,
 // i.e. V meets every mask_t = { v <= N : ||k v / d|| < 1/n }.  Branch on the unhit mask with fewest allowed elements;
 // after a branch element is explored it is forbidden in the later branches (each set is produced exactly once).

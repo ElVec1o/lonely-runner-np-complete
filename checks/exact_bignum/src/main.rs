@@ -1,4 +1,4 @@
-// D053_exact_fable: exact arbitrary-precision decider for LONELY on "block-structured" speed sets
+// exact bignum decider: exact arbitrary-precision decider for LONELY on "block-structured" speed sets
 //   V = B(L,k0) u B(c_1,k_1) u ... u B(c_m,k_m) u B(u,ku),  B(c,k) = { c*j*g^i : 1<=j<=K, 0<=i<=k },
 //   L = prod m_i (pairwise coprime, coprime to M), c_i = M*L/m_i, u = L + sum beta_i c_i.
 // What the decider uses (and nothing else):
@@ -250,7 +250,7 @@ fn selftest(count: usize, seed: u64, maxv: u128, kmax: u64) {
 fn units(mm: u32) -> Vec<u32> { (1..mm).filter(|a| a.gcd(&mm) == 1).collect() }
 fn inv_mod(a: u32, mm: u32) -> u32 { (1..mm).find(|j| (a * j) % mm == 1).unwrap() }
 
-/// predicted set of the Chain lemma (D050 Lemma chain2 / block2), over denominator d = M*q*lcm(1..K)*g^k
+/// predicted set of the Chain lemma (first decider Lemma chain2 / block2), over denominator d = M*q*lcm(1..K)*g^k
 fn predicted(kk: u32, g: &Z, depth: u32, p: &Z, q: &Z, swap: bool, exc: bool) -> Vec<(Z, Z)> {
     let mm = kk + 1; let l = lcm_upto(kk);
     let d = z(mm as i64) * q * &l * zpow(g, depth);
@@ -344,7 +344,7 @@ fn build(kk: u32, p: &Z, q: &Z, a: &[i64], tvar: bool) -> (Inst, String, bool) {
     (inst, info, ok)
 }
 
-/// D050 gap construction (PAPER_TEXT V). kappa_test = None -> exact kappa = 2K(K+1)(K+2) S!
+/// first decider gap construction (PAPER_TEXT V). kappa_test = None -> exact kappa = 2K(K+1)(K+2) S!
 fn build_gap(kk: u32, p: &Z, q: &Z, p2: &Z, q2: &Z, kappa_test: Option<Z>, a: &[i64]) -> (Inst, String, bool) {
     let m = a.len(); let mm = z(kk as i64 + 1); let g = z(kk as i64 + 2); let kz = z(kk as i64);
     let asum: i64 = a.iter().sum();
@@ -437,7 +437,7 @@ fn main() {
         "selftest" => selftest(args[2].parse().unwrap(), args[3].parse().unwrap(), args[4].parse().unwrap(), args.get(5).map_or(3, |x| x.parse().unwrap())),
         "chain" => chain(args[2].parse().unwrap(), args[3].parse().unwrap(), args[4].parse().unwrap()),
         "chainx" => {
-            // Extended Chain lemma (D053): depth k >= 1, 0 < eps < 2/(M(M+2)) (i.e. 1/(K+3) < delta < 1/(K+1)): formula exact, no exceptional points.
+            // Extended Chain lemma (exact bignum decider): depth k >= 1, 0 < eps < 2/(M(M+2)) (i.e. 1/(K+3) < delta < 1/(K+1)): formula exact, no exceptional points.
             // Control: at eps = 2/(M(M+2)) exactly (delta = 1/(K+3)) the formula must FAIL (points b/(M+2) survive every depth).
             let kmax: u32 = args[2].parse().unwrap(); let dmax: u32 = args[3].parse().unwrap();
             let (mut cases, mut fails, mut ctl, mut ctl_n) = (0, 0, 0, 0);
