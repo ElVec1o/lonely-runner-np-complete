@@ -1,0 +1,3 @@
+n=5 H=75: 1 values with reduced form s/(n s+0): s in [1]
+n=5 H=75: 14 values with reduced form s/(n s+1): s in [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+N1-sets 7452449 survivors 483

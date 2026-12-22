@@ -1,0 +1,141 @@
+--- C=2 M=64 mult=8 h=1031 00:45:28
+RESULT C=2 M=64 h=1031 K=2 Z=8 states(gcd(a,b)=1)=4124 a0modh_states=4 a0modh_surviving_own_family=0
+  own-family-only survivors: natural=16 UNNATURAL=16
+  all-family survivors:      natural=16 UNNATURAL(counterexamples to NS)=0
+  first killer (after own) of own-surviving unnatural states: b'=1:16
+  selfchecks vs direct: 4
+  NS HOLDS at these parameters
+--- C=2 M=64 mult=12 h=1543 00:45:28
+RESULT C=2 M=64 h=1543 K=2 Z=8 states(gcd(a,b)=1)=6172 a0modh_states=4 a0modh_surviving_own_family=0
+  own-family-only survivors: natural=16 UNNATURAL=16
+  all-family survivors:      natural=16 UNNATURAL(counterexamples to NS)=0
+  first killer (after own) of own-surviving unnatural states: b'=1:16
+  selfchecks vs direct: 6
+  NS HOLDS at these parameters
+--- C=2 M=64 mult=20 h=2579 00:45:28
+RESULT C=2 M=64 h=2579 K=2 Z=8 states(gcd(a,b)=1)=10316 a0modh_states=4 a0modh_surviving_own_family=0
+  own-family-only survivors: natural=16 UNNATURAL=16
+  all-family survivors:      natural=16 UNNATURAL(counterexamples to NS)=0
+  first killer (after own) of own-surviving unnatural states: b'=1:16
+  selfchecks vs direct: 10
+  NS HOLDS at these parameters
+--- C=2 M=64 mult=40 h=5147 00:45:28
+RESULT C=2 M=64 h=5147 K=2 Z=8 states(gcd(a,b)=1)=20588 a0modh_states=4 a0modh_surviving_own_family=0
+  own-family-only survivors: natural=16 UNNATURAL=16
+  all-family survivors:      natural=16 UNNATURAL(counterexamples to NS)=0
+  first killer (after own) of own-surviving unnatural states: b'=1:16
+  selfchecks vs direct: 20
+  NS HOLDS at these parameters
+--- C=3 M=64 mult=8 h=1543 00:45:28
+RESULT C=3 M=64 h=1543 K=2 Z=12 states(gcd(a,b)=1)=15430 a0modh_states=10 a0modh_surviving_own_family=0
+  own-family-only survivors: natural=38 UNNATURAL=82
+  all-family survivors:      natural=38 UNNATURAL(counterexamples to NS)=0
+  first killer (after own) of own-surviving unnatural states: b'=1:82
+  selfchecks vs direct: 15
+  NS HOLDS at these parameters
+--- C=3 M=64 mult=12 h=2309 00:45:28
+RESULT C=3 M=64 h=2309 K=2 Z=12 states(gcd(a,b)=1)=23090 a0modh_states=10 a0modh_surviving_own_family=0
+  own-family-only survivors: natural=38 UNNATURAL=82
+  all-family survivors:      natural=38 UNNATURAL(counterexamples to NS)=0
+  first killer (after own) of own-surviving unnatural states: b'=1:82
+  selfchecks vs direct: 22
+  NS HOLDS at these parameters
+--- C=3 M=64 mult=20 h=3847 00:45:28
+RESULT C=3 M=64 h=3847 K=2 Z=12 states(gcd(a,b)=1)=38470 a0modh_states=10 a0modh_surviving_own_family=0
+  own-family-only survivors: natural=38 UNNATURAL=82
+  all-family survivors:      natural=38 UNNATURAL(counterexamples to NS)=0
+  first killer (after own) of own-surviving unnatural states: b'=1:82
+  selfchecks vs direct: 37
+  NS HOLDS at these parameters
+--- C=3 M=64 mult=40 h=7681 00:45:28
+RESULT C=3 M=64 h=7681 K=2 Z=12 states(gcd(a,b)=1)=76810 a0modh_states=10 a0modh_surviving_own_family=0
+  own-family-only survivors: natural=38 UNNATURAL=82
+  all-family survivors:      natural=38 UNNATURAL(counterexamples to NS)=0
+  first killer (after own) of own-surviving unnatural states: b'=1:82
+  selfchecks vs direct: 75
+  NS HOLDS at these parameters
+--- C=4 M=64 mult=8 h=2053 00:45:28
+RESULT C=4 M=64 h=2053 K=2 Z=16 states(gcd(a,b)=1)=36954 a0modh_states=18 a0modh_surviving_own_family=0
+  own-family-only survivors: natural=64 UNNATURAL=224
+  all-family survivors:      natural=64 UNNATURAL(counterexamples to NS)=0
+  first killer (after own) of own-surviving unnatural states: b'=1:218 b'=2:4 b'=3:2
+  selfchecks vs direct: 37
+  NS HOLDS at these parameters
+--- C=4 M=64 mult=12 h=3079 00:45:28
+RESULT C=4 M=64 h=3079 K=2 Z=16 states(gcd(a,b)=1)=55422 a0modh_states=18 a0modh_surviving_own_family=0
+  own-family-only survivors: natural=64 UNNATURAL=224
+  all-family survivors:      natural=64 UNNATURAL(counterexamples to NS)=0
+  first killer (after own) of own-surviving unnatural states: b'=1:218 b'=2:4 b'=3:2
+  selfchecks vs direct: 54
+  NS HOLDS at these parameters
+--- C=4 M=64 mult=20 h=5147 00:45:28
+RESULT C=4 M=64 h=5147 K=2 Z=16 states(gcd(a,b)=1)=92646 a0modh_states=18 a0modh_surviving_own_family=0
+  own-family-only survivors: natural=64 UNNATURAL=224
+  all-family survivors:      natural=64 UNNATURAL(counterexamples to NS)=0
+  first killer (after own) of own-surviving unnatural states: b'=1:218 b'=2:4 b'=3:2
+  selfchecks vs direct: 91
+  NS HOLDS at these parameters
+--- C=4 M=64 mult=40 h=10243 00:45:28
+RESULT C=4 M=64 h=10243 K=2 Z=16 states(gcd(a,b)=1)=184374 a0modh_states=18 a0modh_surviving_own_family=0
+  own-family-only survivors: natural=64 UNNATURAL=224
+  all-family survivors:      natural=64 UNNATURAL(counterexamples to NS)=0
+  first killer (after own) of own-surviving unnatural states: b'=1:218 b'=2:4 b'=3:2
+  selfchecks vs direct: 183
+  NS HOLDS at these parameters
+--- C=5 M=64 mult=8 h=2579 00:45:29
+RESULT C=5 M=64 h=2579 K=2 Z=20 states(gcd(a,b)=1)=72212 a0modh_states=28 a0modh_surviving_own_family=0
+  own-family-only survivors: natural=102 UNNATURAL=458
+  all-family survivors:      natural=102 UNNATURAL(counterexamples to NS)=0
+  first killer (after own) of own-surviving unnatural states: b'=1:448 b'=2:8 b'=3:2
+  selfchecks vs direct: 71
+  NS HOLDS at these parameters
+--- C=5 M=64 mult=12 h=3847 00:45:29
+RESULT C=5 M=64 h=3847 K=2 Z=20 states(gcd(a,b)=1)=107716 a0modh_states=28 a0modh_surviving_own_family=0
+  own-family-only survivors: natural=102 UNNATURAL=458
+  all-family survivors:      natural=102 UNNATURAL(counterexamples to NS)=0
+  first killer (after own) of own-surviving unnatural states: b'=1:448 b'=2:8 b'=3:2
+  selfchecks vs direct: 106
+  NS HOLDS at these parameters
+--- C=5 M=64 mult=20 h=6421 00:45:29
+RESULT C=5 M=64 h=6421 K=2 Z=20 states(gcd(a,b)=1)=179788 a0modh_states=28 a0modh_surviving_own_family=0
+  own-family-only survivors: natural=102 UNNATURAL=458
+  all-family survivors:      natural=102 UNNATURAL(counterexamples to NS)=0
+  first killer (after own) of own-surviving unnatural states: b'=1:448 b'=2:8 b'=3:2
+  selfchecks vs direct: 177
+  NS HOLDS at these parameters
+--- C=5 M=64 mult=40 h=12809 00:45:29
+RESULT C=5 M=64 h=12809 K=2 Z=20 states(gcd(a,b)=1)=358652 a0modh_states=28 a0modh_surviving_own_family=0
+  own-family-only survivors: natural=102 UNNATURAL=458
+  all-family survivors:      natural=102 UNNATURAL(counterexamples to NS)=0
+  first killer (after own) of own-surviving unnatural states: b'=1:448 b'=2:8 b'=3:2
+  selfchecks vs direct: 355
+  NS HOLDS at these parameters
+--- C=6 M=64 mult=8 h=3079 00:45:30
+RESULT C=6 M=64 h=3079 K=2 Z=24 states(gcd(a,b)=1)=129318 a0modh_states=42 a0modh_surviving_own_family=0
+  own-family-only survivors: natural=148 UNNATURAL=860
+  all-family survivors:      natural=148 UNNATURAL(counterexamples to NS)=0
+  first killer (after own) of own-surviving unnatural states: b'=1:848 b'=2:8 b'=3:4
+  selfchecks vs direct: 127
+  NS HOLDS at these parameters
+--- C=6 M=64 mult=12 h=4621 00:45:31
+RESULT C=6 M=64 h=4621 K=2 Z=24 states(gcd(a,b)=1)=194082 a0modh_states=42 a0modh_surviving_own_family=0
+  own-family-only survivors: natural=148 UNNATURAL=860
+  all-family survivors:      natural=148 UNNATURAL(counterexamples to NS)=0
+  first killer (after own) of own-surviving unnatural states: b'=1:848 b'=2:8 b'=3:4
+  selfchecks vs direct: 192
+  NS HOLDS at these parameters
+--- C=6 M=64 mult=20 h=7681 00:45:31
+RESULT C=6 M=64 h=7681 K=2 Z=24 states(gcd(a,b)=1)=322602 a0modh_states=42 a0modh_surviving_own_family=0
+  own-family-only survivors: natural=148 UNNATURAL=860
+  all-family survivors:      natural=148 UNNATURAL(counterexamples to NS)=0
+  first killer (after own) of own-surviving unnatural states: b'=1:848 b'=2:8 b'=3:4
+  selfchecks vs direct: 319
+  NS HOLDS at these parameters
+--- C=6 M=64 mult=40 h=15361 00:45:32
+RESULT C=6 M=64 h=15361 K=2 Z=24 states(gcd(a,b)=1)=645162 a0modh_states=42 a0modh_surviving_own_family=0
+  own-family-only survivors: natural=148 UNNATURAL=860
+  all-family survivors:      natural=148 UNNATURAL(counterexamples to NS)=0
+  first killer (after own) of own-surviving unnatural states: b'=1:848 b'=2:8 b'=3:4
+  selfchecks vs direct: 637
+  NS HOLDS at these parameters
+DONE

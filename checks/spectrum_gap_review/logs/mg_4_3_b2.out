@@ -1,0 +1,1 @@
+MERGE n=4 j=3 entries in [-2,2] control_fewer_values=false: matrices(rank j, row-multisets up to sign)=655042 ; no u with box<= 12: 0 ; still none with box <= 40: 0 ; max box needed beyond r1: 0 ; examples []

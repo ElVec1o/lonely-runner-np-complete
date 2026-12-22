@@ -1,0 +1,1 @@
+n=3 H=100: primitive sets=135739, tight=1, below=0, denominator-lemma violations=0, smallest ML>1/(n+1) = 2/7 (2/(2n+1)=2/7) e.g. [1, 2, 6]; tight sets [[1, 2, 3]]

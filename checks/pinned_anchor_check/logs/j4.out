@@ -1,0 +1,39 @@
+self: 4000 random instances, deciders (plain and lifted) vs brute mismatches 0
+red ctrl=0 a_override=0: 256 formulas on 3 vars (sat 255, unsat 1), mismatches 0, max n 362, max speed 72450
+  mismatch mask=0 sat=true ge=true gt=true ge_gap=true
+  mismatch mask=1 sat=true ge=true gt=true ge_gap=true
+  mismatch mask=2 sat=true ge=true gt=true ge_gap=true
+red ctrl=1 a_override=0: 256 formulas on 3 vars (sat 255, unsat 1), mismatches 256, max n 361, max speed 67380
+red ctrl=2 a_override=0: 256 formulas on 3 vars (sat 255, unsat 1), mismatches 0, max n 362, max speed 72450
+tiny (brute-force ML, independent of the decider): 111 instances, mismatches 0
+red4 pad=0: 300 random 3-CNF on 4 vars (sat 296, unsat 4), mismatches 0, max n 417, max speed 891660
+red4 pad=40: 100 random 3-CNF on 4 vars (sat 99, unsat 1), mismatches 0, max n 457, max speed 939015
+anchor: a=4..150 tested=147 failures=0 control(eps=1/((a+1)q)) produced outside points in 147 of 147
+M | max over M<m<=M^2 of M U/(2phi) (num/den, at m) | max over M^2<m<=cap (num/den, at m) | cap
+4 | 2/1 at 6 | 4/3 at 21 | 64
+5 | 5/2 at 6 | 5/4 at 26 | 125
+6 | 3/2 at 8 | 6/5 at 44 | 216
+7 | 7/4 at 8 | 7/6 at 52 | 343
+8 | 2/1 at 10 | 6/5 at 66 | 512
+9 | 9/4 at 10 | 9/8 at 82 | 729
+10 | 5/2 at 12 | 25/22 at 138 | 1000
+11 | 11/4 at 12 | 55/48 at 130 | 1331
+12 | 2/1 at 14 | 9/8 at 160 | 1728
+13 | 13/6 at 14 | 39/32 at 170 | 2197
+14 | 7/3 at 18 | 7/6 at 270 | 2744
+15 | 5/2 at 18 | 9/8 at 300 | 3375
+16 | 8/3 at 18 | 10/9 at 285 | 4096
+17 | 17/6 at 18 | 119/108 at 324 | 4913
+18 | 9/4 at 20 | 9/8 at 345 | 5832
+19 | 19/8 at 20 | 133/120 at 366 | 6859
+20 | 5/2 at 24 | 10/9 at 504 | 8000
+21 | 21/8 at 24 | 35/32 at 672 | 9261
+22 | 11/4 at 24 | 11/10 at 558 | 10648
+23 | 23/8 at 24 | 161/144 at 540 | 12167
+24 | 3/1 at 30 | 10/9 at 756 | 13824
+25 | 25/8 at 30 | 10/9 at 651 | 15625
+26 | 13/4 at 30 | 13/12 at 756 | 17576
+27 | 27/8 at 30 | 9/8 at 840 | 19683
+28 | 7/2 at 30 | 10/9 at 882 | 21952
+29 | 29/8 at 30 | 319/288 at 1260 | 24389
+30 | 5/2 at 36 | 15/14 at 946 | 27000

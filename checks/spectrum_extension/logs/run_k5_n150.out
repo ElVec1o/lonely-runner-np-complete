@@ -1,0 +1,24 @@
+S1(T^3) distinct ML values with speeds <= 150: 2103
+control: planted 7/23 in S1T3 set? false (expected false unless genuinely a value)
+K=5 matrices=595333 distinct ML2 values=314
+ML2=1/4 count=633 inS1T3=true kravitz_ok=true ex=[(0, 1), (0, 2), (0, 3), (1, -5)]
+ML2=2/7 count=780 inS1T3=true kravitz_ok=true ex=[(0, 1), (0, 3), (0, 4), (1, -5)]
+ML2=3/10 count=278 inS1T3=true kravitz_ok=true ex=[(0, 1), (1, -5), (1, -4), (1, 0)]
+ML2=4/13 count=162 inS1T3=true kravitz_ok=true ex=[(0, 1), (1, -5), (1, -4), (2, -3)]
+ML2=5/16 count=166 inS1T3=true kravitz_ok=true ex=[(0, 1), (1, -5), (1, -4), (1, 3)]
+ML2=6/19 count=76 inS1T3=true kravitz_ok=true ex=[(0, 1), (1, -5), (1, -4), (2, 0)]
+ML2=7/22 count=48 inS1T3=true kravitz_ok=true ex=[(0, 1), (1, -5), (1, -4), (3, -3)]
+ML2=8/25 count=44 inS1T3=true kravitz_ok=true ex=[(0, 1), (1, -5), (1, -4), (2, 3)]
+ML2=9/28 count=36 inS1T3=true kravitz_ok=true ex=[(0, 1), (1, -5), (1, -4), (3, 0)]
+ML2=10/31 count=36 inS1T3=true kravitz_ok=true ex=[(0, 1), (1, -5), (1, -4), (4, -3)]
+ML2=11/34 count=24 inS1T3=true kravitz_ok=true ex=[(0, 1), (1, -5), (1, -4), (3, 3)]
+ML2=12/37 count=24 inS1T3=true kravitz_ok=true ex=[(0, 1), (1, -5), (1, -4), (4, 0)]
+ML2=13/40 count=24 inS1T3=true kravitz_ok=true ex=[(0, 1), (1, -5), (1, -4), (5, -3)]
+ML2=14/43 count=8 inS1T3=true kravitz_ok=true ex=[(0, 1), (1, -5), (1, -4), (4, 3)]
+ML2=15/46 count=20 inS1T3=true kravitz_ok=true ex=[(0, 1), (1, -5), (1, -4), (5, 0)]
+ML2=16/49 count=8 inS1T3=true kravitz_ok=true ex=[(1, -1), (2, -3), (3, -4), (4, 4)]
+ML2=17/52 count=4 inS1T3=true kravitz_ok=true ex=[(0, 1), (1, -5), (1, -4), (5, 3)]
+ML2=19/58 count=8 inS1T3=true kravitz_ok=true ex=[(1, -2), (2, -3), (3, -5), (4, 5)]
+ML2=20/61 count=8 inS1T3=true kravitz_ok=true ex=[(1, -2), (2, -3), (3, -5), (5, 4)]
+ML2=22/67 count=4 inS1T3=true kravitz_ok=true ex=[(1, -1), (3, -4), (4, -5), (5, 3)]
+values of S2(T^4)-box not found in S1(T^3)-box: 0

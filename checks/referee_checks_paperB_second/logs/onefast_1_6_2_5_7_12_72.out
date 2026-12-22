@@ -1,0 +1,6 @@
+ML([1, 6]) = Q { n: 3, d: 7 }; |Loc|=6
+x=2: max Psi = 1/3 (at t1=4/7), ML(V u {x}) = Q { n: 2, d: 7 }
+x=5: max Psi = 1/3 (at t1=4/7), ML(V u {x}) = Q { n: 2, d: 7 }
+x=7: max Psi = 3/8 (at t1=4/7), ML(V u {x}) = Q { n: 4, d: 13 }
+x=12: max Psi = 5/13 (at t1=4/7), ML(V u {x}) = Q { n: 1, d: 3 }
+x=72: max Psi = 31/73 (at t1=4/7), ML(V u {x}) = Q { n: 31, d: 73 }

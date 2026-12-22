@@ -1,0 +1,12 @@
+S1(T^3) distinct ML values with speeds <= 60: 471
+control: planted 7/23 in S1T3 set? false (expected false unless genuinely a value)
+K=3 matrices=17478 distinct ML2 values=57
+ML2=1/4 count=144 inS1T3=true kravitz_ok=true ex=[(0, 1), (0, 2), (0, 3), (1, -3)]
+ML2=2/7 count=86 inS1T3=true kravitz_ok=true ex=[(0, 1), (0, 3), (1, -3), (1, -2)]
+ML2=3/10 count=48 inS1T3=true kravitz_ok=true ex=[(0, 1), (1, -3), (1, -2), (1, 2)]
+ML2=4/13 count=12 inS1T3=true kravitz_ok=true ex=[(0, 1), (1, -3), (1, -2), (2, 1)]
+ML2=5/16 count=12 inS1T3=true kravitz_ok=true ex=[(0, 1), (1, -3), (1, -2), (3, 0)]
+ML2=6/19 count=4 inS1T3=true kravitz_ok=true ex=[(1, -3), (1, 1), (2, 1), (3, 2)]
+ML2=7/22 count=8 inS1T3=true kravitz_ok=true ex=[(0, 1), (1, -3), (1, -2), (3, 3)]
+ML2=8/25 count=4 inS1T3=true kravitz_ok=true ex=[(1, -2), (1, -1), (2, -3), (3, 3)]
+values of S2(T^4)-box not found in S1(T^3)-box: 0

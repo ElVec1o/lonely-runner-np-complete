@@ -1,0 +1,16 @@
+crit N=30 ctrl=0 yes=27 no=3 withq|w=18 maxclasses_per_speed=11 | mismatch: decider_vs_scan=0 ML>2/q=0 kill_not_periodic=0 count_formula=0 bound_violated=0
+gadget N=20 ctrl=0 covering=5 noncovering=15 skipped=4 | mismatch: killset_entries=0 decision(ML>=2/q <=> noncover)=0 gap_violation(covering but feasible at 2/q-1/4q^2)=0
+cover N=200 covering=69 | IE mismatches=0 | elim(correct) mismatches(squarefree)=0 count-based-variant mismatches=0 bound violations(live^2<2kR, prod<=R^live)=0 maxlive=5 maxIEnodes=3547 | CONTROLS: off-by-one rule wrong on 42 squarefree systems; correct rule applied to NON-squarefree wrong on 0 of 40
+w12 controls: [n] tight for n=2..12 OK; A_a (a=4..30) ML=2/q exactly and > 1/(a+1): violations=0
+w12 A_a u {a+1} tight for a in [6, 12, 18, 24, 30] (range 4..=30); ML below 1/(n+1) (would refute LRC) for []
+w12 tight <=> a = 0 mod 6 over range: true
+w12 single tightening speeds x<=4a (a<=24): [(6, [7]), (12, [13]), (18, [19]), (24, [25])]
+w12 a with no tightening x: [4, 5, 7, 8, 9, 10, 11, 13, 14, 15, 16, 17, 19, 20, 21, 22, 23]
+barrier N=200 ctrl=0 instances_with_sum<1=160 (others 40) | violations of ML>=1/M: 0
+nu | p_nu | R=sum(p_i-2)+10nu | R/(nu^2 ln nu) | sqrt(R/ln R)/nu | log2(a)/nu for r=(log2 n)^2*loglog n (g=1) | same with g=log2log2log2... (x loglog x) | same with g=loglog
+10 | 31 | 238 | 1.034 | 0.659 | 0.873 | 0.736 | 0.598
+100 | 547 | 25478 | 0.553 | 0.501 | 0.650 | 0.437 | 0.319
+1000 | 7927 | 3698838 | 0.535 | 0.495 | 0.631 | 0.374 | 0.243
+10000 | 104743 | 496350152 | 0.539 | 0.498 | 0.627 | 0.345 | 0.203
+100000 | 1299721 | 62262798440 | 0.541 | 0.501 | 0.625 | 0.326 | 0.177
+1000000 | 15485867 | 7472990453364 | 0.541 | 0.502 | 0.623 | 0.313 | 0.158

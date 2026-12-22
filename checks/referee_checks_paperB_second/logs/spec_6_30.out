@@ -1,0 +1,1 @@
+n=6 H=30: primitive sets=588559, tight=1, below=0, denominator-lemma violations=0, smallest ML>1/(n+1) = 5/33 (2/(2n+1)=2/13) e.g. [1, 5, 6, 11, 16, 17]; tight sets [[1, 2, 3, 4, 5, 6]]

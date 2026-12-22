@@ -1,0 +1,2 @@
+U_6: lines tested 1874 (p<=20, q<=150), pointwise mismatches 0
+  distinct ML values 26 ; offsets 1/x with non-unit numerator 0; x set == Prog(36,42) truncated: true (x max Some(906), count 25)

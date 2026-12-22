@@ -1,0 +1,36 @@
+CERT dY=17/40 dN=3/10 m=23 r=10 |P|=7 maxP=139
+ pairwise_coprime=true none_div_by_m=true m_prime=true
+ P1(strict)=true min margin ||pr/m||-dY = 9/920 (~0.009783)
+ P2: m*eta* (breakpoint method) = 31/1370 (~0.022628)
+ P2: m*eta* (interval method)   = 31/1370 (~0.022628)  (max live intervals 24)
+ methods agree = true
+ zeta_max(dN)=1/10 (~0.100000)   m*eta* < zeta_max: true
+ best K=2 (g=K+2=4) m>g: true
+ controls (must be worse / fail):
+TTEST dY=2/5 (~0.400000) dN=2/5 (~0.400000) m=11 r=3 P=[2, 13, 31] m*eta*=3/65 (~0.046154)
+ instances=1200 skipped_bigQ=0 yes_premise=495 COMPLETENESS_VIOL=0 | ML(V)>=dN cases=2099 SOUNDNESS_VIOL=0 (slack-used cases ML(A)<dN: 3) | base_no=585 | no_coprime_Q_found=0 Qs_tested=5505
+ controls on base_no cases: dropP flips(ML(V0)>=dN)=585 / 585; offset1 flips=47 / 585; dropLargestP flips=16 / 585; completeness fails with small Q (premise held)=193 / 495
+TTEST dY=3/8 (~0.375000) dN=3/8 (~0.375000) m=11 r=3 P=[2, 13, 31] m*eta*=15/248 (~0.060484)
+ instances=1200 skipped_bigQ=0 yes_premise=564 COMPLETENESS_VIOL=0 | ML(V)>=dN cases=2312 SOUNDNESS_VIOL=0 (slack-used cases ML(A)<dN: 44) | base_no=423 | no_coprime_Q_found=0 Qs_tested=5436
+ controls on base_no cases: dropP flips(ML(V0)>=dN)=423 / 423; offset1 flips=49 / 423; dropLargestP flips=22 / 423; completeness fails with small Q (premise held)=129 / 564
+TTEST dY=1/3 (~0.333333) dN=1/3 (~0.333333) m=23 r=10 P=[6, 29, 31, 47] m*eta*=7/141 (~0.049645)
+ instances=1200 skipped_bigQ=0 yes_premise=649 COMPLETENESS_VIOL=0 | ML(V)>=dN cases=2798 SOUNDNESS_VIOL=0 (slack-used cases ML(A)<dN: 11) | base_no=265 | no_coprime_Q_found=0 Qs_tested=5351
+ controls on base_no cases: dropP flips(ML(V0)>=dN)=265 / 265; offset1 flips=124 / 265; dropLargestP flips=36 / 265; completeness fails with small Q (premise held)=167 / 649
+TTEST dY=3/10 (~0.300000) dN=3/10 (~0.300000) m=19 r=9 P=[12, 31, 37, 41, 43] m*eta*=13/430 (~0.030233)
+ instances=1200 skipped_bigQ=0 yes_premise=839 COMPLETENESS_VIOL=0 | ML(V)>=dN cases=3382 SOUNDNESS_VIOL=0 (slack-used cases ML(A)<dN: 9) | base_no=262 | no_coprime_Q_found=0 Qs_tested=5161
+ controls on base_no cases: dropP flips(ML(V0)>=dN)=262 / 262; offset1 flips=49 / 262; dropLargestP flips=69 / 262; completeness fails with small Q (premise held)=266 / 839
+TTEST dY=1/4 (~0.250000) dN=1/4 (~0.250000) m=17 r=8 P=[12, 29, 31, 37, 41, 61] m*eta*=3/164 (~0.018293)
+ instances=1200 skipped_bigQ=0 yes_premise=982 COMPLETENESS_VIOL=0 | ML(V)>=dN cases=3989 SOUNDNESS_VIOL=0 (slack-used cases ML(A)<dN: 0) | base_no=96 | no_coprime_Q_found=0 Qs_tested=5018
+ controls on base_no cases: dropP flips(ML(V0)>=dN)=96 / 96; offset1 flips=21 / 96; dropLargestP flips=1 / 96; completeness fails with small Q (premise held)=393 / 982
+TTEST dY=1/5 (~0.200000) dN=1/5 (~0.200000) m=43 r=14 P=[60, 73, 79, 97, 103, 109, 113, 127, 131, 137, 139, 149, 167, 173, 179, 199, 211, 223, 229, 241] m*eta*=12/695 (~0.017266)
+ instances=600 skipped_bigQ=0 yes_premise=576 COMPLETENESS_VIOL=0 | ML(V)>=dN cases=2335 SOUNDNESS_VIOL=0 (slack-used cases ML(A)<dN: 0) | base_no=5 | no_coprime_Q_found=0 Qs_tested=2424
+ controls on base_no cases: dropP flips(ML(V0)>=dN)=5 / 5; offset1 flips=2 / 5; dropLargestP flips=1 / 5; completeness fails with small Q (premise held)=162 / 576
+TTEST dY=1/6 (~0.166667) dN=1/6 (~0.166667) m=37 r=12 P=[60, 61, 67, 73, 79, 97, 101, 103, 107, 109, 113, 127, 131, 137, 149, 181, 193, 199, 211, 223, 227, 229, 233, 239, 251, 257, 263, 269, 283, 307] m*eta*=5/762 (~0.006562)
+ instances=600 skipped_bigQ=0 yes_premise=598 COMPLETENESS_VIOL=0 | ML(V)>=dN cases=2392 SOUNDNESS_VIOL=0 (slack-used cases ML(A)<dN: 0) | base_no=0 | no_coprime_Q_found=0 Qs_tested=2402
+ controls on base_no cases: dropP flips(ML(V0)>=dN)=0 / 0; offset1 flips=0 / 0; dropLargestP flips=0 / 0; completeness fails with small Q (premise held)=93 / 598
+TTEST dY=17/40 (~0.425000) dN=3/10 (~0.300000) m=23 r=11 P=[24, 43, 47, 89, 137, 139] m*eta*=41/1370 (~0.029927)
+ instances=1200 skipped_bigQ=0 yes_premise=535 COMPLETENESS_VIOL=0 | ML(V)>=dN cases=3624 SOUNDNESS_VIOL=0 (slack-used cases ML(A)<dN: 23) | base_no=250 | no_coprime_Q_found=0 Qs_tested=5465
+ controls on base_no cases: dropP flips(ML(V0)>=dN)=250 / 250; offset1 flips=158 / 250; dropLargestP flips=24 / 250; completeness fails with small Q (premise held)=353 / 535
+TTEST dY=17/40 (~0.425000) dN=3/10 (~0.300000) m=23 r=10 P=[24, 31, 47, 61, 107, 137, 139] m*eta*=31/1370 (~0.022628)
+ instances=1200 skipped_bigQ=0 yes_premise=535 COMPLETENESS_VIOL=0 | ML(V)>=dN cases=3539 SOUNDNESS_VIOL=0 (slack-used cases ML(A)<dN: 5) | base_no=265 | no_coprime_Q_found=0 Qs_tested=5465
+ controls on base_no cases: dropP flips(ML(V0)>=dN)=265 / 265; offset1 flips=87 / 265; dropLargestP flips=7 / 265; completeness fails with small Q (premise held)=455 / 535

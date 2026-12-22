@@ -1,0 +1,4 @@
+== end-to-end coprime transfer tests
+P=[6, 29, 31, 47] pinned=true eta=7/3243
+P=[2, 13, 31] pinned=true eta=3/715
+P=[12, 29, 31, 37, 41, 61] pinned=true eta=3/2788

@@ -1,0 +1,2 @@
+P=[6, 29, 31, 47] pinned=true eta=7/3243
+capped_main=1 capped_ctrl1=1 instances=1 noncoprime_skipped=0 yes_premise=1 compl_viol=0 G_true=1 sound_viol=0 base_no(ML<del-m*eta)=0 ctrl_noP_flips=0 ctrl_e1_answer_differs=0 G_differs_from[ML(A)>=del]=0

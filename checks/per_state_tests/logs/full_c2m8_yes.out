@@ -1,0 +1,8 @@
+=== C=2 M=8 h=131 primes=[11, 13, 17] P=2431 Z=8 N=128 Lambda=2547688
+hypotheses: h prime >= 8CM: true ; h>=40CM: false ; M>=64: false ; N>=4C^2M: true ; p_i>Z: true
+offset-search failures (no admissible j in [1,q]) so far [yes]: 0
+direct witness t=a0/Lambda for x=2 (class 7): min_v ||tv|| = 318461/2547688  (>=1/M iff true) 
+YES (7 of 8 clauses; solvable)                             n=562    maxv=40444547     test ML>=1/M        -> FEASIBLE   expect FEASIBLE               nodes=93847 2ms
+YES above 1/M (1001/1000 * 1/M)                            n=562    maxv=40444547     test ML>=1.001/M    -> INFEASIBLE expect INFEASIBLE (ML=1/M)    nodes=1662319 92ms
+YES unary only (no clauses)                                n=516    maxv=40444547     test ML>=1/M        -> FEASIBLE   expect FEASIBLE               nodes=516 0ms
+CONTROL j=1 on all families, solvable                      n=643    maxv=40444547     test ML>=1/M        -> INFEASIBLE expect (control: may fail)    nodes=265 0ms

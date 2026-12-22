@@ -1,0 +1,4 @@
+random cross-check of decider1 vs decider2 and grid: 0 problems in 4000 trials
+CONTROL drop-diagonal on {5}: got 0/1 (true 1/2) -> detected wrong (good)
+CONTROL {1,2,3,4} != 1/4: ok
+SELFTEST PASS

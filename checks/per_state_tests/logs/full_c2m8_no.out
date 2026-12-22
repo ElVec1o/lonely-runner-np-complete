@@ -1,0 +1,14 @@
+=== C=2 M=8 h=131 primes=[11, 13, 17] P=2431 Z=8 N=128 Lambda=2547688
+hypotheses: h prime >= 8CM: true ; h>=40CM: false ; M>=64: false ; N>=4C^2M: true ; p_i>Z: true
+offset-search failures (no admissible j in [1,q]) so far [yes]: 0
+direct witness t=a0/Lambda for x=2 (class 7): min_v ||tv|| = 318461/2547688  (>=1/M iff true) 
+NO (8 of 8 clauses; unsolvable)                            n=567    maxv=40444547     test ML>=1/(CM)     -> INFEASIBLE expect INFEASIBLE             nodes=12828019 906ms
+CONTROL NO with j=1 everywhere                             n=655    maxv=40444547     test ML>=1/(CM)     -> INFEASIBLE expect INFEASIBLE (sound for any j) nodes=3961937 131ms
+CONTROL NO, no reference                                   n=468    maxv=40444547     test ML>=1/(CM)     -> INFEASIBLE expect FEASIBLE (must fail)   nodes=13891639 967ms
+CONTROL NO, reference family b'=1 only                     n=517    maxv=40444547     test ML>=1/(CM)     -> INFEASIBLE expect (control)              nodes=12828019 1042ms
+CONTROL NO, reference family b'=2 only                     n=517    maxv=40444547     test ML>=1/(CM)     -> INFEASIBLE expect (control)              nodes=13037233 1234ms
+CONTROL NO, reference family b'=3 only                     n=517    maxv=40444547     test ML>=1/(CM)     -> INFEASIBLE expect (control)              nodes=13453597 933ms
+CONTROL NO, natural pairs z1=1 only                        n=328    maxv=40444547     test ML>=1/(CM)     -> INFEASIBLE expect FEASIBLE? (control)    nodes=19078629 1489ms
+CONTROL NO minus one clause (solvable) at 1/(CM)           n=562    maxv=40444547     test ML>=1/(CM)     -> FEASIBLE   expect FEASIBLE               nodes=394570 12ms
+CONTROL NO, short clock N=32                               n=483    maxv=9872291      test ML>=1/(CM)     -> INFEASIBLE expect (control)              nodes=12828019 947ms
+offset-search failures (no admissible j in [1,q]) so far [all]: 0

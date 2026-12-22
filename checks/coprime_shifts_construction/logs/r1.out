@@ -1,0 +1,26 @@
+== controls: pairs and CMNS triples
+V=[1, 2] ML=1/3 MLforall_UB=1/3 (=0.333333) at s=(0,[0])/1 certified_LB=0.333008 cells=39 UB==ML:true
+V=[2, 3] ML=2/5 MLforall_UB=2/5 (=0.400000) at s=(0,[0])/1 certified_LB=0.399707 cells=71 UB==ML:true
+V=[1, 4] ML=2/5 MLforall_UB=2/5 (=0.400000) at s=(0,[0])/1 certified_LB=0.399609 cells=67 UB==ML:true
+V=[3, 5] ML=1/2 MLforall_UB=7/16 (=0.437500) at s=(0,[1])/2 certified_LB=0.437012 cells=111 UB==ML:false
+V=[1, 2, 3] ML=1/4 MLforall_UB=1/4 (=0.250000) at s=(0,[0, 0])/1 certified_LB=0.249512 cells=1853 UB==ML:true
+V=[1, 2, 5] ML=1/3 MLforall_UB=4097/14336 (=0.285784) at s=(0,[175, 1461])/2048 certified_LB=0.285296 cells=5925 UB==ML:false
+V=[1, 3, 4] ML=2/7 MLforall_UB=2/7 (=0.285714) at s=(0,[0, 0])/1 certified_LB=0.285296 cells=4621 UB==ML:true
+V=[1, 3, 5] ML=1/2 MLforall_UB=5/16 (=0.312500) at s=(0,[255, 937])/1024 certified_LB=0.312012 cells=3833 UB==ML:false
+== anchors
+V=[1, 4] ML=2/5 MLforall_UB=2/5 (=0.400000) at s=(0,[0])/1 certified_LB=0.399609 cells=67 UB==ML:true
+V=[1, 2, 6] ML=2/7 MLforall_UB=2/7 (=0.285714) at s=(0,[0, 0])/1 certified_LB=0.285296 cells=2213 UB==ML:true
+V=[1, 2, 3, 8] ML=2/9 MLforall_UB=2/9 (=0.222222) at s=(0,[0, 0, 0])/1 certified_LB=0.221788 cells=131993 UB==ML:true
+== universality (1,N,N+1) -> 1/3
+V=[1, 4, 5] ML=1/3 MLforall_UB=5/18 (=0.277778) at s=(0,[1, 1])/2 certified_LB=0.277344 cells=1765 UB==ML:false
+V=[1, 7, 8] ML=1/3 MLforall_UB=3/10 (=0.300000) at s=(0,[1, 1])/2 certified_LB=0.299544 cells=2565 UB==ML:false
+V=[1, 10, 11] ML=1/3 MLforall_UB=13/42 (=0.309524) at s=(0,[1, 1])/2 certified_LB=0.309059 cells=2685 UB==ML:false
+V=[1, 13, 14] ML=1/3 MLforall_UB=17/54 (=0.314815) at s=(0,[1, 1])/2 certified_LB=0.314323 cells=2949 UB==ML:false
+V=[1, 16, 17] ML=1/3 MLforall_UB=7/22 (=0.318182) at s=(0,[1, 1])/2 certified_LB=0.317708 cells=3013 UB==ML:false
+== universality (1,N,2N+1) -> 3/8 (relation (1,2,-1))
+V=[1, 3, 7] ML=1/2 MLforall_UB=5/16 (=0.312500) at s=(0,[1, 1])/2 certified_LB=0.312012 cells=1077 UB==ML:false
+V=[1, 4, 9] ML=2/5 MLforall_UB=9/26 (=0.346154) at s=(0,[1, 1])/2 certified_LB=0.345703 cells=7909 UB==ML:false
+V=[1, 5, 11] ML=1/2 MLforall_UB=11/32 (=0.343750) at s=(0,[49, 63])/64 certified_LB=0.343262 cells=4985 UB==ML:false
+V=[1, 7, 15] ML=1/2 MLforall_UB=11265/32768 (=0.343781) at s=(0,[2047, 1025])/2048 certified_LB=0.343292 cells=2245 UB==ML:false
+V=[1, 9, 19] ML=1/2 MLforall_UB=5/14 (=0.357143) at s=(0,[1, 1])/2 certified_LB=0.356655 cells=5645 UB==ML:false
+V=[1, 12, 25] ML=6/13 MLforall_UB=27/74 (=0.364865) at s=(0,[1, 1])/2 certified_LB=0.364370 cells=9325 UB==ML:false

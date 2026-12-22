@@ -1,0 +1,57 @@
+OK   ML[1, 2, 3, 4, 5]
+   got 1/6 expected 1/6
+OK   ML[1, 3, 4, 7]
+   got 1/5 expected 1/5
+OK   ML[7, 19]
+   got 1/2 expected 1/2
+OK   ML[3, 4, 7, 11]
+   got 2/9 expected 2/9
+OK   ML[1, 4, 6, 7, 10, 11, 12, 13, 16, 17, 19, 23]
+   got 1/9 expected 1/9
+OK   ML[1, 5, 6, 11, 16, 17]
+   got 5/33 expected 5/33
+OK   ML[1, 2, 3, 4, 5, 7, 12]
+   got 1/8 expected 1/8
+OK   ML[2, 3, 6]
+   got 1/3 expected 1/3
+OK   ML[5]
+   got 1/2 expected 1/2
+OK   ML[1, 2, 3, 8]
+   got 2/9 expected 2/9
+OK   ML[1, 2, 6]
+   got 2/7 expected 2/7
+OK   ML[1, 2, 3, 12]
+   got 3/13 expected 3/13
+OK   Kravitz n=3 s=1
+OK   Kravitz n=3 s=2
+OK   Kravitz n=3 s=3
+OK   Kravitz n=3 s=4
+OK   Kravitz n=3 s=5
+OK   Kravitz n=3 s=6
+OK   Kravitz n=4 s=1
+OK   Kravitz n=4 s=2
+OK   Kravitz n=4 s=3
+OK   Kravitz n=4 s=4
+OK   Kravitz n=4 s=5
+OK   Kravitz n=4 s=6
+OK   Kravitz n=5 s=1
+OK   Kravitz n=5 s=2
+OK   Kravitz n=5 s=3
+OK   Kravitz n=5 s=4
+OK   Kravitz n=5 s=5
+OK   Kravitz n=5 s=6
+OK   Kravitz n=6 s=1
+OK   Kravitz n=6 s=2
+OK   Kravitz n=6 s=3
+OK   Kravitz n=6 s=4
+OK   Kravitz n=6 s=5
+OK   Kravitz n=6 s=6
+OK   must-fail: truncated candidates give wrong ML([5])
+OK   D(T^2 in T^4)=0
+OK   D(<1,2> x T)=1/6
+OK   D(<1,2,3> x T)=1/4
+OK   D(<1,2,6> x T)=1/2-2/7=3/14
+   full D=1/12 kink-only=1/10
+OK   must-fail: kink-only vertex set differs from full D(U) (or equals; then report)
+OK   grid(q<=150) never below D(U) (hits equal: 200)
+SELFTEST PASS

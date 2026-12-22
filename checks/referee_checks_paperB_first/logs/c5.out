@@ -1,0 +1,2 @@
+census n=5 H=63: N1-sets 3106424 ; ML<=1/(n+1): 19 (tight 19, below 0)
+primitive tight listed (<=40 listed): [[1, 2, 3, 4, 5], [1, 3, 4, 5, 9]]

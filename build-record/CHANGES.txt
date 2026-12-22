@@ -24,3 +24,15 @@ Version 1.0.1 additions (the v1.0.0 records above and the v1.0.0 build-record fi
    lean/CheckAxioms.lean    : now also imports LonelyNPRegime and prints axioms for 13 theorems of that file.
    scripts/check_lean.sh    : compiles LonelyNPRegime between LonelyNPSharp and CheckAxioms.
 6. build-record/v1.0.1/ : records of the clean check of 1.0.1 (raw lean, four modules in sequence).
+
+Version 1.2.0 (the v1.0.0 and v1.0.1 records above are kept unchanged):
+
+5. The Lean sources moved to lean/LRSpectrumFull/ (37 files, library LRSpectrumFull, one file per module). All 37 files are
+   byte-identical copies of the files of the development tree (programme/lean-mathlib/LRSpectrumFull); no import line was changed.
+   The three files of 1.0.0/1.0.1 (LonelyNP, LonelyNPSharp, LonelyNPRegime) are therefore the development files; compared with the
+   copies of 1.0.1 only the import lines differ (LonelyRunnerNP.* became LRSpectrumFull.*).
+   lean/LonelyRunnerNP/ and lean/LonelyRunnerNP.lean were removed; lean/LRSpectrumFull.lean (root module importing all 37 files),
+   lean/lakefile.toml (library LRSpectrumFull), lean/CheckAxioms.lean (import lines only) and scripts/check_lean.sh were adapted.
+   lean/lean-toolchain and lean/lake-manifest.json are unchanged.
+   Not rebuilt for this record: the Lean files of the 1.2.0 tree were built module by module in the development project
+   (see PROVENANCE.md); the archive layout was checked by reading the import lines only.

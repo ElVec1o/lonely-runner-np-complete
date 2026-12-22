@@ -1,0 +1,27 @@
+CERT dY=1/10 dN=1/10 m=11 r=2 |P|=697 maxP=10091
+ pairwise_coprime=true none_div_by_m=true m_prime=true
+ P1(strict)=true min margin ||pr/m||-dY = 9/110 (~0.081818)
+ P2: m*eta* (breakpoint method) = 99/100910 (~0.000981)
+ P2: m*eta* (interval method)   = 99/100910 (~0.000981)  (max live intervals 5196)
+ methods agree = true
+ zeta_max(dN)=1/110 (~0.009091)   m*eta* < zeta_max: true
+ best K=8 (g=K+2=10) m>g: true
+ controls (must be worse / fail):
+  drop largest (10091): m*eta* = 12599/25200 (~0.499960)
+  drop smallest/E (2520): m*eta* = 1/2 (~0.500000)
+  wrong r=0: P1 holds = false
+CERT dY=17/40 dN=3/10 m=23 r=11 |P|=6 maxP=139
+ pairwise_coprime=true none_div_by_m=true m_prime=true
+ P1(strict)=true min margin ||pr/m||-dY = 9/920 (~0.009783)
+ P2: m*eta* (breakpoint method) = 41/1370 (~0.029927)
+ P2: m*eta* (interval method)   = 41/1370 (~0.029927)  (max live intervals 26)
+ methods agree = true
+ zeta_max(dN)=1/10 (~0.100000)   m*eta* < zeta_max: true
+ best K=2 (g=K+2=4) m>g: true
+ controls (must be worse / fail):
+  drop largest (139): m*eta* = 141/890 (~0.158427)
+  drop smallest/E (24): m*eta* = 1/2 (~0.500000)
+  wrong r=0: P1 holds = false
+  wrong r=m-1... P1 holds (r=1) = false
+LIFTM exhaustive: instances=20000 violations=0
+ controls (fail counts / trials): drop a difference-prime from Q: 2121/18426; m|Q: 20000/20000; two base elems divisible by m: 20000/20000; offset a prime of P: 20000/20000; P elem divisible by m: 7852/20000

@@ -1,0 +1,6 @@
+ns C=2 M=64 K=2 Z=4C lam=4 h=521 states=2084 surv=16 nonnatural=0 critMismatch=0 maxbz=4 surv_bz<=2C=16 surv_bz>2C=0
+ns C=2 M=64 K=2 Z=4C lam=10 h=1283 states=5132 surv=16 nonnatural=0 critMismatch=0 maxbz=4 surv_bz<=2C=16 surv_bz>2C=0
+ns C=3 M=64 K=2 Z=4C lam=4 h=769 states=7690 surv=38 nonnatural=0 critMismatch=0 maxbz=6 surv_bz<=2C=38 surv_bz>2C=0
+ns C=3 M=64 K=2 Z=4C lam=10 h=1931 states=19310 surv=38 nonnatural=0 critMismatch=0 maxbz=6 surv_bz<=2C=38 surv_bz>2C=0
+ns C=4 M=64 K=2 Z=4C lam=4 h=1031 states=18558 surv=64 nonnatural=0 critMismatch=0 maxbz=8 surv_bz<=2C=64 surv_bz>2C=0
+ns C=4 M=64 K=2 Z=4C lam=10 h=2579 states=46422 surv=64 nonnatural=0 critMismatch=0 maxbz=8 surv_bz<=2C=64 surv_bz>2C=0

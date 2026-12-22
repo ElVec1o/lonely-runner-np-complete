@@ -1,0 +1,38 @@
+== K=2, entries in [-3,3], mu for D<=12
+CONTROL mu_inf(Z^2)=1/2 (expect 1/2); mu_inf(D2 checkerboard)=1/1 (expect 1); integer-grid-only mu_inf(Z^2)=0/1 (control MUST differ from 1/2)
+CONTROL rows_ok with T=2 on G=[[2,0],[1,3]]: false (expect false)
+c=2 G=[[2, 1], [-3, 0]] D=3 rho=3 T=18 mu_inf=3/2 mu_Z=1/14 mu_inf/T=3/36 mu_inf/(T+rho)=3/42 cands=601
+c=2 G=[[-2, -3], [1, 0]] D=3 rho=5 T=30 mu_inf=1/1 mu_Z=1/31 mu_inf/T=1/30 mu_inf/(T+rho)=1/35 cands=1142
+c=2 G=[[-3, -2], [-3, 2]] D=12 rho=5 T=120 mu_inf=5/2 mu_Z=1/50 mu_inf/T=5/240 mu_inf/(T+rho)=5/250 cands=24205
+c=2 G=[[3, -3], [0, -1]] D=3 rho=6 T=36 mu_inf=3/2 mu_Z=1/28 mu_inf/T=3/72 mu_inf/(T+rho)=3/84 cands=949
+c=2 G=[[-3, 1], [-1, 0]] D=1 rho=4 T=8 mu_inf=1/2 mu_Z=1/18 mu_inf/T=1/16 mu_inf/(T+rho)=1/24 cands=185
+c=2 G=[[-2, -3], [-2, 2]] D=10 rho=5 T=100 mu_inf=2/1 mu_Z=1/52 mu_inf/T=2/100 mu_inf/(T+rho)=2/105 cands=18459
+c=2 G=[[-2, 3], [-2, 2]] D=2 rho=5 T=20 mu_inf=1/1 mu_Z=1/24 mu_inf/T=1/20 mu_inf/(T+rho)=1/25 cands=897
+c=2 G=[[-1, 2], [-2, 1]] D=3 rho=3 T=18 mu_inf=1/1 mu_Z=1/21 mu_inf/T=1/18 mu_inf/(T+rho)=1/21 cands=3163
+c=2 G=[[2, 3], [3, 0]] D=9 rho=5 T=90 mu_inf=3/2 mu_Z=1/62 mu_inf/T=3/180 mu_inf/(T+rho)=3/190 cands=8830
+c=2 G=[[-1, -3], [-1, -1]] D=2 rho=4 T=16 mu_inf=1/1 mu_Z=1/20 mu_inf/T=1/16 mu_inf/(T+rho)=1/20 cands=1349
+c=2 G=[[-1, -1], [-1, 3]] D=4 rho=4 T=32 mu_inf=3/2 mu_Z=1/24 mu_inf/T=3/64 mu_inf/(T+rho)=3/72 cands=3747
+c=2 G=[[0, 1], [-1, 3]] D=1 rho=4 T=8 mu_inf=1/2 mu_Z=1/18 mu_inf/T=1/16 mu_inf/(T+rho)=1/24 cands=185
+c=2 done=200 mu_checked=192
+c=3 done=200 mu_checked=0
+stats lattice=400 ctrlT+1=371 kernel=400 ctrlsign=400 rows=400 cB==T=400 speeds=400 sandwich=400 ctrlouter=400 muinf_xcheck=192 musandwich=192 muZ==mu_inf/T=0
+TOTAL FAILS 0
+== K=3, entries in [-2,2], mu for D<=16
+CONTROL mu_inf(Z^2)=1/2 (expect 1/2); mu_inf(D2 checkerboard)=1/1 (expect 1); integer-grid-only mu_inf(Z^2)=0/1 (control MUST differ from 1/2)
+CONTROL rows_ok with T=2 on G=[[2,0],[1,3]]: false (expect false)
+c=2 G=[[1, -2], [0, -2]] D=2 rho=3 T=18 mu_inf=1/1 mu_Z=1/20 mu_inf/T=1/18 mu_inf/(T+rho)=1/21 cands=434
+c=2 G=[[0, -2], [1, 1]] D=2 rho=2 T=12 mu_inf=1/1 mu_Z=1/14 mu_inf/T=1/12 mu_inf/(T+rho)=1/14 cands=561
+c=2 G=[[1, 0], [1, 1]] D=1 rho=2 T=6 mu_inf=1/2 mu_Z=1/14 mu_inf/T=1/12 mu_inf/(T+rho)=1/16 cands=394
+c=2 G=[[1, 1], [-2, 2]] D=4 rho=4 T=48 mu_inf=1/1 mu_Z=1/50 mu_inf/T=1/48 mu_inf/(T+rho)=1/52 cands=4548
+c=2 G=[[-2, -1], [1, 2]] D=3 rho=3 T=27 mu_inf=1/1 mu_Z=1/30 mu_inf/T=1/27 mu_inf/(T+rho)=1/30 cands=3081
+c=2 G=[[-2, 2], [2, 0]] D=4 rho=4 T=48 mu_inf=1/1 mu_Z=1/50 mu_inf/T=1/48 mu_inf/(T+rho)=1/52 cands=2291
+c=2 G=[[-2, 1], [0, 1]] D=2 rho=3 T=18 mu_inf=1/1 mu_Z=1/21 mu_inf/T=1/18 mu_inf/(T+rho)=1/21 cands=781
+c=2 G=[[0, -2], [-1, 0]] D=2 rho=2 T=12 mu_inf=1/1 mu_Z=1/14 mu_inf/T=1/12 mu_inf/(T+rho)=1/14 cands=223
+c=2 G=[[2, 0], [-2, -1]] D=2 rho=3 T=18 mu_inf=1/1 mu_Z=1/20 mu_inf/T=1/18 mu_inf/(T+rho)=1/21 cands=438
+c=2 G=[[1, 2], [-1, 1]] D=3 rho=3 T=27 mu_inf=1/1 mu_Z=1/29 mu_inf/T=1/27 mu_inf/(T+rho)=1/30 cands=3209
+c=2 G=[[-2, 1], [0, 2]] D=4 rho=3 T=36 mu_inf=1/1 mu_Z=1/38 mu_inf/T=1/36 mu_inf/(T+rho)=1/39 cands=2189
+c=2 G=[[2, -2], [0, 2]] D=4 rho=4 T=48 mu_inf=1/1 mu_Z=1/50 mu_inf/T=1/48 mu_inf/(T+rho)=1/52 cands=2291
+c=2 done=150 mu_checked=150
+c=3 done=150 mu_checked=0
+stats lattice=300 ctrlT+1=260 kernel=300 ctrlsign=300 rows=300 cB==T=300 speeds=300 sandwich=300 ctrlouter=300 muinf_xcheck=150 musandwich=150 muZ==mu_inf/T=0
+TOTAL FAILS 0

@@ -1,0 +1,2 @@
+n=2 H=300 thr=2/5 : N1-sets 18281 ; survivors(ML<=thr) 3 ; tight 1 ; ML<1/(n+1): 0 ; min ML above 1/(n+1) = Some("2/5") attained by 2 sets, e.g. [[1, 4], [2, 3]]
+tight sets: [[1, 2]]

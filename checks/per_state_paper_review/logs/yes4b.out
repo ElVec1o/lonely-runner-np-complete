@@ -1,0 +1,8 @@
+yes C=4 M=64 h=10243 primes=[17, 19, 23] P=7429 Lambda=4870095808 N=1024 |nat|=40 |X|=52 families_without_offset=0 max j/q=0.059
+  speeds listed=37836 distinct=37259 (collisions=577)
+   tag 0 listed=1008 distinct=1008
+   tag 1 listed=34727 distinct=34727
+   tag 2 listed=21 distinct=11
+   tag 3 listed=2080 distinct=1513
+  YES-SIDE: violations of dist>=1/M = 0 ; min(M*dist) x1000 overall 1000 (clock 1000, ref 1005, V0 20210, VX 1585)
+  KILL TEST (theta=0): bad-class states tested=296920 (zero-class 43720 , exclusion-class 253200), not killed at level 1/(CM) = 0, (worst min-dist*CM over killed ones among all = 0.0015, must be <1)

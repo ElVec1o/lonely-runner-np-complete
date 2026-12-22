@@ -1,0 +1,4 @@
+cert C=6 M=64 h=3079 K=2: classes(b,z0<=4C,b!|z0)=194 (of which z0<=2C: 98); (class,rho) pairs killed by NO family: 0
+  smallest UNIVERSAL killing family b' (kills every rho of the class): histogram {1: 189, 2: 3, 3: 2}
+  classes with no universal killer (need different b' for different rho): 0
+  max over kills of (smallest killing c')*M/h = 31.969  (c' range is [1,M/2*...], i.e. c' up to 32.0*h/M)

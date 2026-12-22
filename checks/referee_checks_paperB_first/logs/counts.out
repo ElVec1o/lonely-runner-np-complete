@@ -1,0 +1,7 @@
+n=2 H=300 primitive n-subsets of [1,H]: 27397
+n=3 H=300 primitive n-subsets of [1,H]: 3717040
+n=4 H=150 primitive n-subsets of [1,H]: 18794451
+n=5 H=75 primitive n-subsets of [1,H]: 16767916
+n=6 H=52 primitive n-subsets of [1,H]: 20115725
+n=7 H=34 primitive n-subsets of [1,H]: 5359838
+n=8 H=24 primitive n-subsets of [1,H]: 734975

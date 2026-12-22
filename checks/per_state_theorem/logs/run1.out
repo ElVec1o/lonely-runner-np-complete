@@ -1,0 +1,122 @@
+=== 2 64 x8 2 8 full 02:14:27
+nsk C=2 M=64 h=1031 K=2 Z=8 mode=full |U|=1497 c'in[17,515] refstep-hypothesis(all b)=true
+RESULT states=4124 survivors=16 natural=16 counterexamples=0 max_bz1(natural)=4 step1_mismatches=0 => NS HOLDS
+=== 3 64 x8 2 12 full 02:14:27
+nsk C=3 M=64 h=1543 K=2 Z=12 mode=full |U|=3735 c'in[25,771] refstep-hypothesis(all b)=true
+RESULT states=15430 survivors=38 natural=38 counterexamples=0 max_bz1(natural)=6 step1_mismatches=0 => NS HOLDS
+=== 4 64 x8 2 16 full 02:14:27
+nsk C=4 M=64 h=2053 K=2 Z=16 mode=full |U|=6958 c'in[33,1026] refstep-hypothesis(all b)=true
+RESULT states=36954 survivors=64 natural=64 counterexamples=0 max_bz1(natural)=8 step1_mismatches=0 => NS HOLDS
+=== 5 64 x8 2 20 full 02:14:27
+nsk C=5 M=64 h=2579 K=2 Z=20 mode=full |U|=11241 c'in[41,1289] refstep-hypothesis(all b)=true
+RESULT states=72212 survivors=102 natural=102 counterexamples=0 max_bz1(natural)=10 step1_mismatches=0 => NS HOLDS
+=== 6 64 x8 2 24 full 02:14:27
+nsk C=6 M=64 h=3079 K=2 Z=24 mode=full |U|=16401 c'in[49,1539] refstep-hypothesis(all b)=true
+RESULT states=129318 survivors=148 natural=148 counterexamples=0 max_bz1(natural)=12 step1_mismatches=0 => NS HOLDS
+=== 2 64 x40 2 8 full 02:14:27
+nsk C=2 M=64 h=5147 K=2 Z=8 mode=full |U|=7479 c'in[81,2573] refstep-hypothesis(all b)=true
+RESULT states=20588 survivors=16 natural=16 counterexamples=0 max_bz1(natural)=4 step1_mismatches=0 => NS HOLDS
+=== 3 64 x40 2 12 full 02:14:27
+nsk C=3 M=64 h=7681 K=2 Z=12 mode=full |U|=18600 c'in[121,3840] refstep-hypothesis(all b)=true
+RESULT states=76810 survivors=38 natural=38 counterexamples=0 max_bz1(natural)=6 step1_mismatches=0 => NS HOLDS
+=== 4 64 x40 2 16 full 02:14:27
+nsk C=4 M=64 h=10243 K=2 Z=16 mode=full |U|=34727 c'in[161,5121] refstep-hypothesis(all b)=true
+RESULT states=184374 survivors=64 natural=64 counterexamples=0 max_bz1(natural)=8 step1_mismatches=0 => NS HOLDS
+=== 5 64 x40 2 20 full 02:14:27
+nsk C=5 M=64 h=12809 K=2 Z=20 mode=full |U|=55836 c'in[201,6404] refstep-hypothesis(all b)=true
+RESULT states=358652 survivors=102 natural=102 counterexamples=0 max_bz1(natural)=10 step1_mismatches=0 => NS HOLDS
+=== 4 64 x4 2 16 full 02:14:28
+nsk C=4 M=64 h=1031 K=2 Z=16 mode=full |U|=3493 c'in[17,515] refstep-hypothesis(all b)=true
+RESULT states=18558 survivors=64 natural=64 counterexamples=0 max_bz1(natural)=8 step1_mismatches=0 => NS HOLDS
+=== 6 64 x4 2 24 full 02:14:28
+nsk C=6 M=64 h=1543 K=2 Z=24 mode=full |U|=8217 c'in[25,771] refstep-hypothesis(all b)=true
+RESULT states=64806 survivors=148 natural=148 counterexamples=0 max_bz1(natural)=12 step1_mismatches=0 => NS HOLDS
+=== 4 8 x40 2 16 full 02:14:28
+nsk C=4 M=8 h=1283 K=2 Z=16 mode=full |U|=3367 c'in[161,641] refstep-hypothesis(all b)=true
+RESULT states=23094 survivors=64 natural=64 counterexamples=0 max_bz1(natural)=8 step1_mismatches=0 => NS HOLDS
+=== 8 8 x9 2 32 full 02:14:28
+nsk C=8 M=8 h=577 K=2 Z=32 mode=full |U|=3240 c'in[73,288] refstep-hypothesis(all b)=true
+RESULT states=41544 survivors=260 natural=260 counterexamples=0 max_bz1(natural)=18 step1_mismatches=0 => NS HOLDS
+=== 10 8 x9 2 40 full 02:14:28
+nsk C=10 M=8 h=727 K=2 Z=40 mode=full |U|=5187 c'in[91,363] refstep-hypothesis(all b)=true
+RESULT states=87240 survivors=408 natural=408 counterexamples=0 max_bz1(natural)=22 step1_mismatches=0 => NS HOLDS
+=== 12 8 x9 2 48 full 02:14:28
+nsk C=12 M=8 h=877 K=2 Z=48 mode=full |U|=7567 c'in[110,438] refstep-hypothesis(all b)=true
+RESULT states=150844 survivors=590 natural=590 counterexamples=0 max_bz1(natural)=27 step1_mismatches=0 => NS HOLDS
+=== 16 8 x9 2 64 full 02:14:28
+nsk C=16 M=8 h=1153 K=2 Z=64 mode=full |U|=13392 c'in[145,576] refstep-hypothesis(all b)=true
+RESULT states=355124 survivors=1036 natural=1036 counterexamples=0 max_bz1(natural)=36 step1_mismatches=0 => NS HOLDS
+=== 8 16 x12 2 32 full 02:14:28
+nsk C=8 M=16 h=1543 K=2 Z=32 mode=full |U|=10125 c'in[97,771] refstep-hypothesis(all b)=true
+RESULT states=111096 survivors=256 natural=256 counterexamples=0 max_bz1(natural)=16 step1_mismatches=0 => NS HOLDS
+=== 4 64 x8 2 16 old 02:14:29
+nsk C=4 M=64 h=2053 K=2 Z=16 mode=old |U|=6958 c'in[33,1026] refstep-hypothesis(all b)=true
+RESULT states=36954 survivors=64 natural=64 counterexamples=0 max_bz1(natural)=8 step1_mismatches=0 => NS HOLDS
+=== 6 64 x8 2 24 old 02:14:29
+nsk C=6 M=64 h=3079 K=2 Z=24 mode=old |U|=16401 c'in[49,1539] refstep-hypothesis(all b)=true
+RESULT states=129318 survivors=148 natural=148 counterexamples=0 max_bz1(natural)=12 step1_mismatches=0 => NS HOLDS
+=== 4 64 x8 5 16 full 02:14:29
+nsk C=4 M=64 h=2053 K=5 Z=16 mode=full |U|=6958 c'in[33,1026] refstep-hypothesis(all b)=false
+COUNTEREXAMPLE b=1 a=76 (a mod h=76, z1min=27, b*z1min=27)
+COUNTEREXAMPLE b=1 a=79 (a mod h=79, z1min=26, b*z1min=26)
+COUNTEREXAMPLE b=1 a=108 (a mod h=108, z1min=19, b*z1min=19)
+COUNTEREXAMPLE b=1 a=114 (a mod h=114, z1min=18, b*z1min=18)
+RESULT states=36954 survivors=204 natural=140 counterexamples=64 max_bz1(natural)=16 step1_mismatches=0 => NS FAILS
+=== 6 64 x8 5 24 full 02:14:29
+nsk C=6 M=64 h=3079 K=5 Z=24 mode=full |U|=16401 c'in[49,1539] refstep-hypothesis(all b)=false
+COUNTEREXAMPLE b=1 a=70 (a mod h=70, z1min=44, b*z1min=44)
+COUNTEREXAMPLE b=1 a=77 (a mod h=77, z1min=40, b*z1min=40)
+COUNTEREXAMPLE b=1 a=81 (a mod h=81, z1min=38, b*z1min=38)
+COUNTEREXAMPLE b=1 a=88 (a mod h=88, z1min=35, b*z1min=35)
+RESULT states=129318 survivors=456 natural=316 counterexamples=140 max_bz1(natural)=24 step1_mismatches=0 => NS FAILS
+=== 10 8 x9 5 40 full 02:14:29
+nsk C=10 M=8 h=727 K=5 Z=40 mode=full |U|=5187 c'in[91,363] refstep-hypothesis(all b)=false
+COUNTEREXAMPLE b=1 a=11 (a mod h=11, z1min=66, b*z1min=66)
+COUNTEREXAMPLE b=1 a=13 (a mod h=13, z1min=56, b*z1min=56)
+COUNTEREXAMPLE b=1 a=14 (a mod h=14, z1min=52, b*z1min=52)
+COUNTEREXAMPLE b=1 a=46 (a mod h=46, z1min=79, b*z1min=79)
+RESULT states=87240 survivors=1216 natural=884 counterexamples=332 max_bz1(natural)=40 step1_mismatches=0 => NS FAILS
+=== 4 64 x10 5 40 full 02:14:29
+nsk C=4 M=64 h=2579 K=5 Z=40 mode=full |U|=8743 c'in[41,1289] refstep-hypothesis(all b)=true
+RESULT states=46422 survivors=172 natural=172 counterexamples=0 max_bz1(natural)=20 step1_mismatches=0 => NS HOLDS
+=== 6 64 x10 5 60 full 02:14:29
+nsk C=6 M=64 h=3847 K=5 Z=60 mode=full |U|=20493 c'in[61,1923] refstep-hypothesis(all b)=true
+RESULT states=161574 survivors=398 natural=398 counterexamples=0 max_bz1(natural)=30 step1_mismatches=0 => NS HOLDS
+=== 4 64 x8 2 16 k0 02:14:30
+nsk C=4 M=64 h=2053 K=2 Z=16 mode=k0 |U|=994 c'in[33,1026] refstep-hypothesis(all b)=true
+COUNTEREXAMPLE b=2 a=3 (a mod h=3, z1min=684, b*z1min=1368)
+COUNTEREXAMPLE b=2 a=373 (a mod h=373, z1min=688, b*z1min=1376)
+COUNTEREXAMPLE b=2 a=587 (a mod h=587, z1min=682, b*z1min=1364)
+COUNTEREXAMPLE b=2 a=1579 (a mod h=1579, z1min=680, b*z1min=1360)
+RESULT states=36954 survivors=354 natural=64 counterexamples=290 max_bz1(natural)=8 step1_mismatches=0 => NS FAILS
+=== 6 64 x8 2 24 k0 02:14:30
+nsk C=6 M=64 h=3079 K=2 Z=24 mode=k0 |U|=1491 c'in[49,1539] refstep-hypothesis(all b)=true
+COUNTEREXAMPLE b=2 a=3 (a mod h=3, z1min=1026, b*z1min=2052)
+COUNTEREXAMPLE b=2 a=1231 (a mod h=1231, z1min=1028, b*z1min=2056)
+COUNTEREXAMPLE b=2 a=1759 (a mod h=1759, z1min=1024, b*z1min=2048)
+COUNTEREXAMPLE b=2 a=1811 (a mod h=1811, z1min=1032, b*z1min=2064)
+RESULT states=129318 survivors=1304 natural=148 counterexamples=1156 max_bz1(natural)=12 step1_mismatches=0 => NS FAILS
+=== 4 64 x8 2 16 cuttop 02:14:30
+nsk C=4 M=64 h=2053 K=2 Z=16 mode=cuttop |U|=3367 c'in[33,513] refstep-hypothesis(all b)=true
+COUNTEREXAMPLE b=1 a=2 (a mod h=2, z1min=1026, b*z1min=1026)
+COUNTEREXAMPLE b=1 a=3 (a mod h=3, z1min=684, b*z1min=684)
+COUNTEREXAMPLE b=1 a=82 (a mod h=82, z1min=676, b*z1min=676)
+COUNTEREXAMPLE b=1 a=137 (a mod h=137, z1min=1019, b*z1min=1019)
+RESULT states=36954 survivors=314 natural=64 counterexamples=250 max_bz1(natural)=8 step1_mismatches=0 => NS FAILS
+=== 6 64 x8 2 24 cuttop 02:14:30
+nsk C=6 M=64 h=3079 K=2 Z=24 mode=cuttop |U|=7931 c'in[49,769] refstep-hypothesis(all b)=true
+COUNTEREXAMPLE b=1 a=2 (a mod h=2, z1min=1539, b*z1min=1539)
+COUNTEREXAMPLE b=1 a=3 (a mod h=3, z1min=1026, b*z1min=1026)
+COUNTEREXAMPLE b=1 a=67 (a mod h=67, z1min=1011, b*z1min=1011)
+COUNTEREXAMPLE b=1 a=134 (a mod h=134, z1min=1034, b*z1min=1034)
+RESULT states=129318 survivors=696 natural=148 counterexamples=548 max_bz1(natural)=12 step1_mismatches=0 => NS FAILS
+=== 4 64 x8 2 16 kshort 02:14:30
+nsk C=4 M=64 h=2053 K=2 Z=16 mode=kshort |U|=5964 c'in[33,1026] refstep-hypothesis(all b)=true
+RESULT states=36954 survivors=64 natural=64 counterexamples=0 max_bz1(natural)=8 step1_mismatches=0 => NS HOLDS
+=== 6 64 x8 2 24 kshort 02:14:30
+nsk C=6 M=64 h=3079 K=2 Z=24 mode=kshort |U|=14910 c'in[49,1539] refstep-hypothesis(all b)=true
+RESULT states=129318 survivors=148 natural=148 counterexamples=0 max_bz1(natural)=12 step1_mismatches=0 => NS HOLDS
+=== 10 8 x9 2 40 kshort 02:14:31
+nsk C=10 M=8 h=727 K=2 Z=40 mode=kshort |U|=4914 c'in[91,363] refstep-hypothesis(all b)=true
+RESULT states=87240 survivors=408 natural=408 counterexamples=0 max_bz1(natural)=22 step1_mismatches=0 => NS HOLDS
+DONE 02:14:31

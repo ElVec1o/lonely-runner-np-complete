@@ -1,0 +1,14 @@
+x=5 ML(V+x)=2/11 maxPsi=2/11 equal
+x=6 ML(V+x)=1/5 maxPsi=1/5 equal
+x=8 ML(V+x)=1/5 maxPsi=1/5 equal
+x=9 ML(V+x)=1/5 maxPsi=1/5 equal
+x=10 ML(V+x)=2/11 maxPsi=2/11 equal
+x=11 ML(V+x)=1/5 maxPsi=1/5 equal
+x=12 ML(V+x)=1/5 maxPsi=1/5 equal
+x=13 ML(V+x)=1/5 maxPsi=1/5 equal
+x=14 ML(V+x)=1/5 maxPsi=1/5 equal
+x=20 ML(V+x)=4/21 maxPsi=4/21 equal
+x=98 ML(V+x)=1/5 maxPsi=1/5 equal
+x=99 ML(V+x)=1/5 maxPsi=1/5 equal
+x=100 ML(V+x)=20/101 maxPsi=20/101 equal
+law (c): 16000 cases, 0 failures; law (a) ML<=maxPsi: 68426 cases 0 failures

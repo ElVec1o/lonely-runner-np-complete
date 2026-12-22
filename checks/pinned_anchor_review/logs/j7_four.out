@@ -1,0 +1,8 @@
+== four good
+four a=386 ctrl=Good count=400 sat=307 unsat=93 ok=400 NOT-matching-theorem=0 overflow=0 max n=453
+== four wrongc
+four a=386 ctrl=WrongC count=100 sat=69 unsat=31 ok=69 NOT-matching-theorem=31 overflow=0 max n=429
+== four nopin
+four a=386 ctrl=NoPin count=40 sat=29 unsat=11 ok=0 NOT-matching-theorem=40 overflow=0 max n=424
+== four a=300 (below Q=385)
+four a=300 ctrl=Good count=200 sat=151 unsat=49 ok=200 NOT-matching-theorem=0 overflow=0 max n=341

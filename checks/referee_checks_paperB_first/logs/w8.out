@@ -1,0 +1,2 @@
+n=8 H=24 thr=2/17 : N1-sets 236018 ; survivors(ML<=thr) 8 ; tight 1 ; ML<1/(n+1): 0 ; min ML above 1/(n+1) = Some("2/17") attained by 7 sets, e.g. [[1, 2, 3, 4, 5, 6, 7, 16], [1, 2, 3, 4, 5, 7, 8, 12], [1, 2, 3, 4, 5, 7, 12, 16]]
+tight sets: [[1, 2, 3, 4, 5, 6, 7, 8]]

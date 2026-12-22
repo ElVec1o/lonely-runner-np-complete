@@ -1,0 +1,13 @@
+CONTROL drop (a_i+-a_j): answer changes on 218/300 (expect >0)
+CONTROL drop (2a_i): answer changes on 0/300 (expect >=0, informative)
+CONTROL hyp on 5/12 example (expect false): false
+CONTROL hyp on rows (1,0),(0,1),(1,1),(1,2) ML2=1/4 (expect true): true
+CONTROL triple-membership 7/23 (speeds<=60): false
+CONTROL triple-membership 5/12 (speeds<=60): true
+CONTROL triple-membership 3/14 (speeds<=60): false
+CONTROL triple-membership 1/3 (speeds<=60): true
+CONTROL triple-membership 100001/300000 (speeds<=60): false
+CONTROL wrong Kravitz s/(3s+2) rejected in 10/10 (expect 10)
+CONTROL wrong FS (2s+9)/(8s+30) rejected in 9/9 (expect 9)
+CONTROL Kravitz 3-speed dichotomy: triples<=60 with ML<1/3 not s/(3s+1): 0 (expect 0)
+INFO: 4-sets<=14 with 1/5<ML<1/4: 21

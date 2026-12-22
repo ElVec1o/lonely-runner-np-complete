@@ -1,0 +1,53 @@
+== 15 good
+  unsat mask=15 ML=1/16 lam=2/31 lam-1/q^2=61/961 n=23
+tiny a=15 ctrl=Good: instances=16 sat=15 unsat=1 NOT-matching-theorem=0
+== 15 nopin
+MISMATCH mask=0 sat=true sol=true ML=1/15 lam=2/31 d1=true true d2=true true n=18
+MISMATCH mask=1 sat=true sol=true ML=1/15 lam=2/31 d1=true true d2=true true n=19
+MISMATCH mask=2 sat=true sol=true ML=1/15 lam=2/31 d1=true true d2=true true n=19
+MISMATCH mask=3 sat=true sol=true ML=1/15 lam=2/31 d1=true true d2=true true n=20
+MISMATCH mask=4 sat=true sol=true ML=1/15 lam=2/31 d1=true true d2=true true n=19
+MISMATCH mask=5 sat=true sol=true ML=1/15 lam=2/31 d1=true true d2=true true n=20
+MISMATCH mask=6 sat=true sol=true ML=1/15 lam=2/31 d1=true true d2=true true n=20
+MISMATCH mask=7 sat=true sol=true ML=1/15 lam=2/31 d1=true true d2=true true n=21
+MISMATCH mask=8 sat=true sol=true ML=1/15 lam=2/31 d1=true true d2=true true n=19
+MISMATCH mask=9 sat=true sol=true ML=1/15 lam=2/31 d1=true true d2=true true n=20
+MISMATCH mask=10 sat=true sol=true ML=1/15 lam=2/31 d1=true true d2=true true n=20
+MISMATCH mask=11 sat=true sol=true ML=1/15 lam=2/31 d1=true true d2=true true n=21
+MISMATCH mask=12 sat=true sol=true ML=1/15 lam=2/31 d1=true true d2=true true n=20
+MISMATCH mask=13 sat=true sol=true ML=1/15 lam=2/31 d1=true true d2=true true n=21
+MISMATCH mask=14 sat=true sol=true ML=1/15 lam=2/31 d1=true true d2=true true n=21
+MISMATCH mask=15 sat=false sol=false ML=1/15 lam=2/31 d1=true true d2=true true n=22
+  unsat mask=15 ML=1/15 lam=2/31 lam-1/q^2=61/961 n=22
+tiny a=15 ctrl=NoPin: instances=16 sat=15 unsat=1 NOT-matching-theorem=16
+== 15 wrongc
+MISMATCH mask=15 sat=false sol=false ML=2/31 lam=2/31 d1=true true d2=true true n=23
+  unsat mask=15 ML=2/31 lam=2/31 lam-1/q^2=61/961 n=23
+tiny a=15 ctrl=WrongC: instances=16 sat=15 unsat=1 NOT-matching-theorem=1
+== 14 good
+MISMATCH mask=12 sat=true sol=true ML=15/218 lam=2/29 d1=false true d2=false true n=20
+MISMATCH mask=13 sat=true sol=true ML=5/73 lam=2/29 d1=false true d2=false true n=21
+MISMATCH mask=14 sat=true sol=true ML=15/218 lam=2/29 d1=false true d2=false true n=21
+  unsat mask=15 ML=1/15 lam=2/29 lam-1/q^2=57/841 n=22
+tiny a=14 ctrl=Good: instances=16 sat=15 unsat=1 NOT-matching-theorem=3
+== 21 good
+  unsat mask=15 ML=1/22 lam=2/43 lam-1/q^2=85/1849 n=29
+tiny a=21 ctrl=Good: instances=16 sat=15 unsat=1 NOT-matching-theorem=0
+== 10 good
+OVERFLOW/panic mask=0
+OVERFLOW/panic mask=1
+OVERFLOW/panic mask=2
+OVERFLOW/panic mask=3
+OVERFLOW/panic mask=4
+OVERFLOW/panic mask=5
+OVERFLOW/panic mask=6
+OVERFLOW/panic mask=7
+OVERFLOW/panic mask=8
+OVERFLOW/panic mask=9
+OVERFLOW/panic mask=10
+OVERFLOW/panic mask=11
+OVERFLOW/panic mask=12
+OVERFLOW/panic mask=13
+OVERFLOW/panic mask=14
+OVERFLOW/panic mask=15
+tiny a=10 ctrl=Good: instances=0 sat=0 unsat=0 NOT-matching-theorem=0

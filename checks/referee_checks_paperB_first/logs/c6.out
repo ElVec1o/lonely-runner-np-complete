@@ -1,0 +1,2 @@
+census n=6 H=63: N1-sets 28539440 ; ML<=1/(n+1): 10 (tight 10, below 0)
+primitive tight listed (<=40 listed): [[1, 2, 3, 4, 5, 6]]

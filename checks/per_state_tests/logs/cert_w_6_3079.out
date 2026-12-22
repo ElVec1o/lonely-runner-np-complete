@@ -1,0 +1,10 @@
+    EXC b=6 z0=2 universal killers b'=[2, 4, 5, 7, 8, 10, 11] (b'=1 does not kill all rho)
+    EXC b=6 z0=3 universal killers b'=[3, 5, 9] (b'=1 does not kill all rho)
+    EXC b=6 z0=10 universal killers b'=[2, 4, 5, 7, 8, 10, 11] (b'=1 does not kill all rho)
+    EXC b=6 z0=14 universal killers b'=[2, 3, 4, 5, 6, 10, 11] (b'=1 does not kill all rho)
+    EXC b=10 z0=5 universal killers b'=[3, 5, 7, 9, 11] (b'=1 does not kill all rho)
+cert C=6 M=64 h=3079 K=2: classes(b,z0<=4C,b!|z0)=194 (of which z0<=2C: 98); (class,rho) pairs killed by NO family: 0
+  smallest UNIVERSAL killing family b' (kills every rho of the class): histogram {1: 189, 2: 3, 3: 2}
+  classes with no universal killer (need different b' for different rho): 0
+  WORST (class,rho): minimal killing c' over ALL families is largest: b=2 z0=1 rho=1 family b'=5 c'=1536 = 0.4989 h  (= 31.927*h/M)
+  max over kills of (smallest killing c')*M/h = 31.969  (c' range is [1,M/2*...], i.e. c' up to 32.0*h/M)

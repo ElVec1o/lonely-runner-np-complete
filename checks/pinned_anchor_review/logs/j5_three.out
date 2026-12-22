@@ -1,0 +1,28 @@
+== 105 good pad0 D1x8
+three a=105 ctrl=Good pad=0: ok=256 NOT-matching-theorem=0 sat=255 unsat=1 n in [114,122] D1-cross-checked=2
+== 105 good pad13
+three a=105 ctrl=Good pad=13: ok=256 NOT-matching-theorem=0 sat=255 unsat=1 n in [127,135] D1-cross-checked=2
+== 105 nopin
+  mismatch mask=0 sat=true sol=true yes=true above=true nlo=true E=9 n=113
+  mismatch mask=1 sat=true sol=true yes=true above=true nlo=true E=10 n=114
+  mismatch mask=2 sat=true sol=true yes=true above=true nlo=true E=10 n=114
+  mismatch mask=3 sat=true sol=true yes=true above=true nlo=true E=11 n=115
+  mismatch mask=4 sat=true sol=true yes=true above=true nlo=true E=10 n=114
+three a=105 ctrl=NoPin pad=0: ok=0 NOT-matching-theorem=256 sat=255 unsat=1 n in [113,121] D1-cross-checked=2
+== 105 wrongc
+  mismatch mask=255 sat=false sol=false yes=true above=false nlo=true E=17 n=122
+three a=105 ctrl=WrongC pad=0: ok=255 NOT-matching-theorem=1 sat=255 unsat=1 n in [114,122] D1-cross-checked=2
+== 105 badpad5
+  mismatch mask=0 sat=true sol=true yes=false above=false nlo=true E=9 n=119
+  mismatch mask=1 sat=true sol=true yes=false above=false nlo=true E=10 n=120
+  mismatch mask=2 sat=true sol=true yes=false above=false nlo=true E=10 n=120
+  mismatch mask=3 sat=true sol=true yes=false above=false nlo=true E=11 n=121
+  mismatch mask=4 sat=true sol=true yes=false above=false nlo=true E=10 n=120
+three a=105 ctrl=BadPad pad=5: ok=1 NOT-matching-theorem=255 sat=255 unsat=1 n in [119,127] D1-cross-checked=2
+== 104 good
+  mismatch mask=252 sat=true sol=true yes=false above=false nlo=true E=15 n=119
+  mismatch mask=253 sat=true sol=true yes=false above=false nlo=true E=16 n=120
+  mismatch mask=254 sat=true sol=true yes=false above=false nlo=true E=16 n=120
+three a=104 ctrl=Good pad=0: ok=253 NOT-matching-theorem=3 sat=255 unsat=1 n in [113,121] D1-cross-checked=2
+== 98 good
+three a=98 ctrl=Good pad=0: ok=256 NOT-matching-theorem=0 sat=255 unsat=1 n in [107,115] D1-cross-checked=2

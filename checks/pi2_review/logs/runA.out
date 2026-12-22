@@ -1,0 +1,6 @@
+gamma=5/4 gamma'=7/5 M=26
+gamma=1/1 gamma'=11/10 M=31
+gamma=29/20 gamma'=149/100 M=109
+A1 identity checks: total 450 fails 0
+A2 graph->G checks: total 400 fails 0; mu=1/2:192 mu=1:161 mu=3/2:47
+A3 mu_inf formula vs fine grid (D=12): total 60 mismatches 0

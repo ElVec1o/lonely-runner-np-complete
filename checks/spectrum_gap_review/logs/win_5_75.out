@@ -1,0 +1,21 @@
+WINDOW n=5 H=75: primitive n-sets examined: 16767916
+  ML < 1/(n+1) (would violate LRC): 0  []
+  ML == 1/(n+1) (tight): 2
+  ML >= 1/n: 16767874
+  distinct ML values in (1/(n+1), 1/n): 14
+    2/11  count=6  first witness [1, 2, 3, 4, 10]
+    3/16  count=5  first witness [1, 2, 3, 4, 15]
+    4/21  count=5  first witness [1, 2, 3, 4, 20]
+    5/26  count=2  first witness [1, 2, 3, 4, 25]
+    6/31  count=4  first witness [1, 2, 3, 4, 30]
+    7/36  count=2  first witness [1, 2, 3, 4, 35]
+    8/41  count=2  first witness [1, 2, 3, 4, 40]
+    9/46  count=2  first witness [1, 2, 3, 4, 45]
+    10/51  count=2  first witness [1, 2, 3, 4, 50]
+    11/56  count=2  first witness [1, 2, 3, 4, 55]
+    12/61  count=2  first witness [1, 2, 3, 4, 60]
+    13/66  count=2  first witness [1, 2, 3, 4, 65]
+    14/71  count=2  first witness [1, 2, 3, 4, 70]
+    15/76  count=2  first witness [1, 2, 3, 4, 75]
+  smallest ML above 1/(n+1): 2/11 at [1, 2, 3, 4, 10]; 2/(2n+1) = 2/11
+  denominator lemma: sets with ML>1/(n+1) checked 16767914; violations of ML-1/(n+1)>=1/(2(n+1)maxV): 0; sets with no pair (i<=j) giving integrality+gap: 0

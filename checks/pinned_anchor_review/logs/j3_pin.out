@@ -1,0 +1,57 @@
+a=4 q=9 F(lam)=={pm2/q}:true above_empty:true eps_in_windows:true (nF=2) at_eps0_outside_intervals=2 ex=Some((2, 5)) brute:ML=2/9 eq_lambda=true argmax_is_pm2overq=true
+a=5 q=11 F(lam)=={pm2/q}:true above_empty:true eps_in_windows:true (nF=2) at_eps0_outside_intervals=2 ex=Some((5, 12)) brute:ML=2/11 eq_lambda=true argmax_is_pm2overq=true
+a=6 q=13 F(lam)=={pm2/q}:true above_empty:true eps_in_windows:true (nF=2) at_eps0_outside_intervals=4 ex=Some((2, 7)) brute:ML=2/13 eq_lambda=true argmax_is_pm2overq=true
+a=7 q=15 F(lam)=={pm2/q}:true above_empty:true eps_in_windows:true (nF=2) at_eps0_outside_intervals=4 ex=Some((3, 8)) brute:ML=2/15 eq_lambda=true argmax_is_pm2overq=true
+a=8 q=17 F(lam)=={pm2/q}:true above_empty:true eps_in_windows:true (nF=2) at_eps0_outside_intervals=4 ex=Some((2, 9)) brute:ML=2/17 eq_lambda=true argmax_is_pm2overq=true
+a=9 q=19 F(lam)=={pm2/q}:true above_empty:true eps_in_windows:true (nF=2) at_eps0_outside_intervals=4 ex=Some((3, 10)) brute:ML=2/19 eq_lambda=true argmax_is_pm2overq=true
+a=10 q=21 F(lam)=={pm2/q}:true above_empty:true eps_in_windows:true (nF=2) at_eps0_outside_intervals=8 ex=Some((2, 11)) brute:ML=2/21 eq_lambda=true argmax_is_pm2overq=true
+a=11 q=23 F(lam)=={pm2/q}:true above_empty:true eps_in_windows:true (nF=2) at_eps0_outside_intervals=4 ex=Some((5, 12)) brute:ML=2/23 eq_lambda=true argmax_is_pm2overq=true
+a=12 q=25 F(lam)=={pm2/q}:true above_empty:true eps_in_windows:true (nF=2) at_eps0_outside_intervals=10 ex=Some((2, 13)) brute:ML=2/25 eq_lambda=true argmax_is_pm2overq=true
+a=13 q=27 F(lam)=={pm2/q}:true above_empty:true eps_in_windows:true (nF=2) at_eps0_outside_intervals=6 ex=Some((3, 14)) brute:ML=2/27 eq_lambda=true argmax_is_pm2overq=true
+a=14 q=29 F(lam)=={pm2/q}:true above_empty:true eps_in_windows:true (nF=2) at_eps0_outside_intervals=6 ex=Some((2, 15)) brute:ML=2/29 eq_lambda=true argmax_is_pm2overq=true
+a=15 q=31 F(lam)=={pm2/q}:true above_empty:true eps_in_windows:true (nF=2) at_eps0_outside_intervals=8 ex=Some((3, 16)) brute:ML=2/31 eq_lambda=true argmax_is_pm2overq=true
+a=16 q=33 F(lam)=={pm2/q}:true above_empty:true eps_in_windows:true (nF=2) at_eps0_outside_intervals=14 ex=Some((2, 17)) brute:ML=2/33 eq_lambda=true argmax_is_pm2overq=true
+a=17 q=35 F(lam)=={pm2/q}:true above_empty:true eps_in_windows:true (nF=2) at_eps0_outside_intervals=6 ex=Some((5, 18)) brute:ML=2/35 eq_lambda=true argmax_is_pm2overq=true
+a=18 q=37 F(lam)=={pm2/q}:true above_empty:true eps_in_windows:true (nF=2) at_eps0_outside_intervals=16 ex=Some((2, 19)) brute:ML=2/37 eq_lambda=true argmax_is_pm2overq=true
+a=19 q=39 F(lam)=={pm2/q}:true above_empty:true eps_in_windows:true (nF=2) at_eps0_outside_intervals=8 ex=Some((3, 20)) brute:ML=2/39 eq_lambda=true argmax_is_pm2overq=true
+a=20 q=41 F(lam)=={pm2/q}:true above_empty:true eps_in_windows:true (nF=2) at_eps0_outside_intervals=10 ex=Some((2, 21)) brute:ML=2/41 eq_lambda=true argmax_is_pm2overq=true
+a=21 q=43 F(lam)=={pm2/q}:true above_empty:true eps_in_windows:true (nF=2) at_eps0_outside_intervals=10 ex=Some((3, 22)) brute:ML=2/43 eq_lambda=true argmax_is_pm2overq=true
+a=22 q=45 F(lam)=={pm2/q}:true above_empty:true eps_in_windows:true (nF=2) at_eps0_outside_intervals=20 ex=Some((2, 23)) brute:ML=2/45 eq_lambda=true argmax_is_pm2overq=true
+a=23 q=47 F(lam)=={pm2/q}:true above_empty:true eps_in_windows:true (nF=2) at_eps0_outside_intervals=8 ex=Some((5, 24)) brute:ML=2/47 eq_lambda=true argmax_is_pm2overq=true
+a=24 q=49 F(lam)=={pm2/q}:true above_empty:true eps_in_windows:true (nF=2) at_eps0_outside_intervals=18 ex=Some((2, 25)) brute:ML=2/49 eq_lambda=true argmax_is_pm2overq=true
+a=25 q=51 F(lam)=={pm2/q}:true above_empty:true eps_in_windows:true (nF=2) at_eps0_outside_intervals=12 ex=Some((3, 26)) brute:ML=2/51 eq_lambda=true argmax_is_pm2overq=true
+a=26 q=53 F(lam)=={pm2/q}:true above_empty:true eps_in_windows:true (nF=2) at_eps0_outside_intervals=16 ex=Some((2, 27)) brute:ML=2/53 eq_lambda=true argmax_is_pm2overq=true
+a=27 q=55 F(lam)=={pm2/q}:true above_empty:true eps_in_windows:true (nF=2) at_eps0_outside_intervals=12 ex=Some((3, 28)) brute:ML=2/55 eq_lambda=true argmax_is_pm2overq=true
+a=28 q=57 F(lam)=={pm2/q}:true above_empty:true eps_in_windows:true (nF=2) at_eps0_outside_intervals=26 ex=Some((2, 29)) brute:ML=2/57 eq_lambda=true argmax_is_pm2overq=true
+a=29 q=59 F(lam)=={pm2/q}:true above_empty:true eps_in_windows:true (nF=2) at_eps0_outside_intervals=8 ex=Some((7, 30)) brute:ML=2/59 eq_lambda=true argmax_is_pm2overq=true
+a=30 q=61 F(lam)=={pm2/q}:true above_empty:true eps_in_windows:true (nF=2) at_eps0_outside_intervals=28 ex=Some((2, 31)) brute:ML=2/61 eq_lambda=true argmax_is_pm2overq=true
+a=31 q=63 F(lam)=={pm2/q}:true above_empty:true eps_in_windows:true (nF=2) at_eps0_outside_intervals=16 ex=Some((3, 32)) brute:ML=2/63 eq_lambda=true argmax_is_pm2overq=true
+a=32 q=65 F(lam)=={pm2/q}:true above_empty:true eps_in_windows:true (nF=2) at_eps0_outside_intervals=18 ex=Some((2, 33)) brute:ML=2/65 eq_lambda=true argmax_is_pm2overq=true
+a=33 q=67 F(lam)=={pm2/q}:true above_empty:true eps_in_windows:true (nF=2) at_eps0_outside_intervals=16 ex=Some((3, 34)) brute:ML=2/67 eq_lambda=true argmax_is_pm2overq=true
+a=34 q=69 F(lam)=={pm2/q}:true above_empty:true eps_in_windows:true (nF=2) at_eps0_outside_intervals=22 ex=Some((2, 35)) brute:ML=2/69 eq_lambda=true argmax_is_pm2overq=true
+a=35 q=71 F(lam)=={pm2/q}:true above_empty:true eps_in_windows:true (nF=2) at_eps0_outside_intervals=12 ex=Some((5, 36)) brute:ML=2/71 eq_lambda=true argmax_is_pm2overq=true
+a=36 q=73 F(lam)=={pm2/q}:true above_empty:true eps_in_windows:true (nF=2) at_eps0_outside_intervals=34 ex=Some((2, 37)) brute:ML=2/73 eq_lambda=true argmax_is_pm2overq=true
+a=37 q=75 F(lam)=={pm2/q}:true above_empty:true eps_in_windows:true (nF=2) at_eps0_outside_intervals=18 ex=Some((3, 38)) brute:ML=2/75 eq_lambda=true argmax_is_pm2overq=true
+a=38 q=77 F(lam)=={pm2/q}:true above_empty:true eps_in_windows:true (nF=2) at_eps0_outside_intervals=22 ex=Some((2, 39)) brute:ML=2/77 eq_lambda=true argmax_is_pm2overq=true
+a=39 q=79 F(lam)=={pm2/q}:true above_empty:true eps_in_windows:true (nF=2) at_eps0_outside_intervals=16 ex=Some((3, 40)) brute:ML=2/79 eq_lambda=true argmax_is_pm2overq=true
+a=40 q=81 F(lam)=={pm2/q}:true above_empty:true eps_in_windows:true (nF=2) at_eps0_outside_intervals=38 ex=Some((2, 41)) brute:ML=2/81 eq_lambda=true argmax_is_pm2overq=true
+a=41 q=83 F(lam)=={pm2/q}:true above_empty:true eps_in_windows:true (nF=2) at_eps0_outside_intervals=12 ex=Some((5, 42)) brute:ML=2/83 eq_lambda=true argmax_is_pm2overq=true
+a=42 q=85 F(lam)=={pm2/q}:true above_empty:true eps_in_windows:true (nF=2) at_eps0_outside_intervals=40 ex=Some((2, 43)) brute:ML=2/85 eq_lambda=true argmax_is_pm2overq=true
+a=43 q=87 F(lam)=={pm2/q}:true above_empty:true eps_in_windows:true (nF=2) at_eps0_outside_intervals=20 ex=Some((3, 44)) brute:ML=2/87 eq_lambda=true argmax_is_pm2overq=true
+a=44 q=89 F(lam)=={pm2/q}:true above_empty:true eps_in_windows:true (nF=2) at_eps0_outside_intervals=22 ex=Some((2, 45)) brute:ML=2/89 eq_lambda=true argmax_is_pm2overq=true
+a=45 q=91 F(lam)=={pm2/q}:true above_empty:true eps_in_windows:true (nF=2) at_eps0_outside_intervals=22 ex=Some((3, 46)) brute:ML=2/91 eq_lambda=true argmax_is_pm2overq=true
+a=46 q=93 F(lam)=={pm2/q}:true above_empty:true eps_in_windows:true (nF=2) at_eps0_outside_intervals=44 ex=Some((2, 47)) brute:skipped
+a=47 q=95 F(lam)=={pm2/q}:true above_empty:true eps_in_windows:true (nF=2) at_eps0_outside_intervals=16 ex=Some((5, 48)) brute:skipped
+a=48 q=97 F(lam)=={pm2/q}:true above_empty:true eps_in_windows:true (nF=2) at_eps0_outside_intervals=40 ex=Some((2, 49)) brute:skipped
+a=49 q=99 F(lam)=={pm2/q}:true above_empty:true eps_in_windows:true (nF=2) at_eps0_outside_intervals=20 ex=Some((3, 50)) brute:skipped
+a=50 q=101 F(lam)=={pm2/q}:true above_empty:true eps_in_windows:true (nF=2) at_eps0_outside_intervals=30 ex=Some((2, 51)) brute:skipped
+a=51 q=103 F(lam)=={pm2/q}:true above_empty:true eps_in_windows:true (nF=2) at_eps0_outside_intervals=24 ex=Some((3, 52)) brute:skipped
+a=52 q=105 F(lam)=={pm2/q}:true above_empty:true eps_in_windows:true (nF=2) at_eps0_outside_intervals=50 ex=Some((2, 53)) brute:skipped
+a=53 q=107 F(lam)=={pm2/q}:true above_empty:true eps_in_windows:true (nF=2) at_eps0_outside_intervals=18 ex=Some((5, 54)) brute:skipped
+a=54 q=109 F(lam)=={pm2/q}:true above_empty:true eps_in_windows:true (nF=2) at_eps0_outside_intervals=38 ex=Some((2, 55)) brute:skipped
+a=55 q=111 F(lam)=={pm2/q}:true above_empty:true eps_in_windows:true (nF=2) at_eps0_outside_intervals=24 ex=Some((3, 56)) brute:skipped
+a=56 q=113 F(lam)=={pm2/q}:true above_empty:true eps_in_windows:true (nF=2) at_eps0_outside_intervals=34 ex=Some((2, 57)) brute:skipped
+a=57 q=115 F(lam)=={pm2/q}:true above_empty:true eps_in_windows:true (nF=2) at_eps0_outside_intervals=28 ex=Some((3, 58)) brute:skipped
+a=58 q=117 F(lam)=={pm2/q}:true above_empty:true eps_in_windows:true (nF=2) at_eps0_outside_intervals=56 ex=Some((2, 59)) brute:skipped
+a=59 q=119 F(lam)=={pm2/q}:true above_empty:true eps_in_windows:true (nF=2) at_eps0_outside_intervals=16 ex=Some((7, 60)) brute:skipped
+a=60 q=121 F(lam)=={pm2/q}:true above_empty:true eps_in_windows:true (nF=2) at_eps0_outside_intervals=58 ex=Some((2, 61)) brute:skipped

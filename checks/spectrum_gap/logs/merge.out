@@ -1,0 +1,9 @@
+merge_check n=3 h=9 trials=200000 failures=0
+merge_check n=4 h=9 trials=200000 failures=0
+merge_check n=5 h=9 trials=200000 failures=0
+merge_check n=6 h=9 trials=200000 failures=0
+merge_check n=8 h=9 trials=200000 failures=0
+merge_check n=12 h=9 trials=200000 failures=0
+# s2t4 h=2 H3=40 subtori(row-multisets)=1341 distinct D(U)=13 merge_fail=0 merge_line_above_1/4=0 |S1(T3) found|=245
+# D(U)	count	in_S1(T^3)[H3]	first_rows
+0/1	421	yes	[(0, 1), (0, 1), (0, 1), (1, -2)]

@@ -1,0 +1,9 @@
+=== C=2 M=64 h=5147 primes=[11, 13] P=143 Z=8 N=1024 Lambda=47105344
+hypotheses: h prime >= 8CM: true ; h>=40CM: true ; M>=64: true ; N>=4C^2M: true ; p_i>Z: true
+offset-search failures (no admissible j in [1,q]) so far [yes]: 0
+direct witness t=a0/Lambda for x=2 (class 3): min_v ||tv|| = 736021/47105344  (>=1/M iff true) 
+NO (all classes excluded; unsolvable)                      n=6243   maxv=752949483    test ML>=1/(CM)     -> INFEASIBLE expect INFEASIBLE             nodes=5482756309 385746ms
+CONTROL NO minus one clause (solvable) at 1/(CM)           n=6235   maxv=752949483    test ML>=1/(CM)     -> FEASIBLE   expect FEASIBLE               nodes=84003 1ms
+CONTROL NO, no unary exclusions                            n=6035   maxv=752949483    test ML>=1/(CM)     -> FEASIBLE   expect FEASIBLE (must fail)   nodes=364936 8ms
+CONTROL NO with j=1 everywhere                             n=6248   maxv=752949483    test ML>=1/(CM)     -> INFEASIBLE expect INFEASIBLE (sound for any j) nodes=5341002535 404392ms
+CONTROL NO, no reference                                   n=1256   maxv=752949483    test ML>=1/(CM)     -> FEASIBLE   expect (control)              nodes=48656 1ms

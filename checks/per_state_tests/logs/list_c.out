@@ -1,0 +1,57 @@
+--- C=24 M=8 mult=9 h=1733 K=2 01:58:58
+RESULT C=24 M=8 h=1733 K=2 Z=96 states(gcd(a,b)=1)=1206168 a0modh_states=696 a0modh_surviving_own_family=0
+  own-family-only survivors: natural=2562 UNNATURAL=72606
+  all-family survivors:      natural=2332 UNNATURAL(counterexamples to NS)=0
+  first killer (after own) of own-surviving unnatural states: b'=1:68902 b'=2:2300 b'=3:604 b'=4:316 b'=5:172 b'=6:70 b'=7:92 b'=8:34 b'=9:12 b'=10:22 b'=11:14 b'=12:16 b'=13:6 b'=14:4 b'=15:6 b'=16:4 b'=17:4 b'=18:4 b'=19:4 b'=20:2 b'=21:6 b'=22:8 b'=25:2 b'=26:2
+  STRUCTURE: survivors=2332 ; predicted set {b*z1min<=K*C} size=2320 ; survivors inside predicted=2320 ; max b*z1min over survivors=54 (K*C=48) ; exact equality survivors==predicted: false
+  selfchecks vs direct: 1243
+  NS HOLDS at these parameters
+--- C=32 M=8 mult=9 h=2309 K=2 01:59:00
+RESULT C=32 M=8 h=2309 K=2 Z=128 states(gcd(a,b)=1)=2835452 a0modh_states=1228 a0modh_surviving_own_family=0
+  own-family-only survivors: natural=4536 UNNATURAL=172296
+  all-family survivors:      natural=4124 UNNATURAL(counterexamples to NS)=0
+  first killer (after own) of own-surviving unnatural states: b'=1:163046 b'=2:5436 b'=3:1690 b'=4:758 b'=5:474 b'=6:198 b'=7:214 b'=8:90 b'=9:54 b'=10:36 b'=11:54 b'=12:24 b'=13:30 b'=14:24 b'=15:18 b'=16:20 b'=17:18 b'=18:6 b'=19:6 b'=20:10 b'=21:8 b'=22:8 b'=23:8 b'=24:4 b'=25:10 b'=26:14 b'=27:6 b'=28:6 b'=29:10 b'=30:6 b'=31:6 b'=32:2 b'=33:2
+  STRUCTURE: survivors=4124 ; predicted set {b*z1min<=K*C} size=4096 ; survivors inside predicted=4096 ; max b*z1min over survivors=72 (K*C=64) ; exact equality survivors==predicted: false
+  selfchecks vs direct: 2988
+  NS HOLDS at these parameters
+--- C=48 M=8 mult=9 h=3457 K=2 01:59:05
+RESULT C=48 M=8 h=3457 K=2 Z=192 states(gcd(a,b)=1)=9589718 a0modh_states=2774 a0modh_surviving_own_family=0
+  own-family-only survivors: natural=10184 UNNATURAL=589000
+  all-family survivors:      natural=9276 UNNATURAL(counterexamples to NS)=0
+  first killer (after own) of own-surviving unnatural states: b'=1:555742 b'=2:19222 b'=3:5838 b'=4:3062 b'=5:1456 b'=6:792 b'=7:722 b'=8:418 b'=9:230 b'=10:258 b'=11:152 b'=12:156 b'=13:134 b'=14:72 b'=15:60 b'=16:60 b'=17:62 b'=18:36 b'=19:54 b'=20:36 b'=21:50 b'=22:28 b'=23:32 b'=24:32 b'=25:22 b'=26:8 b'=27:12 b'=28:14 b'=29:12 b'=30:18 b'=31:26 b'=32:6 b'=33:10 b'=34:16 b'=35:8 b'=36:4 b'=37:14 b'=38:14 b'=39:12 b'=40:22 b'=41:8 b'=42:12 b'=43:14 b'=44:12 b'=45:8 b'=46:10 b'=48:2 b'=49:8 b'=50:4
+  STRUCTURE: survivors=9276 ; predicted set {b*z1min<=K*C} size=9248 ; survivors inside predicted=9248 ; max b*z1min over survivors=108 (K*C=96) ; exact equality survivors==predicted: false
+  selfchecks vs direct: 10054
+  NS HOLDS at these parameters
+--- C=64 M=8 mult=9 h=4621 K=2 01:59:33
+RESULT C=64 M=8 h=4621 K=2 Z=256 states(gcd(a,b)=1)=22910918 a0modh_states=4958 a0modh_surviving_own_family=0
+  own-family-only survivors: natural=18136 UNNATURAL=1409768
+  all-family survivors:      natural=16432 UNNATURAL(counterexamples to NS)=0
+  first killer (after own) of own-surviving unnatural states: b'=1:1327990 b'=2:46522 b'=3:14638 b'=4:7190 b'=5:3774 b'=6:2114 b'=7:1790 b'=8:1014 b'=9:658 b'=10:536 b'=11:428 b'=12:402 b'=13:300 b'=14:208 b'=15:208 b'=16:208 b'=17:156 b'=18:116 b'=19:90 b'=20:118 b'=21:74 b'=22:70 b'=23:66 b'=24:74 b'=25:48 b'=26:66 b'=27:56 b'=28:54 b'=29:44 b'=30:48 b'=31:40 b'=32:44 b'=33:34 b'=34:40 b'=35:18 b'=36:22 b'=37:18 b'=38:22 b'=39:26 b'=40:24 b'=41:18 b'=42:12 b'=43:20 b'=44:12 b'=45:22 b'=46:20 b'=47:18 b'=48:8 b'=49:34 b'=50:18 b'=51:18 b'=52:16 b'=53:24 b'=54:34 b'=55:8 b'=56:20 b'=57:18 b'=58:20 b'=59:10 b'=60:16 b'=61:20 b'=62:4 b'=63:10 b'=64:6 b'=65:4 b'=66:2 b'=67:6 b'=70:2
+  STRUCTURE: survivors=16432 ; predicted set {b*z1min<=K*C} size=16384 ; survivors inside predicted=16384 ; max b*z1min over survivors=144 (K*C=128) ; exact equality survivors==predicted: false
+  selfchecks vs direct: 24031
+  NS HOLDS at these parameters
+--- C=32 M=8 mult=12 h=3079 K=2 02:01:12
+RESULT C=32 M=8 h=3079 K=2 Z=128 states(gcd(a,b)=1)=3781012 a0modh_states=1228 a0modh_surviving_own_family=0
+  own-family-only survivors: natural=4096 UNNATURAL=153088
+  all-family survivors:      natural=4096 UNNATURAL(counterexamples to NS)=0
+  first killer (after own) of own-surviving unnatural states: b'=1:147320 b'=2:3466 b'=3:988 b'=4:448 b'=5:350 b'=6:92 b'=7:124 b'=8:66 b'=9:46 b'=10:26 b'=11:18 b'=12:10 b'=13:22 b'=14:12 b'=15:16 b'=16:16 b'=17:4 b'=18:4 b'=19:4 b'=20:4 b'=21:6 b'=22:8 b'=23:2 b'=25:2 b'=26:2 b'=27:4 b'=28:10 b'=29:4 b'=30:12 b'=31:2
+  STRUCTURE: survivors=4096 ; predicted set {b*z1min<=K*C} size=4096 ; survivors inside predicted=4096 ; max b*z1min over survivors=64 (K*C=64) ; exact equality survivors==predicted: true
+  selfchecks vs direct: 3866
+  NS HOLDS at these parameters
+--- C=32 M=16 mult=9 h=4621 K=2 02:01:20
+RESULT C=32 M=16 h=4621 K=2 Z=128 states(gcd(a,b)=1)=5674588 a0modh_states=1228 a0modh_surviving_own_family=0
+  own-family-only survivors: natural=4536 UNNATURAL=172296
+  all-family survivors:      natural=4126 UNNATURAL(counterexamples to NS)=0
+  first killer (after own) of own-surviving unnatural states: b'=1:167218 b'=2:3296 b'=3:800 b'=4:336 b'=5:308 b'=6:62 b'=7:122 b'=8:24 b'=9:20 b'=10:14 b'=11:22 b'=12:2 b'=13:14 b'=14:6 b'=15:6 b'=16:6 b'=17:4 b'=18:4 b'=19:2 b'=20:4 b'=21:2 b'=23:4 b'=24:2 b'=25:2 b'=26:4 b'=27:6 b'=29:2 b'=31:2 b'=32:2
+  STRUCTURE: survivors=4126 ; predicted set {b*z1min<=K*C} size=4096 ; survivors inside predicted=4096 ; max b*z1min over survivors=72 (K*C=64) ; exact equality survivors==predicted: false
+  selfchecks vs direct: 5771
+  NS HOLDS at these parameters
+--- C=32 M=64 mult=8 h=16411 K=2 02:01:39
+RESULT C=32 M=64 h=16411 K=2 Z=128 states(gcd(a,b)=1)=20152708 a0modh_states=1228 a0modh_surviving_own_family=0
+  own-family-only survivors: natural=4096 UNNATURAL=153088
+  all-family survivors:      natural=4096 UNNATURAL(counterexamples to NS)=0
+  first killer (after own) of own-surviving unnatural states: b'=1:151002 b'=2:1084 b'=3:408 b'=4:160 b'=5:258 b'=6:28 b'=7:80 b'=8:16 b'=9:14 b'=10:8 b'=11:8 b'=13:12 b'=14:4 b'=15:4 b'=17:2
+  STRUCTURE: survivors=4096 ; predicted set {b*z1min<=K*C} size=4096 ; survivors inside predicted=4096 ; max b*z1min over survivors=64 (K*C=64) ; exact equality survivors==predicted: true
+  selfchecks vs direct: 20043
+  NS HOLDS at these parameters
+DONE

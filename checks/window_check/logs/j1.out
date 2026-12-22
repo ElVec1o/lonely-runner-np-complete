@@ -1,0 +1,58 @@
+== incong
+incong primes=[2, 3, 5, 7] sqfree=true systems=20000 uncovered=11678 covered=8322 IE-mismatch=0 ELIM-mismatch=0 max-live-space=42 | CONTROL buggy-elim wrong=7678
+incong primes=[3, 5, 7, 11] sqfree=true systems=20000 uncovered=17778 covered=2222 IE-mismatch=0 ELIM-mismatch=0 max-live-space=15 | CONTROL buggy-elim wrong=2211
+incong primes=[2, 3, 5, 7, 11, 13] sqfree=true systems=20000 uncovered=12867 covered=7133 IE-mismatch=0 ELIM-mismatch=0 max-live-space=6 | CONTROL buggy-elim wrong=6997
+incong primes=[2, 3, 5] sqfree=false systems=20000 uncovered=11584 covered=8416 IE-mismatch=0 ELIM-mismatch=0 max-live-space=0 | CONTROL buggy-elim wrong=0
+== pin good
+pin which=0 ctrl=0 pad=0 instances=3000 uncovered(sat)=2812 covered(unsat)=188 decision-mismatch=0 no-gap-violations=0
+pin which=1 ctrl=0 pad=0 instances=3000 uncovered(sat)=2253 covered(unsat)=747 decision-mismatch=0 no-gap-violations=0
+pin which=2 ctrl=0 pad=0 instances=3000 uncovered(sat)=2290 covered(unsat)=710 decision-mismatch=0 no-gap-violations=0
+pin which=0 ctrl=0 pad=20 instances=1000 uncovered(sat)=957 covered(unsat)=43 decision-mismatch=0 no-gap-violations=0
+== pin controls
+  mismatch sys=[(0, 3), (11, 14), (1, 3), (2, 3)] a=21 q=43 L=42 unc=false ge=true
+  mismatch sys=[(0, 2), (2, 3), (26, 105), (1, 3), (3, 6), (2, 5)] a=158 q=317 L=210 unc=false ge=true
+  mismatch sys=[(5, 7), (2, 3), (1, 3), (0, 3)] a=11 q=23 L=21 unc=false ge=true
+pin which=1 ctrl=1 pad=0 instances=1000 uncovered(sat)=756 covered(unsat)=244 decision-mismatch=41 no-gap-violations=40
+  mismatch sys=[(2, 3), (5, 10), (0, 7), (2, 6), (5, 7), (0, 3), (1, 2), (5, 6)] a=5 q=11 L=210 unc=true ge=false
+  mismatch sys=[(5, 6), (3, 10), (2, 3), (1, 2), (0, 3), (5, 7)] a=5 q=11 L=210 unc=true ge=false
+  mismatch sys=[(4, 5), (0, 2), (0, 3), (2, 3), (2, 15), (3, 5), (0, 6)] a=8 q=17 L=30 unc=true ge=false
+pin which=1 ctrl=2 pad=0 instances=1000 uncovered(sat)=753 covered(unsat)=247 decision-mismatch=3 no-gap-violations=0
+  mismatch sys=[(9, 15), (0, 3), (0, 6), (6, 10), (0, 2), (2, 3), (3, 5)] a=8 q=17 L=30 unc=true ge=false
+  mismatch sys=[(1, 3), (0, 6), (0, 3), (1, 2), (1, 6)] a=5 q=11 L=6 unc=true ge=false
+pin which=2 ctrl=2 pad=0 instances=1000 uncovered(sat)=757 covered(unsat)=243 decision-mismatch=2 no-gap-violations=0
+== back
+back ctrl=0 instances=3000 yes=2704 no=296 scan-vs-interval-decider mismatch=0 kill-set-structure violations=0 max classes per speed=4
+  back mismatch L=60 a=63 q=127 ws=[3820, 3938, 5730, 1280, 30] scan=true fe=[]
+  back mismatch L=60 a=41 q=83 ws=[3492, 4160, 860, 3115, 2500, 9665, 13790, 9894] scan=true fe=[]
+  back mismatch L=60 a=63 q=127 ws=[2545, 30, 3816, 5730, 1280, 5405, 15323] scan=true fe=[]
+back ctrl=1 instances=1000 yes=1000 no=0 scan-vs-interval-decider mismatch=89 kill-set-structure violations=0 max classes per speed=4
+== gw
+gw control: [a+1] tight, ML(A_a) > 1/(a+1), not > 2/(2a+1): violations=0
+gw: a in 4..72 with ML(A_a u {a+1}) = 1/(a+2) (tight): [6, 12, 18, 24, 30, 36, 42, 48, 54, 60, 66, 72]
+  a=4 killers x<=4a with A_a u {x} tight: []
+  a=5 killers x<=4a with A_a u {x} tight: []
+  a=6 killers x<=4a with A_a u {x} tight: [7]
+  a=7 killers x<=4a with A_a u {x} tight: []
+  a=8 killers x<=4a with A_a u {x} tight: []
+  a=9 killers x<=4a with A_a u {x} tight: []
+  a=10 killers x<=4a with A_a u {x} tight: []
+  a=11 killers x<=4a with A_a u {x} tight: []
+  a=12 killers x<=4a with A_a u {x} tight: [13]
+  a=13 killers x<=4a with A_a u {x} tight: []
+  a=14 killers x<=4a with A_a u {x} tight: []
+  a=15 killers x<=4a with A_a u {x} tight: []
+  a=16 killers x<=4a with A_a u {x} tight: []
+  a=17 killers x<=4a with A_a u {x} tight: []
+  a=18 killers x<=4a with A_a u {x} tight: [19]
+  a=19 killers x<=4a with A_a u {x} tight: []
+  a=20 killers x<=4a with A_a u {x} tight: []
+  a=21 killers x<=4a with A_a u {x} tight: []
+  a=22 killers x<=4a with A_a u {x} tight: []
+  a=23 killers x<=4a with A_a u {x} tight: []
+  a=24 killers x<=4a with A_a u {x} tight: [25]
+== sanchor
+sanchor s=2 a=4..60: ML = s/(as+1) with maximisers exactly +-s/(as+1): 57 of 57 (fail a: [])
+sanchor s=3 a=4..60: ML = s/(as+1) with maximisers exactly +-s/(as+1): 57 of 57 (fail a: [])
+sanchor s=4 a=4..60: ML = s/(as+1) with maximisers exactly +-s/(as+1): 57 of 57 (fail a: [])
+sanchor s=5 a=4..60: ML = s/(as+1) with maximisers exactly +-s/(as+1): 57 of 57 (fail a: [])
+sanchor s=6 a=4..60: ML = s/(as+1) with maximisers exactly +-s/(as+1): 57 of 57 (fail a: [])

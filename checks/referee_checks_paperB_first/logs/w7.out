@@ -1,0 +1,2 @@
+n=7 H=34 thr=2/15 : N1-sets 1484945 ; survivors(ML<=thr) 15 ; tight 3 ; ML<1/(n+1): 0 ; min ML above 1/(n+1) = Some("3/23") attained by 2 sets, e.g. [[1, 2, 3, 4, 5, 7, 18], [1, 3, 4, 5, 7, 13, 18]]
+tight sets: [[1, 2, 3, 4, 5, 6, 7], [1, 2, 3, 4, 5, 7, 12], [1, 4, 5, 6, 7, 11, 13]]

@@ -1,0 +1,6 @@
+RESULT C=10 M=8 h=727 K=2 Z=40 states(gcd(a,b)=1)=87240 a0modh_states=120 a0modh_surviving_own_family=0
+  own-family-only survivors: natural=446 UNNATURAL=4834
+  all-family survivors:      natural=410 UNNATURAL(counterexamples to NS)=0
+  first killer (after own) of own-surviving unnatural states: b'=1:4664 b'=2:124 b'=3:18 b'=4:10 b'=5:18
+  selfchecks vs direct: 91
+  NS HOLDS at these parameters

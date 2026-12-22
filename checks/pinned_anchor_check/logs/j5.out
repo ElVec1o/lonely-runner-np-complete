@@ -1,0 +1,6 @@
+red4 ctrl=0 pad=0: 300 random 3-CNF on 4 vars (sat 165, unsat 135), mismatches 0, max n 427, max speed 891660
+red4 ctrl=0 pad=25: 100 random 3-CNF on 4 vars (sat 46, unsat 54), mismatches 0, max n 452, max speed 921690
+  mismatch sat=false (true, false, true)
+  mismatch sat=false (true, false, true)
+  mismatch sat=false (true, false, true)
+red4 ctrl=3 pad=0: 100 random 3-CNF on 4 vars (sat 52, unsat 48), mismatches 48, max n 426, max speed 891660

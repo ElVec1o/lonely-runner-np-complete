@@ -1,0 +1,4 @@
+n=7 H=34: 1 values with reduced form s/(n s+0): s in [1]
+n=7 H=34: 4 values with reduced form s/(n s+1): s in [2, 3, 4, 5]
+n=7 H=34: 2 values with reduced form s/(n s+2): s in [3, 5]
+N1-sets 1484945 survivors 77

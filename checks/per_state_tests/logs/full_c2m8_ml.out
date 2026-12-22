@@ -1,0 +1,15 @@
+=== C=2 M=8 h=131 primes=[11, 13, 17] P=2431 Z=8 N=128 Lambda=2547688
+hypotheses: h prime >= 8CM: true ; h>=40CM: false ; M>=64: false ; N>=4C^2M: true ; p_i>Z: true
+offset-search failures (no admissible j in [1,q]) so far [yes]: 0
+direct witness t=a0/Lambda for x=2 (class 7): min_v ||tv|| = 318461/2547688  (>=1/M iff true) 
+ML bracket: YES (7 clauses)                          n=562    ML in [128/1024, 129/1024)  = [0.12500, 0.12598)  ; 1/M=0.12500 1/(CM)=0.06250  nodes=8620283 231ms
+ML bracket: NO (8 clauses)                           n=567    ML in [32/1024, 33/1024)  = [0.03125, 0.03223)  ; 1/M=0.12500 1/(CM)=0.06250  nodes=287038536 26862ms
+ML bracket: NO, no reference                         n=468    ML in [60/1024, 61/1024)  = [0.05859, 0.05957)  ; 1/M=0.12500 1/(CM)=0.06250  nodes=46738367 3497ms
+ML bracket: NO, ref family b'=1 only                 n=517    ML in [32/1024, 33/1024)  = [0.03125, 0.03223)  ; 1/M=0.12500 1/(CM)=0.06250  nodes=287022921 23380ms
+ML bracket: NO, ref family b'=2 only                 n=517    ML in [32/1024, 33/1024)  = [0.03125, 0.03223)  ; 1/M=0.12500 1/(CM)=0.06250  nodes=304215134 19649ms
+ML bracket: NO, ref family b'=3 only                 n=517    ML in [32/1024, 33/1024)  = [0.03125, 0.03223)  ; 1/M=0.12500 1/(CM)=0.06250  nodes=307665874 19185ms
+ML bracket: NO, natural pairs z1=1 only              n=328    ML in [39/1024, 40/1024)  = [0.03809, 0.03906)  ; 1/M=0.12500 1/(CM)=0.06250  nodes=121968731 7318ms
+ML bracket: NO, j=1 everywhere                       n=655    ML in [18/1024, 19/1024)  = [0.01758, 0.01855)  ; 1/M=0.12500 1/(CM)=0.06250  nodes=484406362 32867ms
+ML bracket: NO, no unary exclusions                  n=268    ML in [93/1024, 94/1024)  = [0.09082, 0.09180)  ; 1/M=0.12500 1/(CM)=0.06250  nodes=14222958 338ms
+ML bracket: clock+ref+V0 only (no exclusions)        n=217    ML in [128/1024, 129/1024)  = [0.12500, 0.12598)  ; 1/M=0.12500 1/(CM)=0.06250  nodes=36122965 807ms
+ML bracket: clock+V0 only                            n=118    ML in [128/1024, 129/1024)  = [0.12500, 0.12598)  ; 1/M=0.12500 1/(CM)=0.06250  nodes=320176 14ms

@@ -1,0 +1,30 @@
+== W1/W2
+crit N=6000 ctrl=0 yes=5741 no=259 withq|w=4016 maxclasses_per_speed=11 | mismatch: decider_vs_scan=0 ML>2/q=0 kill_not_periodic=0 count_formula=0 bound_violated=0
+crit N=6000 ctrl=0 yes=5749 no=251 withq|w=4013 maxclasses_per_speed=11 | mismatch: decider_vs_scan=0 ML>2/q=0 kill_not_periodic=0 count_formula=0 bound_violated=0
+crit N=2000 ctrl=1 yes=1931 no=69 withq|w=1341 maxclasses_per_speed=11 | mismatch: decider_vs_scan=93 ML>2/q=0 kill_not_periodic=0 count_formula=1969 bound_violated=0
+crit N=2000 ctrl=2 yes=1924 no=76 withq|w=1331 maxclasses_per_speed=11 | mismatch: decider_vs_scan=0 ML>2/q=0 kill_not_periodic=0 count_formula=0 bound_violated=3532
+== W3
+gadget N=4000 ctrl=0 covering=1150 noncovering=2850 skipped=560 | mismatch: killset_entries=0 decision(ML>=2/q <=> noncover)=0 gap_violation(covering but feasible at 2/q-1/4q^2)=0
+gadget N=4000 ctrl=0 covering=1212 noncovering=2788 skipped=554 | mismatch: killset_entries=0 decision(ML>=2/q <=> noncover)=0 gap_violation(covering but feasible at 2/q-1/4q^2)=0
+gadget N=1500 ctrl=1 covering=450 noncovering=1050 skipped=217 | mismatch: killset_entries=56313 decision(ML>=2/q <=> noncover)=432 gap_violation(covering but feasible at 2/q-1/4q^2)=428
+gadget N=1500 ctrl=2 covering=426 noncovering=1074 skipped=328 | mismatch: killset_entries=3385 decision(ML>=2/q <=> noncover)=27 gap_violation(covering but feasible at 2/q-1/4q^2)=0
+== W5/W6
+cover N=60000 covering=20599 | IE mismatches=0 | elim(correct) mismatches(squarefree)=0 count-based-variant mismatches=0 bound violations(live^2<2kR, prod<=R^live)=0 maxlive=6 maxIEnodes=13661 | CONTROLS: off-by-one rule wrong on 14409 squarefree systems; correct rule applied to NON-squarefree wrong on 0 of 12000
+cover N=60000 covering=20371 | IE mismatches=0 | elim(correct) mismatches(squarefree)=0 count-based-variant mismatches=0 bound violations(live^2<2kR, prod<=R^live)=0 maxlive=6 maxIEnodes=14021 | CONTROLS: off-by-one rule wrong on 14248 squarefree systems; correct rule applied to NON-squarefree wrong on 0 of 12000
+== W12
+w12 controls: [n] tight for n=2..12 OK; A_a (a=4..30) ML=2/q exactly and > 1/(a+1): violations=0
+w12 A_a u {a+1} tight for a in [6, 12, 18, 24, 30, 36, 42, 48, 54, 60, 66, 72] (range 4..=72); ML below 1/(n+1) (would refute LRC) for []
+w12 tight <=> a = 0 mod 6 over range: true
+w12 single tightening speeds x<=4a (a<=24): [(6, [7]), (12, [13]), (18, [19]), (24, [25])]
+w12 a with no tightening x: [4, 5, 7, 8, 9, 10, 11, 13, 14, 15, 16, 17, 19, 20, 21, 22, 23]
+== W11
+barrier N=20000 ctrl=0 instances_with_sum<1=15079 (others 4921) | violations of ML>=1/M: 0
+barrier N=20000 ctrl=1 instances_with_sum<1=15030 (others 4970) | violations of ML>=1/M: 841
+== ETH numerics
+nu | p_nu | R=sum(p_i-2)+10nu | R/(nu^2 ln nu) | sqrt(R/ln R)/nu | log2(a)/nu for r=(log2 n)^2*loglog n (g=1) | same with g=log2log2log2... (x loglog x) | same with g=loglog
+10 | 31 | 238 | 1.034 | 0.659 | 0.873 | 0.736 | 0.598
+100 | 547 | 25478 | 0.553 | 0.501 | 0.650 | 0.437 | 0.319
+1000 | 7927 | 3698838 | 0.535 | 0.495 | 0.631 | 0.374 | 0.243
+10000 | 104743 | 496350152 | 0.539 | 0.498 | 0.627 | 0.345 | 0.203
+100000 | 1299721 | 62262798440 | 0.541 | 0.501 | 0.625 | 0.326 | 0.177
+1000000 | 15485867 | 7472990453364 | 0.541 | 0.502 | 0.623 | 0.313 | 0.158

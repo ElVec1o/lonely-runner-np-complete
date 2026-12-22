@@ -1,0 +1,16 @@
+V = [1, 2, 3, 4, 5, 7, 18]  n=7
+ML (decider 1, all candidates t=k/(vi+vj)) = 3/23
+decider 2 (feasible at ML, infeasible at ML+1/(8 maxV^2)): true
+1/(n+1) = 1/8; ML - 1/(n+1) = 1/184
+maximising t in [0,1/2]: ["4/23"]
+  t=4/23: ||t v_i|| = 4/23 8/23 11/23 7/23 3/23 5/23 3/23
+     {t v_i} numerators/23 = 4 8 12 16 20 5 3
+feasible set at delta=ML, points in [0,1): ["4/23", "19/23"]
+candidate (q,k) pairs examined: 124 (q in [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 14, 19, 20, 21, 22, 23, 25, 36])
+  value 3/23 at t=4/23
+  value 1/8 at t=1/8
+  value 3/25 at t=3/25
+  value 2/19 at t=2/19
+  value 1/10 at t=1/10
+  value 2/21 at t=2/21
+candidates with value > ML: 0 (must be 0)

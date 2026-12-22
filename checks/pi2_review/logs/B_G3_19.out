@@ -1,0 +1,4 @@
+case G3 T=9 N=19 q=24 rho=3 mu_inf=3/2 speeds=[3, 19, 9, 171] distinct=true c_B=9 cB/N=0.4737 rho<=T/2:true
+mu_Z in [0.12500,0.12593] sandwich [0.12500,0.16667] sandwich_ok=true
+mu_V in [0.14655,0.16739] (p-grid 13824 pts) ; claim mu_Z<=mu_V<=mu_Z+cB/N: lower_ok=true upper_ok=true
+ML_forall(V) in [0.33261,0.35345]

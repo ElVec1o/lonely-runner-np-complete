@@ -1,0 +1,30 @@
+=== NEWREF=true C=2 M=8 h=131 primes=[11, 13, 17] P=2431 Z=8 N=64 Lambda=2547688
+YES (7 of 8 clauses; solvable)                             n=554    maxv=20063043     test ML>=1/M        -> FEASIBLE   expect FEASIBLE               nodes=93839 4ms
+YES above 1/M (1001/1000 * 1/M)                            n=554    maxv=20063043     test ML>=1.001/M    -> INFEASIBLE expect INFEASIBLE (ML=1/M)    nodes=1662319 39ms
+YES unary only (no clauses)                                n=508    maxv=20063043     test ML>=1/M        -> FEASIBLE   expect FEASIBLE               nodes=508 0ms
+CONTROL j=1 on all families, solvable                      n=635    maxv=20063043     test ML>=1/M        -> INFEASIBLE expect (control: may fail)    nodes=265 0ms
+NO (all classes excluded; unsolvable)                      n=559    maxv=20063043     test ML>=1/(CM)     -> INFEASIBLE expect INFEASIBLE             nodes=12828019 254ms
+CONTROL NO minus one clause (solvable) at 1/(CM)           n=554    maxv=20063043     test ML>=1/(CM)     -> FEASIBLE   expect FEASIBLE               nodes=394562 12ms
+CONTROL NO, no unary exclusions                            n=260    maxv=20063043     test ML>=1/(CM)     -> FEASIBLE   expect FEASIBLE (must fail)   nodes=172885 7ms
+CONTROL NO with j=1 everywhere                             n=647    maxv=20063043     test ML>=1/(CM)     -> INFEASIBLE expect INFEASIBLE (sound for any j) nodes=3961937 99ms
+CONTROL NO, no reference                                   n=412    maxv=20063043     test ML>=1/(CM)     -> INFEASIBLE expect (control)              nodes=13891639 244ms
+=== NEWREF=true C=3 M=8 h=193 primes=[13, 17] P=221 Z=12 N=96 Lambda=341224
+YES (7 of 8 clauses; solvable)                             n=893    maxv=4052035      test ML>=1/M        -> FEASIBLE   expect FEASIBLE               nodes=5275 0ms
+YES above 1/M (1001/1000 * 1/M)                            n=893    maxv=4052035      test ML>=1.001/M    -> INFEASIBLE expect INFEASIBLE (ML=1/M)    nodes=61185 2ms
+YES unary only (no clauses)                                n=853    maxv=4052035      test ML>=1/M        -> FEASIBLE   expect FEASIBLE               nodes=853 0ms
+CONTROL j=1 on all families, solvable                      n=989    maxv=4052035      test ML>=1/M        -> INFEASIBLE expect (control: may fail)    nodes=265 0ms
+NO (all classes excluded; unsolvable)                      n=909    maxv=4052035      test ML>=1/(CM)     -> INFEASIBLE expect INFEASIBLE             nodes=3238365 65ms
+CONTROL NO minus one clause (solvable) at 1/(CM)           n=893    maxv=4052035      test ML>=1/(CM)     -> FEASIBLE   expect FEASIBLE               nodes=89372 3ms
+CONTROL NO, no unary exclusions                            n=507    maxv=4052035      test ML>=1/(CM)     -> FEASIBLE   expect FEASIBLE (must fail)   nodes=62765 2ms
+CONTROL NO with j=1 everywhere                             n=1009   maxv=4052035      test ML>=1/(CM)     -> INFEASIBLE expect INFEASIBLE (sound for any j) nodes=1357437 30ms
+CONTROL NO, no reference                                   n=549    maxv=4052035      test ML>=1/(CM)     -> FEASIBLE   expect (control)              nodes=44538 2ms
+=== NEWREF=true C=4 M=8 h=257 primes=[17, 19] P=323 Z=16 N=128 Lambda=664088
+YES (7 of 8 clauses; solvable)                             n=1573   maxv=10542397     test ML>=1/M        -> FEASIBLE   expect FEASIBLE               nodes=4787 0ms
+YES above 1/M (1001/1000 * 1/M)                            n=1573   maxv=10542397     test ML>=1.001/M    -> INFEASIBLE expect INFEASIBLE (ML=1/M)    nodes=46535 2ms
+YES unary only (no clauses)                                n=1521   maxv=10542397     test ML>=1/M        -> FEASIBLE   expect FEASIBLE               nodes=1521 0ms
+CONTROL j=1 on all families, solvable                      n=1737   maxv=10542397     test ML>=1/M        -> INFEASIBLE expect (control: may fail)    nodes=265 0ms
+NO (all classes excluded; unsolvable)                      n=1599   maxv=10542397     test ML>=1/(CM)     -> INFEASIBLE expect INFEASIBLE             nodes=11590901 244ms
+CONTROL NO minus one clause (solvable) at 1/(CM)           n=1573   maxv=10542397     test ML>=1/(CM)     -> FEASIBLE   expect FEASIBLE               nodes=118983 5ms
+CONTROL NO, no unary exclusions                            n=872    maxv=10542397     test ML>=1/(CM)     -> FEASIBLE   expect FEASIBLE (must fail)   nodes=56230 2ms
+CONTROL NO with j=1 everywhere                             n=1769   maxv=10542397     test ML>=1/(CM)     -> INFEASIBLE expect INFEASIBLE (sound for any j) nodes=4116805 101ms
+CONTROL NO, no reference                                   n=927    maxv=10542397     test ML>=1/(CM)     -> FEASIBLE   expect (control)              nodes=154797 6ms

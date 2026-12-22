@@ -1,0 +1,98 @@
+SELFTEST ml_exact vs mlge: 400 sets, mismatches 0
+SELFTEST f_eval(s=0) vs ml_exact: mismatches 0
+SELFTEST P2 breakpoint vs interval: mismatches 0
+CERT dY=2/5 dN=2/5 m=11 r=3 |P|=3 maxP=31
+ pairwise_coprime=true none_div_by_m=true m_prime=true
+ P1(strict)=true min margin ||pr/m||-dY = 3/55 (~0.054545)
+ P2: m*eta* (breakpoint method) = 3/65 (~0.046154)
+ P2: m*eta* (interval method)   = 3/65 (~0.046154)  (max live intervals 4)
+ methods agree = true
+ zeta_max(dN)=3/20 (~0.150000)   m*eta* < zeta_max: true
+ best K=1 (g=K+2=3) m>g: true
+ controls (must be worse / fail):
+  drop largest (31): m*eta* = 1/5 (~0.200000)
+  drop smallest/E (2): m*eta* = 1/2 (~0.500000)
+  drop all small elements (<=3/dN): m*eta* = 1/2 (~0.500000)
+  wrong r=0: P1 holds = false
+  wrong r=m-1... P1 holds (r=1) = false
+CERT dY=3/8 dN=3/8 m=11 r=3 |P|=3 maxP=31
+ pairwise_coprime=true none_div_by_m=true m_prime=true
+ P1(strict)=true min margin ||pr/m||-dY = 7/88 (~0.079545)
+ P2: m*eta* (breakpoint method) = 15/248 (~0.060484)
+ P2: m*eta* (interval method)   = 15/248 (~0.060484)  (max live intervals 4)
+ methods agree = true
+ zeta_max(dN)=1/8 (~0.125000)   m*eta* < zeta_max: true
+ best K=1 (g=K+2=3) m>g: true
+ controls (must be worse / fail):
+  drop largest (31): m*eta* = 23/104 (~0.221154)
+  drop smallest/E (2): m*eta* = 1/2 (~0.500000)
+  drop all small elements (<=3/dN): m*eta* = 1/2 (~0.500000)
+  wrong r=0: P1 holds = false
+  wrong r=m-1... P1 holds (r=1) = false
+CERT dY=1/3 dN=1/3 m=23 r=10 |P|=4 maxP=47
+ pairwise_coprime=true none_div_by_m=true m_prime=true
+ P1(strict)=true min margin ||pr/m||-dY = 4/69 (~0.057971)
+ P2: m*eta* (breakpoint method) = 7/141 (~0.049645)
+ P2: m*eta* (interval method)   = 7/141 (~0.049645)  (max live intervals 12)
+ methods agree = true
+ zeta_max(dN)=1/12 (~0.083333)   m*eta* < zeta_max: true
+ best K=1 (g=K+2=3) m>g: true
+ controls (must be worse / fail):
+  drop largest (47): m*eta* = 22/87 (~0.252874)
+  drop smallest/E (6): m*eta* = 1/2 (~0.500000)
+  drop all small elements (<=3/dN): m*eta* = 1/2 (~0.500000)
+  wrong r=0: P1 holds = false
+  wrong r=m-1... P1 holds (r=1) = false
+CERT dY=3/10 dN=3/10 m=19 r=9 |P|=5 maxP=43
+ pairwise_coprime=true none_div_by_m=true m_prime=true
+ P1(strict)=true min margin ||pr/m||-dY = 3/190 (~0.015789)
+ P2: m*eta* (breakpoint method) = 13/430 (~0.030233)
+ P2: m*eta* (interval method)   = 13/430 (~0.030233)  (max live intervals 18)
+ methods agree = true
+ zeta_max(dN)=1/10 (~0.100000)   m*eta* < zeta_max: true
+ best K=2 (g=K+2=4) m>g: true
+ controls (must be worse / fail):
+  drop largest (43): m*eta* = 103/310 (~0.332258)
+  drop smallest/E (12): m*eta* = 1/2 (~0.500000)
+  wrong r=0: P1 holds = false
+  wrong r=m-1... P1 holds (r=1) = false
+CERT dY=1/4 dN=1/4 m=17 r=8 |P|=6 maxP=61
+ pairwise_coprime=true none_div_by_m=true m_prime=true
+ P1(strict)=true min margin ||pr/m||-dY = 3/68 (~0.044118)
+ P2: m*eta* (breakpoint method) = 3/164 (~0.018293)
+ P2: m*eta* (interval method)   = 3/164 (~0.018293)  (max live intervals 20)
+ methods agree = true
+ zeta_max(dN)=1/20 (~0.050000)   m*eta* < zeta_max: true
+ best K=2 (g=K+2=4) m>g: true
+ controls (must be worse / fail):
+  drop largest (61): m*eta* = 7/116 (~0.060345)
+  drop smallest/E (12): m*eta* = 1/2 (~0.500000)
+  drop all small elements (<=3/dN): m*eta* = 1/2 (~0.500000)
+  wrong r=0: P1 holds = false
+  wrong r=m-1... P1 holds (r=1) = false
+CERT dY=1/5 dN=1/5 m=43 r=14 |P|=20 maxP=241
+ pairwise_coprime=true none_div_by_m=true m_prime=true
+ P1(strict)=true min margin ||pr/m||-dY = 2/215 (~0.009302)
+ P2: m*eta* (breakpoint method) = 12/695 (~0.017266)
+ P2: m*eta* (interval method)   = 12/695 (~0.017266)  (max live intervals 80)
+ methods agree = true
+ zeta_max(dN)=1/30 (~0.033333)   m*eta* < zeta_max: true
+ best K=3 (g=K+2=5) m>g: true
+ controls (must be worse / fail):
+  drop largest (241): m*eta* = 172/1145 (~0.150218)
+  drop smallest/E (60): m*eta* = 1/2 (~0.500000)
+  wrong r=0: P1 holds = false
+  wrong r=m-1... P1 holds (r=1) = false
+CERT dY=1/6 dN=1/6 m=37 r=12 |P|=30 maxP=307
+ pairwise_coprime=true none_div_by_m=true m_prime=true
+ P1(strict)=true min margin ||pr/m||-dY = 5/222 (~0.022523)
+ P2: m*eta* (breakpoint method) = 5/762 (~0.006562)
+ P2: m*eta* (interval method)   = 5/762 (~0.006562)  (max live intervals 86)
+ methods agree = true
+ zeta_max(dN)=1/42 (~0.023810)   m*eta* < zeta_max: true
+ best K=4 (g=K+2=6) m>g: true
+ controls (must be worse / fail):
+  drop largest (307): m*eta* = 185/1698 (~0.108952)
+  drop smallest/E (60): m*eta* = 1/2 (~0.500000)
+  wrong r=0: P1 holds = false
+  wrong r=m-1... P1 holds (r=1) = false

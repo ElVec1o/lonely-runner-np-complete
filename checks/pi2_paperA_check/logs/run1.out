@@ -1,0 +1,21 @@
+gamma=5/4 gamma'=7/5 M=26 eta=1/M
+c m rho e D | T_e N_e bits(v_max) gapxT_e | T_D bits(T_D) | mu_inf
+  [D-version c=2 m=2 T_D=702 (10 bits) N_D bits=24 speed bits~34]
+2 2 3 3 9 | 78 158184 24 0.260 | 702 10 | 3/2
+2 1 4 3 3 | 105 286650 25 0.260 | 312 9 | 2/2
+  [D-version c=3 m=2 T_D=702 (10 bits) N_D bits=24 speed bits~57]
+3 2 3 3 9 | 78 158184 41 0.260 | 702 10 | 3/2
+3 3 3 3 27 | 78 158184 41 0.260 | 2106 12 | 3/2
+  [D-version c=4 m=3 T_D=2808 (12 bits) N_D bits=28 speed bits~124]
+4 3 4 3 27 | 105 286650 62 0.260 | 2808 12 | 3/2
+4 4 3 3 81 | 78 158184 59 0.260 | 6318 13 | 3/2
+  [D-version c=5 m=1 T_D=468 (9 bits) N_D bits=23 speed bits~124]
+5 1 6 3 3 | 156 632736 85 0.260 | 468 9 | -
+5 1 5 3 3 | 132 453024 83 0.260 | 390 9 | -
+  [D-version c=6 m=1 T_D=468 (9 bits) N_D bits=23 speed bits~147]
+6 1 6 3 3 | 156 632736 126 0.260 | 468 9 | -
+6 1 7 3 3 | 183 870714 129 0.260 | 546 10 | -
+tested 200 instances, FAILS 0
+control T+1 changes the lattice: 200/200
+mu_inf histogram (c<=4) in units 1/2: 1:0 2:37 3:83
+M=26, bound check T_e <= M*rho+2 and rho <= c+2 verified inside the loop

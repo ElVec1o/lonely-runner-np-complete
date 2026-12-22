@@ -1,0 +1,6 @@
+  mismatch mask=255 sat=false ge=true gt=false ge_gap=true
+red ctrl=3 a_override=0: 256 formulas on 3 vars (sat 255, unsat 1), mismatches 1, max n 362, max speed 72450
+  mismatch mask=252 sat=true ge=false gt=false ge_gap=true
+  mismatch mask=253 sat=true ge=false gt=false ge_gap=true
+  mismatch mask=254 sat=true ge=false gt=false ge_gap=true
+red ctrl=0 a_override=104: 256 formulas on 3 vars (sat 255, unsat 1), mismatches 3, max n 121, max speed 21841

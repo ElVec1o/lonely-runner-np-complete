@@ -1,0 +1,2 @@
+census n=3 H=63: N1-sets 24601 ; ML<=1/(n+1): 21 (tight 21, below 0)
+primitive tight listed (<=40 listed): [[1, 2, 3]]

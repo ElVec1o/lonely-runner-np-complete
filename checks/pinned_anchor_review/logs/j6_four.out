@@ -1,0 +1,11 @@
+== time
+a=105 mask=7 x=1 s=21946 min dist: anchor+pad=2/211 Z=1/7 X=2111/22155 overall=2/211 lambda=2/211 overall==lambda:true
+a=105 mask=7 x=16 s=2956 min dist: anchor+pad=2/211 Z=1/5 X=1478/22155 overall=2/211 lambda=2/211 overall==lambda:true
+a=105 mask=85 x=1 s=21946 min dist: anchor+pad=2/211 Z=1/7 X=1478/22155 overall=2/211 lambda=2/211 overall==lambda:true
+a=105 mask=85 x=16 s=2956 min dist: anchor+pad=2/211 Z=1/5 X=1478/22155 overall=2/211 lambda=2/211 overall==lambda:true
+a=105 mask=254 x=2 s=2 min dist: anchor+pad=2/211 Z=2/7 X=212/22155 overall=2/211 lambda=2/211 overall==lambda:true
+a=105 mask=60 x=1 s=21946 min dist: anchor+pad=2/211 Z=1/7 X=1478/22155 overall=2/211 lambda=2/211 overall==lambda:true
+a=105 mask=60 x=2 s=2 min dist: anchor+pad=2/211 Z=2/7 X=2953/22155 overall=2/211 lambda=2/211 overall==lambda:true
+== novalue a=105
+no-instance a=105 q=211 ML in [1720358/182358016, 1720359/182358016); lam-ML in (8153 / 182358016, 4077 / 91179008] ; (lam-ML)*q^2 in (1.9905, 1.9907] (display only)
+== four good

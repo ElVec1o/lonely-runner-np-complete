@@ -1,0 +1,53 @@
+=== C=4 M=8 h=257 primes=[17, 19] P=323 Z=16 N=512 Lambda=664088
+hypotheses: h prime >= 8CM: true ; h>=40CM: false ; M>=64: false ; N>=4C^2M: true ; p_i>Z: true
+offset-search failures (no admissible j in [1,q]) so far [yes]: 0
+direct witness t=a0/Lambda for x=2 (class 3): min_v ||tv|| = 83011/664088  (>=1/M iff true) 
+ML bracket: YES (7 clauses)                          n=1605   ML in [256/2048, 257/2048)  = [0.12500, 0.12549)  ; 1/M=0.12500 1/(CM)=0.03125  nodes=245474 11ms
+ML bracket: NO (8 clauses)                           n=1631   ML in [32/2048, 33/2048)  = [0.01562, 0.01611)  ; 1/M=0.12500 1/(CM)=0.03125  nodes=292198108 9442ms
+ML bracket: NO, no reference                         n=1263   ML in [83/2048, 84/2048)  = [0.04053, 0.04102)  ; 1/M=0.12500 1/(CM)=0.03125  nodes=16302448 343ms
+ML bracket: NO, ref family b'=1 only                 n=1359   ML in [32/2048, 33/2048)  = [0.01562, 0.01611)  ; 1/M=0.12500 1/(CM)=0.03125  nodes=292141661 10681ms
+ML bracket: NO, ref family b'=2 only                 n=1359   ML in [32/2048, 33/2048)  = [0.01562, 0.01611)  ; 1/M=0.12500 1/(CM)=0.03125  nodes=310090921 10502ms
+ML bracket: NO, ref family b'=3 only                 n=1359   ML in [32/2048, 33/2048)  = [0.01562, 0.01611)  ; 1/M=0.12500 1/(CM)=0.03125  nodes=316728838 11373ms
+ML bracket: NO, ref family b'=4 only                 n=1359   ML in [32/2048, 33/2048)  = [0.01562, 0.01611)  ; 1/M=0.12500 1/(CM)=0.03125  nodes=320798249 11179ms
+ML bracket: NO, ref family b'=5 only                 n=1359   ML in [32/2048, 33/2048)  = [0.01562, 0.01611)  ; 1/M=0.12500 1/(CM)=0.03125  nodes=320755070 10984ms
+ML bracket: NO, ref family b'=6 only                 n=1359   ML in [32/2048, 33/2048)  = [0.01562, 0.01611)  ; 1/M=0.12500 1/(CM)=0.03125  nodes=322516520 9460ms
+ML bracket: NO, ref family b'=7 only                 n=1359   ML in [32/2048, 33/2048)  = [0.01562, 0.01611)  ; 1/M=0.12500 1/(CM)=0.03125  nodes=322186015 11812ms
+ML bracket: NO, natural pairs z1=1 only              n=1043   ML in [40/2048, 41/2048)  = [0.01953, 0.02002)  ; 1/M=0.12500 1/(CM)=0.03125  nodes=256172076 6963ms
+ML bracket: NO, j=1 everywhere                       n=1801   ML in [22/2048, 23/2048)  = [0.01074, 0.01123)  ; 1/M=0.12500 1/(CM)=0.03125  nodes=253759447 8079ms
+ML bracket: NO, no unary exclusions                  n=904    ML in [118/2048, 119/2048)  = [0.05762, 0.05811)  ; 1/M=0.12500 1/(CM)=0.03125  nodes=5040745 129ms
+ML bracket: clock+ref+V0 only (no exclusions)        n=826    ML in [256/2048, 257/2048)  = [0.12500, 0.12549)  ; 1/M=0.12500 1/(CM)=0.03125  nodes=11132396 266ms
+ML bracket: clock+V0 only                            n=458    ML in [256/2048, 257/2048)  = [0.12500, 0.12549)  ; 1/M=0.12500 1/(CM)=0.03125  nodes=48886 2ms
+RESULT C=5 M=8 h=331 K=2 Z=20 states(gcd(a,b)=1)=9268 a0modh_states=28 a0modh_surviving_own_family=0
+  STRUCTURE: survivors=102 ; predicted set {b*z1min<=K*C} size=102 ; survivors inside predicted=102 ; max b*z1min over survivors=10 (K*C=10) ; exact equality survivors==predicted: true
+  NS HOLDS at these parameters
+=== C=5 M=8 h=331 primes=[23, 29] P=667 Z=20 N=800 Lambda=1766216
+hypotheses: h prime >= 8CM: true ; h>=40CM: false ; M>=64: false ; N>=4C^2M: true ; p_i>Z: true
+offset-search failures (no admissible j in [1,q]) so far [yes]: 0
+direct witness t=a0/Lambda for x=2 (class 3): min_v ||tv|| = 220777/1766216  (>=1/M iff true) 
+NO (all classes excluded; unsolvable)                      n=2905   maxv=176400823    test ML>=1/(CM)     -> INFEASIBLE expect INFEASIBLE             nodes=39053555 971ms
+CONTROL NO minus one clause (solvable) at 1/(CM)           n=2877   maxv=176400823    test ML>=1/(CM)     -> FEASIBLE   expect FEASIBLE               nodes=900320 22ms
+CONTROL NO, no unary exclusions                            n=1394   maxv=176400823    test ML>=1/(CM)     -> FEASIBLE   expect FEASIBLE (must fail)   nodes=12100 0ms
+CONTROL NO with j=1 everywhere                             n=3237   maxv=176400823    test ML>=1/(CM)     -> INFEASIBLE expect INFEASIBLE (sound for any j) nodes=11399329 216ms
+CONTROL NO, no reference                                   n=2337   maxv=176400823    test ML>=1/(CM)     -> FEASIBLE   expect (control)              nodes=103140 4ms
+=== C=5 M=8 h=331 primes=[23, 29] P=667 Z=20 N=800 Lambda=1766216
+hypotheses: h prime >= 8CM: true ; h>=40CM: false ; M>=64: false ; N>=4C^2M: true ; p_i>Z: true
+offset-search failures (no admissible j in [1,q]) so far [yes]: 0
+direct witness t=a0/Lambda for x=2 (class 3): min_v ||tv|| = 220777/1766216  (>=1/M iff true) 
+ML bracket: YES (7 clauses)                          n=2877   ML in [320/2560, 321/2560)  = [0.12500, 0.12539)  ; 1/M=0.12500 1/(CM)=0.02500  nodes=544334 25ms
+ML bracket: NO (8 clauses)                           n=2905   ML in [29/2560, 30/2560)  = [0.01133, 0.01172)  ; 1/M=0.12500 1/(CM)=0.02500  nodes=524325899 17981ms
+ML bracket: NO, no reference                         n=2337   ML in [88/2560, 89/2560)  = [0.03438, 0.03477)  ; 1/M=0.12500 1/(CM)=0.02500  nodes=40787493 748ms
+ML bracket: NO, ref family b'=1 only                 n=2461   ML in [29/2560, 30/2560)  = [0.01133, 0.01172)  ; 1/M=0.12500 1/(CM)=0.02500  nodes=524200794 20004ms
+ML bracket: NO, ref family b'=2 only                 n=2461   ML in [29/2560, 30/2560)  = [0.01133, 0.01172)  ; 1/M=0.12500 1/(CM)=0.02500  nodes=540157528 18975ms
+ML bracket: NO, ref family b'=3 only                 n=2461   ML in [29/2560, 30/2560)  = [0.01133, 0.01172)  ; 1/M=0.12500 1/(CM)=0.02500  nodes=547581671 21515ms
+ML bracket: NO, ref family b'=4 only                 n=2461   ML in [29/2560, 30/2560)  = [0.01133, 0.01172)  ; 1/M=0.12500 1/(CM)=0.02500  nodes=550138049 18647ms
+ML bracket: NO, ref family b'=5 only                 n=2461   ML in [29/2560, 30/2560)  = [0.01133, 0.01172)  ; 1/M=0.12500 1/(CM)=0.02500  nodes=551409659 18659ms
+ML bracket: NO, ref family b'=6 only                 n=2461   ML in [29/2560, 30/2560)  = [0.01133, 0.01172)  ; 1/M=0.12500 1/(CM)=0.02500  nodes=550582185 18706ms
+ML bracket: NO, ref family b'=7 only                 n=2461   ML in [29/2560, 30/2560)  = [0.01133, 0.01172)  ; 1/M=0.12500 1/(CM)=0.02500  nodes=553178888 21310ms
+ML bracket: NO, ref family b'=8 only                 n=2461   ML in [29/2560, 30/2560)  = [0.01133, 0.01172)  ; 1/M=0.12500 1/(CM)=0.02500  nodes=554000237 18833ms
+ML bracket: NO, ref family b'=9 only                 n=2461   ML in [29/2560, 30/2560)  = [0.01133, 0.01172)  ; 1/M=0.12500 1/(CM)=0.02500  nodes=553287588 21652ms
+ML bracket: NO, natural pairs z1=1 only              n=1702   ML in [35/2560, 36/2560)  = [0.01367, 0.01406)  ; 1/M=0.12500 1/(CM)=0.02500  nodes=1030979791 39344ms
+ML bracket: NO, j=1 everywhere                       n=3237   ML in [15/2560, 16/2560)  = [0.00586, 0.00625)  ; 1/M=0.12500 1/(CM)=0.02500  nodes=2253882557 89969ms
+ML bracket: NO, no unary exclusions                  n=1394   ML in [111/2560, 112/2560)  = [0.04336, 0.04375)  ; 1/M=0.12500 1/(CM)=0.02500  nodes=20347997 397ms
+ML bracket: clock+ref+V0 only (no exclusions)        n=1281   ML in [320/2560, 321/2560)  = [0.12500, 0.12539)  ; 1/M=0.12500 1/(CM)=0.02500  nodes=28750693 597ms
+ML bracket: clock+V0 only                            n=713    ML in [320/2560, 321/2560)  = [0.12500, 0.12539)  ; 1/M=0.12500 1/(CM)=0.02500  nodes=87599 4ms
+DONE

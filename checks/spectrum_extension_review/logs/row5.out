@@ -1,0 +1,2 @@
+rows [[0, 1], [1, 0], [3, -5], [3, 5]] ML2=5/12 hyp=false bestcoinc=16/39 bnb lb=436736/1048576
+maximisers {(6, 5, 12), (6, 7, 12)}

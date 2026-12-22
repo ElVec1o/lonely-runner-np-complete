@@ -1,0 +1,387 @@
+##### REFSTEP
+refstep C=2 M=4 h=29 Z=8 lemma-hypothesis-holds=true h>=8CM=false : survivors=14 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=7
+refstep C=2 M=4 h=41 Z=8 lemma-hypothesis-holds=true h>=8CM=false : survivors=10 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=5
+refstep C=2 M=4 h=53 Z=8 lemma-hypothesis-holds=true h>=8CM=false : survivors=8 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=4
+refstep C=2 M=4 h=59 Z=8 lemma-hypothesis-holds=true h>=8CM=false : survivors=8 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=4
+refstep C=2 M=4 h=67 Z=8 lemma-hypothesis-holds=true h>=8CM=true : survivors=8 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=4
+refstep C=2 M=4 h=73 Z=8 lemma-hypothesis-holds=true h>=8CM=true : survivors=8 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=4
+refstep C=2 M=4 h=97 Z=8 lemma-hypothesis-holds=true h>=8CM=true : survivors=8 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=4
+refstep C=2 M=4 h=331 Z=8 lemma-hypothesis-holds=true h>=8CM=true : survivors=8 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=4
+refstep C=3 M=4 h=37 Z=12 lemma-hypothesis-holds=false h>=8CM=false : survivors=18 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=9
+refstep C=3 M=4 h=61 Z=12 lemma-hypothesis-holds=true h>=8CM=false : survivors=14 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=7
+refstep C=3 M=4 h=73 Z=12 lemma-hypothesis-holds=true h>=8CM=false : survivors=12 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=6
+refstep C=3 M=4 h=89 Z=12 lemma-hypothesis-holds=true h>=8CM=false : survivors=14 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=7
+refstep C=3 M=4 h=97 Z=12 lemma-hypothesis-holds=true h>=8CM=true : survivors=12 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=6
+refstep C=3 M=4 h=109 Z=12 lemma-hypothesis-holds=true h>=8CM=true : survivors=12 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=6
+refstep C=3 M=4 h=149 Z=12 lemma-hypothesis-holds=true h>=8CM=true : survivors=12 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=6
+refstep C=3 M=4 h=487 Z=12 lemma-hypothesis-holds=true h>=8CM=true : survivors=12 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=6
+refstep C=4 M=4 h=53 Z=16 lemma-hypothesis-holds=false h>=8CM=false : survivors=26 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=13
+refstep C=4 M=4 h=83 Z=16 lemma-hypothesis-holds=true h>=8CM=false : survivors=20 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=10
+refstep C=4 M=4 h=97 Z=16 lemma-hypothesis-holds=true h>=8CM=false : survivors=16 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=8
+refstep C=4 M=4 h=113 Z=16 lemma-hypothesis-holds=true h>=8CM=false : survivors=18 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=9
+refstep C=4 M=4 h=131 Z=16 lemma-hypothesis-holds=true h>=8CM=true : survivors=16 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=8
+refstep C=4 M=4 h=149 Z=16 lemma-hypothesis-holds=true h>=8CM=true : survivors=18 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=9
+refstep C=4 M=4 h=193 Z=16 lemma-hypothesis-holds=true h>=8CM=true : survivors=16 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=8
+refstep C=4 M=4 h=641 Z=16 lemma-hypothesis-holds=true h>=8CM=true : survivors=16 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=8
+refstep C=5 M=4 h=61 Z=20 lemma-hypothesis-holds=false h>=8CM=false : survivors=30 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=15
+refstep C=5 M=4 h=101 Z=20 lemma-hypothesis-holds=true h>=8CM=false : survivors=24 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=12
+refstep C=5 M=4 h=127 Z=20 lemma-hypothesis-holds=true h>=8CM=false : survivors=20 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=10
+refstep C=5 M=4 h=149 Z=20 lemma-hypothesis-holds=true h>=8CM=false : survivors=24 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=12
+refstep C=5 M=4 h=163 Z=20 lemma-hypothesis-holds=true h>=8CM=true : survivors=20 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=10
+refstep C=5 M=4 h=181 Z=20 lemma-hypothesis-holds=true h>=8CM=true : survivors=22 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=11
+refstep C=5 M=4 h=241 Z=20 lemma-hypothesis-holds=true h>=8CM=true : survivors=20 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=10
+refstep C=5 M=4 h=809 Z=20 lemma-hypothesis-holds=true h>=8CM=true : survivors=20 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=10
+refstep C=6 M=4 h=73 Z=24 lemma-hypothesis-holds=false h>=8CM=false : survivors=36 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=18
+refstep C=6 M=4 h=127 Z=24 lemma-hypothesis-holds=true h>=8CM=false : survivors=30 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=15
+refstep C=6 M=4 h=149 Z=24 lemma-hypothesis-holds=true h>=8CM=false : survivors=24 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=12
+refstep C=6 M=4 h=173 Z=24 lemma-hypothesis-holds=true h>=8CM=false : survivors=28 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=14
+refstep C=6 M=4 h=193 Z=24 lemma-hypothesis-holds=true h>=8CM=true : survivors=24 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=12
+refstep C=6 M=4 h=223 Z=24 lemma-hypothesis-holds=true h>=8CM=true : survivors=26 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=13
+refstep C=6 M=4 h=293 Z=24 lemma-hypothesis-holds=true h>=8CM=true : survivors=24 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=12
+refstep C=6 M=4 h=967 Z=24 lemma-hypothesis-holds=true h>=8CM=true : survivors=24 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=12
+refstep C=8 M=4 h=97 Z=32 lemma-hypothesis-holds=false h>=8CM=false : survivors=48 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=24
+refstep C=8 M=4 h=163 Z=32 lemma-hypothesis-holds=true h>=8CM=false : survivors=40 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=20
+refstep C=8 M=4 h=193 Z=32 lemma-hypothesis-holds=true h>=8CM=false : survivors=32 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=16
+refstep C=8 M=4 h=227 Z=32 lemma-hypothesis-holds=true h>=8CM=false : survivors=36 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=18
+refstep C=8 M=4 h=257 Z=32 lemma-hypothesis-holds=true h>=8CM=true : survivors=32 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=16
+refstep C=8 M=4 h=293 Z=32 lemma-hypothesis-holds=true h>=8CM=true : survivors=36 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=18
+refstep C=8 M=4 h=389 Z=32 lemma-hypothesis-holds=true h>=8CM=true : survivors=32 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=16
+refstep C=8 M=4 h=1283 Z=32 lemma-hypothesis-holds=true h>=8CM=true : survivors=32 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=16
+refstep C=10 M=4 h=127 Z=40 lemma-hypothesis-holds=false h>=8CM=false : survivors=62 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=31
+refstep C=10 M=4 h=211 Z=40 lemma-hypothesis-holds=true h>=8CM=false : survivors=52 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=26
+refstep C=10 M=4 h=241 Z=40 lemma-hypothesis-holds=true h>=8CM=false : survivors=40 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=20
+refstep C=10 M=4 h=281 Z=40 lemma-hypothesis-holds=true h>=8CM=false : survivors=46 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=23
+refstep C=10 M=4 h=331 Z=40 lemma-hypothesis-holds=true h>=8CM=true : survivors=40 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=20
+refstep C=10 M=4 h=367 Z=40 lemma-hypothesis-holds=true h>=8CM=true : survivors=44 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=22
+refstep C=10 M=4 h=487 Z=40 lemma-hypothesis-holds=true h>=8CM=true : survivors=40 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=20
+refstep C=10 M=4 h=1601 Z=40 lemma-hypothesis-holds=true h>=8CM=true : survivors=40 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=20
+refstep C=12 M=4 h=149 Z=48 lemma-hypothesis-holds=false h>=8CM=false : survivors=74 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=37
+refstep C=12 M=4 h=241 Z=48 lemma-hypothesis-holds=true h>=8CM=false : survivors=60 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=30
+refstep C=12 M=4 h=293 Z=48 lemma-hypothesis-holds=true h>=8CM=false : survivors=48 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=24
+refstep C=12 M=4 h=337 Z=48 lemma-hypothesis-holds=true h>=8CM=false : survivors=56 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=28
+refstep C=12 M=4 h=389 Z=48 lemma-hypothesis-holds=true h>=8CM=true : survivors=48 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=24
+refstep C=12 M=4 h=433 Z=48 lemma-hypothesis-holds=true h>=8CM=true : survivors=54 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=27
+refstep C=12 M=4 h=577 Z=48 lemma-hypothesis-holds=true h>=8CM=true : survivors=48 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=24
+refstep C=12 M=4 h=1931 Z=48 lemma-hypothesis-holds=true h>=8CM=true : survivors=48 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=24
+refstep C=14 M=4 h=173 Z=56 lemma-hypothesis-holds=false h>=8CM=false : survivors=86 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=43
+refstep C=14 M=4 h=281 Z=56 lemma-hypothesis-holds=true h>=8CM=false : survivors=70 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=35
+refstep C=14 M=4 h=337 Z=56 lemma-hypothesis-holds=true h>=8CM=false : survivors=56 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=28
+refstep C=14 M=4 h=397 Z=56 lemma-hypothesis-holds=true h>=8CM=false : survivors=66 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=33
+refstep C=14 M=4 h=449 Z=56 lemma-hypothesis-holds=true h>=8CM=true : survivors=56 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=28
+refstep C=14 M=4 h=509 Z=56 lemma-hypothesis-holds=true h>=8CM=true : survivors=62 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=31
+refstep C=14 M=4 h=673 Z=56 lemma-hypothesis-holds=true h>=8CM=true : survivors=56 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=28
+refstep C=14 M=4 h=2243 Z=56 lemma-hypothesis-holds=true h>=8CM=true : survivors=56 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=28
+refstep C=2 M=8 h=53 Z=8 lemma-hypothesis-holds=false h>=8CM=false : survivors=12 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=6
+refstep C=2 M=8 h=83 Z=8 lemma-hypothesis-holds=true h>=8CM=false : survivors=10 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=5
+refstep C=2 M=8 h=97 Z=8 lemma-hypothesis-holds=true h>=8CM=false : survivors=8 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=4
+refstep C=2 M=8 h=113 Z=8 lemma-hypothesis-holds=true h>=8CM=false : survivors=8 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=4
+refstep C=2 M=8 h=131 Z=8 lemma-hypothesis-holds=true h>=8CM=true : survivors=8 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=4
+refstep C=2 M=8 h=149 Z=8 lemma-hypothesis-holds=true h>=8CM=true : survivors=8 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=4
+refstep C=2 M=8 h=193 Z=8 lemma-hypothesis-holds=true h>=8CM=true : survivors=8 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=4
+refstep C=2 M=8 h=641 Z=8 lemma-hypothesis-holds=true h>=8CM=true : survivors=8 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=4
+refstep C=3 M=8 h=73 Z=12 lemma-hypothesis-holds=false h>=8CM=false : survivors=18 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=9
+refstep C=3 M=8 h=127 Z=12 lemma-hypothesis-holds=true h>=8CM=false : survivors=14 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=7
+refstep C=3 M=8 h=149 Z=12 lemma-hypothesis-holds=true h>=8CM=false : survivors=12 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=6
+refstep C=3 M=8 h=173 Z=12 lemma-hypothesis-holds=true h>=8CM=false : survivors=14 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=7
+refstep C=3 M=8 h=193 Z=12 lemma-hypothesis-holds=true h>=8CM=true : survivors=12 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=6
+refstep C=3 M=8 h=223 Z=12 lemma-hypothesis-holds=true h>=8CM=true : survivors=12 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=6
+refstep C=3 M=8 h=293 Z=12 lemma-hypothesis-holds=true h>=8CM=true : survivors=12 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=6
+refstep C=3 M=8 h=967 Z=12 lemma-hypothesis-holds=true h>=8CM=true : survivors=12 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=6
+refstep C=4 M=8 h=97 Z=16 lemma-hypothesis-holds=false h>=8CM=false : survivors=24 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=12
+refstep C=4 M=8 h=163 Z=16 lemma-hypothesis-holds=true h>=8CM=false : survivors=20 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=10
+refstep C=4 M=8 h=193 Z=16 lemma-hypothesis-holds=true h>=8CM=false : survivors=16 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=8
+refstep C=4 M=8 h=227 Z=16 lemma-hypothesis-holds=true h>=8CM=false : survivors=18 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=9
+refstep C=4 M=8 h=257 Z=16 lemma-hypothesis-holds=true h>=8CM=true : survivors=16 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=8
+refstep C=4 M=8 h=293 Z=16 lemma-hypothesis-holds=true h>=8CM=true : survivors=18 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=9
+refstep C=4 M=8 h=389 Z=16 lemma-hypothesis-holds=true h>=8CM=true : survivors=16 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=8
+refstep C=4 M=8 h=1283 Z=16 lemma-hypothesis-holds=true h>=8CM=true : survivors=16 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=8
+refstep C=5 M=8 h=127 Z=20 lemma-hypothesis-holds=false h>=8CM=false : survivors=30 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=15
+refstep C=5 M=8 h=211 Z=20 lemma-hypothesis-holds=true h>=8CM=false : survivors=26 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=13
+refstep C=5 M=8 h=241 Z=20 lemma-hypothesis-holds=true h>=8CM=false : survivors=20 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=10
+refstep C=5 M=8 h=281 Z=20 lemma-hypothesis-holds=true h>=8CM=false : survivors=22 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=11
+refstep C=5 M=8 h=331 Z=20 lemma-hypothesis-holds=true h>=8CM=true : survivors=20 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=10
+refstep C=5 M=8 h=367 Z=20 lemma-hypothesis-holds=true h>=8CM=true : survivors=22 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=11
+refstep C=5 M=8 h=487 Z=20 lemma-hypothesis-holds=true h>=8CM=true : survivors=20 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=10
+refstep C=5 M=8 h=1601 Z=20 lemma-hypothesis-holds=true h>=8CM=true : survivors=20 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=10
+refstep C=6 M=8 h=149 Z=24 lemma-hypothesis-holds=false h>=8CM=false : survivors=36 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=18
+refstep C=6 M=8 h=241 Z=24 lemma-hypothesis-holds=true h>=8CM=false : survivors=30 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=15
+refstep C=6 M=8 h=293 Z=24 lemma-hypothesis-holds=true h>=8CM=false : survivors=24 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=12
+refstep C=6 M=8 h=337 Z=24 lemma-hypothesis-holds=true h>=8CM=false : survivors=28 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=14
+refstep C=6 M=8 h=389 Z=24 lemma-hypothesis-holds=true h>=8CM=true : survivors=24 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=12
+refstep C=6 M=8 h=433 Z=24 lemma-hypothesis-holds=true h>=8CM=true : survivors=26 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=13
+refstep C=6 M=8 h=577 Z=24 lemma-hypothesis-holds=true h>=8CM=true : survivors=24 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=12
+refstep C=6 M=8 h=1931 Z=24 lemma-hypothesis-holds=true h>=8CM=true : survivors=24 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=12
+refstep C=8 M=8 h=193 Z=32 lemma-hypothesis-holds=false h>=8CM=false : survivors=48 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=24
+refstep C=8 M=8 h=331 Z=32 lemma-hypothesis-holds=true h>=8CM=false : survivors=40 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=20
+refstep C=8 M=8 h=389 Z=32 lemma-hypothesis-holds=true h>=8CM=false : survivors=32 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=16
+refstep C=8 M=8 h=449 Z=32 lemma-hypothesis-holds=true h>=8CM=false : survivors=36 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=18
+refstep C=8 M=8 h=521 Z=32 lemma-hypothesis-holds=true h>=8CM=true : survivors=32 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=16
+refstep C=8 M=8 h=577 Z=32 lemma-hypothesis-holds=true h>=8CM=true : survivors=36 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=18
+refstep C=8 M=8 h=769 Z=32 lemma-hypothesis-holds=true h>=8CM=true : survivors=32 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=16
+refstep C=8 M=8 h=2579 Z=32 lemma-hypothesis-holds=true h>=8CM=true : survivors=32 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=16
+refstep C=10 M=8 h=241 Z=40 lemma-hypothesis-holds=false h>=8CM=false : survivors=60 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=30
+refstep C=10 M=8 h=401 Z=40 lemma-hypothesis-holds=true h>=8CM=false : survivors=50 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=25
+refstep C=10 M=8 h=487 Z=40 lemma-hypothesis-holds=true h>=8CM=false : survivors=40 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=20
+refstep C=10 M=8 h=563 Z=40 lemma-hypothesis-holds=true h>=8CM=false : survivors=46 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=23
+refstep C=10 M=8 h=641 Z=40 lemma-hypothesis-holds=true h>=8CM=true : survivors=40 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=20
+refstep C=10 M=8 h=727 Z=40 lemma-hypothesis-holds=true h>=8CM=true : survivors=44 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=22
+refstep C=10 M=8 h=967 Z=40 lemma-hypothesis-holds=true h>=8CM=true : survivors=40 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=20
+refstep C=10 M=8 h=3203 Z=40 lemma-hypothesis-holds=true h>=8CM=true : survivors=40 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=20
+refstep C=12 M=8 h=293 Z=48 lemma-hypothesis-holds=false h>=8CM=false : survivors=72 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=36
+refstep C=12 M=8 h=487 Z=48 lemma-hypothesis-holds=true h>=8CM=false : survivors=60 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=30
+refstep C=12 M=8 h=577 Z=48 lemma-hypothesis-holds=true h>=8CM=false : survivors=48 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=24
+refstep C=12 M=8 h=673 Z=48 lemma-hypothesis-holds=true h>=8CM=false : survivors=56 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=28
+refstep C=12 M=8 h=769 Z=48 lemma-hypothesis-holds=true h>=8CM=true : survivors=48 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=24
+refstep C=12 M=8 h=877 Z=48 lemma-hypothesis-holds=true h>=8CM=true : survivors=54 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=27
+refstep C=12 M=8 h=1153 Z=48 lemma-hypothesis-holds=true h>=8CM=true : survivors=48 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=24
+refstep C=12 M=8 h=3847 Z=48 lemma-hypothesis-holds=true h>=8CM=true : survivors=48 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=24
+refstep C=14 M=8 h=337 Z=56 lemma-hypothesis-holds=false h>=8CM=false : survivors=84 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=42
+refstep C=14 M=8 h=563 Z=56 lemma-hypothesis-holds=true h>=8CM=false : survivors=70 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=35
+refstep C=14 M=8 h=673 Z=56 lemma-hypothesis-holds=true h>=8CM=false : survivors=56 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=28
+refstep C=14 M=8 h=787 Z=56 lemma-hypothesis-holds=true h>=8CM=false : survivors=64 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=32
+refstep C=14 M=8 h=907 Z=56 lemma-hypothesis-holds=true h>=8CM=true : survivors=56 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=28
+refstep C=14 M=8 h=1009 Z=56 lemma-hypothesis-holds=true h>=8CM=true : survivors=62 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=31
+refstep C=14 M=8 h=1361 Z=56 lemma-hypothesis-holds=true h>=8CM=true : survivors=56 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=28
+refstep C=14 M=8 h=4481 Z=56 lemma-hypothesis-holds=true h>=8CM=true : survivors=56 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=28
+refstep C=2 M=16 h=97 Z=8 lemma-hypothesis-holds=false h>=8CM=false : survivors=12 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=6
+refstep C=2 M=16 h=163 Z=8 lemma-hypothesis-holds=true h>=8CM=false : survivors=10 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=5
+refstep C=2 M=16 h=193 Z=8 lemma-hypothesis-holds=true h>=8CM=false : survivors=8 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=4
+refstep C=2 M=16 h=227 Z=8 lemma-hypothesis-holds=true h>=8CM=false : survivors=8 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=4
+refstep C=2 M=16 h=257 Z=8 lemma-hypothesis-holds=true h>=8CM=true : survivors=8 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=4
+refstep C=2 M=16 h=293 Z=8 lemma-hypothesis-holds=true h>=8CM=true : survivors=8 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=4
+refstep C=2 M=16 h=389 Z=8 lemma-hypothesis-holds=true h>=8CM=true : survivors=8 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=4
+refstep C=2 M=16 h=1283 Z=8 lemma-hypothesis-holds=true h>=8CM=true : survivors=8 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=4
+refstep C=3 M=16 h=149 Z=12 lemma-hypothesis-holds=false h>=8CM=false : survivors=18 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=9
+refstep C=3 M=16 h=241 Z=12 lemma-hypothesis-holds=true h>=8CM=false : survivors=14 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=7
+refstep C=3 M=16 h=293 Z=12 lemma-hypothesis-holds=true h>=8CM=false : survivors=12 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=6
+refstep C=3 M=16 h=337 Z=12 lemma-hypothesis-holds=true h>=8CM=false : survivors=14 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=7
+refstep C=3 M=16 h=389 Z=12 lemma-hypothesis-holds=true h>=8CM=true : survivors=12 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=6
+refstep C=3 M=16 h=433 Z=12 lemma-hypothesis-holds=true h>=8CM=true : survivors=12 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=6
+refstep C=3 M=16 h=577 Z=12 lemma-hypothesis-holds=true h>=8CM=true : survivors=12 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=6
+refstep C=3 M=16 h=1931 Z=12 lemma-hypothesis-holds=true h>=8CM=true : survivors=12 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=6
+refstep C=4 M=16 h=193 Z=16 lemma-hypothesis-holds=false h>=8CM=false : survivors=24 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=12
+refstep C=4 M=16 h=331 Z=16 lemma-hypothesis-holds=true h>=8CM=false : survivors=20 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=10
+refstep C=4 M=16 h=389 Z=16 lemma-hypothesis-holds=true h>=8CM=false : survivors=16 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=8
+refstep C=4 M=16 h=449 Z=16 lemma-hypothesis-holds=true h>=8CM=false : survivors=18 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=9
+refstep C=4 M=16 h=521 Z=16 lemma-hypothesis-holds=true h>=8CM=true : survivors=16 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=8
+refstep C=4 M=16 h=577 Z=16 lemma-hypothesis-holds=true h>=8CM=true : survivors=18 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=9
+refstep C=4 M=16 h=769 Z=16 lemma-hypothesis-holds=true h>=8CM=true : survivors=16 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=8
+refstep C=4 M=16 h=2579 Z=16 lemma-hypothesis-holds=true h>=8CM=true : survivors=16 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=8
+refstep C=5 M=16 h=241 Z=20 lemma-hypothesis-holds=false h>=8CM=false : survivors=30 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=15
+refstep C=5 M=16 h=401 Z=20 lemma-hypothesis-holds=true h>=8CM=false : survivors=24 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=12
+refstep C=5 M=16 h=487 Z=20 lemma-hypothesis-holds=true h>=8CM=false : survivors=20 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=10
+refstep C=5 M=16 h=563 Z=20 lemma-hypothesis-holds=true h>=8CM=false : survivors=22 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=11
+refstep C=5 M=16 h=641 Z=20 lemma-hypothesis-holds=true h>=8CM=true : survivors=20 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=10
+refstep C=5 M=16 h=727 Z=20 lemma-hypothesis-holds=true h>=8CM=true : survivors=22 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=11
+refstep C=5 M=16 h=967 Z=20 lemma-hypothesis-holds=true h>=8CM=true : survivors=20 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=10
+refstep C=5 M=16 h=3203 Z=20 lemma-hypothesis-holds=true h>=8CM=true : survivors=20 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=10
+refstep C=6 M=16 h=293 Z=24 lemma-hypothesis-holds=false h>=8CM=false : survivors=36 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=18
+refstep C=6 M=16 h=487 Z=24 lemma-hypothesis-holds=true h>=8CM=false : survivors=30 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=15
+refstep C=6 M=16 h=577 Z=24 lemma-hypothesis-holds=true h>=8CM=false : survivors=24 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=12
+refstep C=6 M=16 h=673 Z=24 lemma-hypothesis-holds=true h>=8CM=false : survivors=28 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=14
+refstep C=6 M=16 h=769 Z=24 lemma-hypothesis-holds=true h>=8CM=true : survivors=24 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=12
+refstep C=6 M=16 h=877 Z=24 lemma-hypothesis-holds=true h>=8CM=true : survivors=26 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=13
+refstep C=6 M=16 h=1153 Z=24 lemma-hypothesis-holds=true h>=8CM=true : survivors=24 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=12
+refstep C=6 M=16 h=3847 Z=24 lemma-hypothesis-holds=true h>=8CM=true : survivors=24 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=12
+refstep C=8 M=16 h=389 Z=32 lemma-hypothesis-holds=false h>=8CM=false : survivors=48 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=24
+refstep C=8 M=16 h=641 Z=32 lemma-hypothesis-holds=true h>=8CM=false : survivors=40 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=20
+refstep C=8 M=16 h=769 Z=32 lemma-hypothesis-holds=true h>=8CM=false : survivors=32 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=16
+refstep C=8 M=16 h=907 Z=32 lemma-hypothesis-holds=true h>=8CM=false : survivors=36 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=18
+refstep C=8 M=16 h=1031 Z=32 lemma-hypothesis-holds=true h>=8CM=true : survivors=32 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=16
+refstep C=8 M=16 h=1153 Z=32 lemma-hypothesis-holds=true h>=8CM=true : survivors=36 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=18
+refstep C=8 M=16 h=1543 Z=32 lemma-hypothesis-holds=true h>=8CM=true : survivors=32 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=16
+refstep C=8 M=16 h=5147 Z=32 lemma-hypothesis-holds=true h>=8CM=true : survivors=32 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=16
+refstep C=10 M=16 h=487 Z=40 lemma-hypothesis-holds=false h>=8CM=false : survivors=60 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=30
+refstep C=10 M=16 h=809 Z=40 lemma-hypothesis-holds=true h>=8CM=false : survivors=50 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=25
+refstep C=10 M=16 h=967 Z=40 lemma-hypothesis-holds=true h>=8CM=false : survivors=40 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=20
+refstep C=10 M=16 h=1123 Z=40 lemma-hypothesis-holds=true h>=8CM=false : survivors=46 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=23
+refstep C=10 M=16 h=1283 Z=40 lemma-hypothesis-holds=true h>=8CM=true : survivors=40 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=20
+refstep C=10 M=16 h=1447 Z=40 lemma-hypothesis-holds=true h>=8CM=true : survivors=44 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=22
+refstep C=10 M=16 h=1931 Z=40 lemma-hypothesis-holds=true h>=8CM=true : survivors=40 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=20
+refstep C=10 M=16 h=6421 Z=40 lemma-hypothesis-holds=true h>=8CM=true : survivors=40 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=20
+refstep C=12 M=16 h=577 Z=48 lemma-hypothesis-holds=false h>=8CM=false : survivors=72 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=36
+refstep C=12 M=16 h=967 Z=48 lemma-hypothesis-holds=true h>=8CM=false : survivors=60 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=30
+refstep C=12 M=16 h=1153 Z=48 lemma-hypothesis-holds=true h>=8CM=false : survivors=48 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=24
+refstep C=12 M=16 h=1361 Z=48 lemma-hypothesis-holds=true h>=8CM=false : survivors=56 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=28
+refstep C=12 M=16 h=1543 Z=48 lemma-hypothesis-holds=true h>=8CM=true : survivors=48 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=24
+refstep C=12 M=16 h=1733 Z=48 lemma-hypothesis-holds=true h>=8CM=true : survivors=54 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=27
+refstep C=12 M=16 h=2309 Z=48 lemma-hypothesis-holds=true h>=8CM=true : survivors=48 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=24
+refstep C=12 M=16 h=7681 Z=48 lemma-hypothesis-holds=true h>=8CM=true : survivors=48 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=24
+refstep C=14 M=16 h=673 Z=56 lemma-hypothesis-holds=false h>=8CM=false : survivors=84 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=42
+refstep C=14 M=16 h=1123 Z=56 lemma-hypothesis-holds=true h>=8CM=false : survivors=70 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=35
+refstep C=14 M=16 h=1361 Z=56 lemma-hypothesis-holds=true h>=8CM=false : survivors=56 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=28
+refstep C=14 M=16 h=1571 Z=56 lemma-hypothesis-holds=true h>=8CM=false : survivors=64 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=32
+refstep C=14 M=16 h=1801 Z=56 lemma-hypothesis-holds=true h>=8CM=true : survivors=56 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=28
+refstep C=14 M=16 h=2017 Z=56 lemma-hypothesis-holds=true h>=8CM=true : survivors=62 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=31
+refstep C=14 M=16 h=2689 Z=56 lemma-hypothesis-holds=true h>=8CM=true : survivors=56 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=28
+refstep C=14 M=16 h=8963 Z=56 lemma-hypothesis-holds=true h>=8CM=true : survivors=56 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=28
+refstep C=2 M=64 h=389 Z=8 lemma-hypothesis-holds=false h>=8CM=false : survivors=12 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=6
+refstep C=2 M=64 h=641 Z=8 lemma-hypothesis-holds=true h>=8CM=false : survivors=10 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=5
+refstep C=2 M=64 h=769 Z=8 lemma-hypothesis-holds=true h>=8CM=false : survivors=8 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=4
+refstep C=2 M=64 h=907 Z=8 lemma-hypothesis-holds=true h>=8CM=false : survivors=8 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=4
+refstep C=2 M=64 h=1031 Z=8 lemma-hypothesis-holds=true h>=8CM=true : survivors=8 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=4
+refstep C=2 M=64 h=1153 Z=8 lemma-hypothesis-holds=true h>=8CM=true : survivors=8 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=4
+refstep C=2 M=64 h=1543 Z=8 lemma-hypothesis-holds=true h>=8CM=true : survivors=8 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=4
+refstep C=2 M=64 h=5147 Z=8 lemma-hypothesis-holds=true h>=8CM=true : survivors=8 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=4
+refstep C=3 M=64 h=577 Z=12 lemma-hypothesis-holds=false h>=8CM=false : survivors=18 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=9
+refstep C=3 M=64 h=967 Z=12 lemma-hypothesis-holds=true h>=8CM=false : survivors=14 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=7
+refstep C=3 M=64 h=1153 Z=12 lemma-hypothesis-holds=true h>=8CM=false : survivors=12 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=6
+refstep C=3 M=64 h=1361 Z=12 lemma-hypothesis-holds=true h>=8CM=false : survivors=14 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=7
+refstep C=3 M=64 h=1543 Z=12 lemma-hypothesis-holds=true h>=8CM=true : survivors=12 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=6
+refstep C=3 M=64 h=1733 Z=12 lemma-hypothesis-holds=true h>=8CM=true : survivors=12 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=6
+refstep C=3 M=64 h=2309 Z=12 lemma-hypothesis-holds=true h>=8CM=true : survivors=12 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=6
+refstep C=3 M=64 h=7681 Z=12 lemma-hypothesis-holds=true h>=8CM=true : survivors=12 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=6
+refstep C=4 M=64 h=769 Z=16 lemma-hypothesis-holds=false h>=8CM=false : survivors=24 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=12
+refstep C=4 M=64 h=1283 Z=16 lemma-hypothesis-holds=true h>=8CM=false : survivors=20 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=10
+refstep C=4 M=64 h=1543 Z=16 lemma-hypothesis-holds=true h>=8CM=false : survivors=16 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=8
+refstep C=4 M=64 h=1801 Z=16 lemma-hypothesis-holds=true h>=8CM=false : survivors=18 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=9
+refstep C=4 M=64 h=2053 Z=16 lemma-hypothesis-holds=true h>=8CM=true : survivors=16 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=8
+refstep C=4 M=64 h=2309 Z=16 lemma-hypothesis-holds=true h>=8CM=true : survivors=18 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=9
+refstep C=4 M=64 h=3079 Z=16 lemma-hypothesis-holds=true h>=8CM=true : survivors=16 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=8
+refstep C=4 M=64 h=10243 Z=16 lemma-hypothesis-holds=true h>=8CM=true : survivors=16 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=8
+refstep C=5 M=64 h=967 Z=20 lemma-hypothesis-holds=false h>=8CM=false : survivors=30 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=15
+refstep C=5 M=64 h=1601 Z=20 lemma-hypothesis-holds=true h>=8CM=false : survivors=24 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=12
+refstep C=5 M=64 h=1931 Z=20 lemma-hypothesis-holds=true h>=8CM=false : survivors=20 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=10
+refstep C=5 M=64 h=2243 Z=20 lemma-hypothesis-holds=true h>=8CM=false : survivors=22 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=11
+refstep C=5 M=64 h=2579 Z=20 lemma-hypothesis-holds=true h>=8CM=true : survivors=20 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=10
+refstep C=5 M=64 h=2887 Z=20 lemma-hypothesis-holds=true h>=8CM=true : survivors=22 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=11
+refstep C=5 M=64 h=3847 Z=20 lemma-hypothesis-holds=true h>=8CM=true : survivors=20 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=10
+refstep C=5 M=64 h=12809 Z=20 lemma-hypothesis-holds=true h>=8CM=true : survivors=20 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=10
+refstep C=6 M=64 h=1153 Z=24 lemma-hypothesis-holds=false h>=8CM=false : survivors=36 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=18
+refstep C=6 M=64 h=1931 Z=24 lemma-hypothesis-holds=true h>=8CM=false : survivors=30 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=15
+refstep C=6 M=64 h=2309 Z=24 lemma-hypothesis-holds=true h>=8CM=false : survivors=24 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=12
+refstep C=6 M=64 h=2689 Z=24 lemma-hypothesis-holds=true h>=8CM=false : survivors=28 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=14
+refstep C=6 M=64 h=3079 Z=24 lemma-hypothesis-holds=true h>=8CM=true : survivors=24 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=12
+refstep C=6 M=64 h=3457 Z=24 lemma-hypothesis-holds=true h>=8CM=true : survivors=26 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=13
+refstep C=6 M=64 h=4621 Z=24 lemma-hypothesis-holds=true h>=8CM=true : survivors=24 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=12
+refstep C=6 M=64 h=15361 Z=24 lemma-hypothesis-holds=true h>=8CM=true : survivors=24 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=12
+refstep C=8 M=64 h=1543 Z=32 lemma-hypothesis-holds=false h>=8CM=false : survivors=48 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=24
+refstep C=8 M=64 h=2579 Z=32 lemma-hypothesis-holds=true h>=8CM=false : survivors=40 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=20
+refstep C=8 M=64 h=3079 Z=32 lemma-hypothesis-holds=true h>=8CM=false : survivors=32 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=16
+refstep C=8 M=64 h=3593 Z=32 lemma-hypothesis-holds=true h>=8CM=false : survivors=36 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=18
+refstep C=8 M=64 h=4099 Z=32 lemma-hypothesis-holds=true h>=8CM=true : survivors=32 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=16
+refstep C=8 M=64 h=4621 Z=32 lemma-hypothesis-holds=true h>=8CM=true : survivors=36 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=18
+refstep C=8 M=64 h=6151 Z=32 lemma-hypothesis-holds=true h>=8CM=true : survivors=32 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=16
+refstep C=8 M=64 h=20483 Z=32 lemma-hypothesis-holds=true h>=8CM=true : survivors=32 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=16
+refstep C=10 M=64 h=1931 Z=40 lemma-hypothesis-holds=false h>=8CM=false : survivors=60 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=30
+refstep C=10 M=64 h=3203 Z=40 lemma-hypothesis-holds=true h>=8CM=false : survivors=50 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=25
+refstep C=10 M=64 h=3847 Z=40 lemma-hypothesis-holds=true h>=8CM=false : survivors=40 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=20
+refstep C=10 M=64 h=4481 Z=40 lemma-hypothesis-holds=true h>=8CM=false : survivors=46 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=23
+refstep C=10 M=64 h=5147 Z=40 lemma-hypothesis-holds=true h>=8CM=true : survivors=40 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=20
+refstep C=10 M=64 h=5779 Z=40 lemma-hypothesis-holds=true h>=8CM=true : survivors=44 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=22
+refstep C=10 M=64 h=7681 Z=40 lemma-hypothesis-holds=true h>=8CM=true : survivors=40 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=20
+refstep C=10 M=64 h=25601 Z=40 lemma-hypothesis-holds=true h>=8CM=true : survivors=40 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=20
+refstep C=12 M=64 h=2309 Z=48 lemma-hypothesis-holds=false h>=8CM=false : survivors=72 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=36
+refstep C=12 M=64 h=3847 Z=48 lemma-hypothesis-holds=true h>=8CM=false : survivors=60 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=30
+refstep C=12 M=64 h=4621 Z=48 lemma-hypothesis-holds=true h>=8CM=false : survivors=48 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=24
+refstep C=12 M=64 h=5381 Z=48 lemma-hypothesis-holds=true h>=8CM=false : survivors=56 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=28
+refstep C=12 M=64 h=6151 Z=48 lemma-hypothesis-holds=true h>=8CM=true : survivors=48 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=24
+refstep C=12 M=64 h=6917 Z=48 lemma-hypothesis-holds=true h>=8CM=true : survivors=54 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=27
+refstep C=12 M=64 h=9221 Z=48 lemma-hypothesis-holds=true h>=8CM=true : survivors=48 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=24
+refstep C=12 M=64 h=30727 Z=48 lemma-hypothesis-holds=true h>=8CM=true : survivors=48 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=24
+refstep C=14 M=64 h=2689 Z=56 lemma-hypothesis-holds=false h>=8CM=false : survivors=84 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=42
+refstep C=14 M=64 h=4481 Z=56 lemma-hypothesis-holds=true h>=8CM=false : survivors=70 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=35
+refstep C=14 M=64 h=5381 Z=56 lemma-hypothesis-holds=true h>=8CM=false : survivors=56 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=28
+refstep C=14 M=64 h=6277 Z=56 lemma-hypothesis-holds=true h>=8CM=false : survivors=64 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=32
+refstep C=14 M=64 h=7177 Z=56 lemma-hypothesis-holds=true h>=8CM=true : survivors=56 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=28
+refstep C=14 M=64 h=8069 Z=56 lemma-hypothesis-holds=true h>=8CM=true : survivors=62 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=31
+refstep C=14 M=64 h=10753 Z=56 lemma-hypothesis-holds=true h>=8CM=true : survivors=56 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=28
+refstep C=14 M=64 h=35851 Z=56 lemma-hypothesis-holds=true h>=8CM=true : survivors=56 (all s mod h incl 0) NOT of form +-z0^-1,z0<=Z: 0 [] max z0 among survivors=28
+##### OFFSET1
+offset1 C=2 M=64 h=5147 q=2431 primes=[11, 13, 17] (h>=40CM:true, M>=64:true, p1=11 >=16:false) units y!=1: 1919 (sampled 1919) :
+  per-y bound |B|<=4q/M+g violated for 0 (y,z0) pairs; largest single bad set 221/2431 (y=222) -> bound 4/M+1/p1 = 0.1534 vs actual 0.0909
+  greedy 7-set adversary: max bad union 767/2431 = 0.3155 at z0=1 ; min good j count over z0 = 1664 ; bad fraction <= 7/8 holds: true
+offset1 C=2 M=64 h=10243 q=2431 primes=[11, 13, 17] (h>=40CM:true, M>=64:true, p1=11 >=16:false) units y!=1: 1919 (sampled 1919) :
+  per-y bound |B|<=4q/M+g violated for 0 (y,z0) pairs; largest single bad set 221/2431 (y=222) -> bound 4/M+1/p1 = 0.1534 vs actual 0.0909
+  greedy 7-set adversary: max bad union 767/2431 = 0.3155 at z0=1 ; min good j count over z0 = 1664 ; bad fraction <= 7/8 holds: true
+offset1 C=2 M=128 h=10243 q=2431 primes=[11, 13, 17] (h>=40CM:true, M>=64:true, p1=11 >=16:false) units y!=1: 1919 (sampled 1919) :
+  per-y bound |B|<=4q/M+g violated for 0 (y,z0) pairs; largest single bad set 221/2431 (y=222) -> bound 4/M+1/p1 = 0.1222 vs actual 0.0909
+  greedy 7-set adversary: max bad union 639/2431 = 0.2629 at z0=1 ; min good j count over z0 = 1792 ; bad fraction <= 7/8 holds: true
+offset1 C=2 M=128 h=20483 q=2431 primes=[11, 13, 17] (h>=40CM:true, M>=64:true, p1=11 >=16:false) units y!=1: 1919 (sampled 1919) :
+  per-y bound |B|<=4q/M+g violated for 0 (y,z0) pairs; largest single bad set 221/2431 (y=222) -> bound 4/M+1/p1 = 0.1222 vs actual 0.0909
+  greedy 7-set adversary: max bad union 639/2431 = 0.2629 at z0=1 ; min good j count over z0 = 1792 ; bad fraction <= 7/8 holds: true
+offset1 C=3 M=64 h=7681 q=4199 primes=[13, 17, 19] (h>=40CM:true, M>=64:true, p1=13 >=16:false) units y!=1: 3455 (sampled 3455) :
+  per-y bound |B|<=4q/M+g violated for 0 (y,z0) pairs; largest single bad set 323/4199 (y=324) -> bound 4/M+1/p1 = 0.1394 vs actual 0.0769
+  greedy 7-set adversary: max bad union 1223/4199 = 0.2913 at z0=1 ; min good j count over z0 = 2976 ; bad fraction <= 7/8 holds: true
+offset1 C=3 M=64 h=15361 q=4199 primes=[13, 17, 19] (h>=40CM:true, M>=64:true, p1=13 >=16:false) units y!=1: 3455 (sampled 3455) :
+  per-y bound |B|<=4q/M+g violated for 0 (y,z0) pairs; largest single bad set 323/4199 (y=324) -> bound 4/M+1/p1 = 0.1394 vs actual 0.0769
+  greedy 7-set adversary: max bad union 1223/4199 = 0.2913 at z0=1 ; min good j count over z0 = 2976 ; bad fraction <= 7/8 holds: true
+offset1 C=3 M=128 h=15361 q=4199 primes=[13, 17, 19] (h>=40CM:true, M>=64:true, p1=13 >=16:false) units y!=1: 3455 (sampled 3455) :
+  per-y bound |B|<=4q/M+g violated for 0 (y,z0) pairs; largest single bad set 323/4199 (y=324) -> bound 4/M+1/p1 = 0.1082 vs actual 0.0769
+  greedy 7-set adversary: max bad union 979/4199 = 0.2332 at z0=12 ; min good j count over z0 = 3220 ; bad fraction <= 7/8 holds: true
+offset1 C=3 M=128 h=30727 q=4199 primes=[13, 17, 19] (h>=40CM:true, M>=64:true, p1=13 >=16:false) units y!=1: 3455 (sampled 3455) :
+  per-y bound |B|<=4q/M+g violated for 0 (y,z0) pairs; largest single bad set 323/4199 (y=324) -> bound 4/M+1/p1 = 0.1082 vs actual 0.0769
+  greedy 7-set adversary: max bad union 971/4199 = 0.2312 at z0=2 ; min good j count over z0 = 3228 ; bad fraction <= 7/8 holds: true
+offset1 C=4 M=64 h=10243 q=7429 primes=[17, 19, 23] (h>=40CM:true, M>=64:true, p1=17 >=16:true) units y!=1: 6335 (sampled 6335) :
+  per-y bound |B|<=4q/M+g violated for 0 (y,z0) pairs; largest single bad set 437/7429 (y=438) -> bound 4/M+1/p1 = 0.1213 vs actual 0.0588
+  greedy 7-set adversary: max bad union 1973/7429 = 0.2656 at z0=1 ; min good j count over z0 = 5456 ; bad fraction <= 7/8 holds: true
+offset1 C=4 M=64 h=20483 q=7429 primes=[17, 19, 23] (h>=40CM:true, M>=64:true, p1=17 >=16:true) units y!=1: 6335 (sampled 6335) :
+  per-y bound |B|<=4q/M+g violated for 0 (y,z0) pairs; largest single bad set 437/7429 (y=438) -> bound 4/M+1/p1 = 0.1213 vs actual 0.0588
+  greedy 7-set adversary: max bad union 1973/7429 = 0.2656 at z0=1 ; min good j count over z0 = 5456 ; bad fraction <= 7/8 holds: true
+offset1 C=4 M=128 h=20483 q=7429 primes=[17, 19, 23] (h>=40CM:true, M>=64:true, p1=17 >=16:true) units y!=1: 6335 (sampled 6335) :
+  per-y bound |B|<=4q/M+g violated for 0 (y,z0) pairs; largest single bad set 437/7429 (y=438) -> bound 4/M+1/p1 = 0.0901 vs actual 0.0588
+  greedy 7-set adversary: max bad union 1525/7429 = 0.2053 at z0=1 ; min good j count over z0 = 5904 ; bad fraction <= 7/8 holds: true
+offset1 C=4 M=128 h=40961 q=7429 primes=[17, 19, 23] (h>=40CM:true, M>=64:true, p1=17 >=16:true) units y!=1: 6335 (sampled 6335) :
+  per-y bound |B|<=4q/M+g violated for 0 (y,z0) pairs; largest single bad set 437/7429 (y=438) -> bound 4/M+1/p1 = 0.0901 vs actual 0.0588
+  greedy 7-set adversary: max bad union 1525/7429 = 0.2053 at z0=1 ; min good j count over z0 = 5904 ; bad fraction <= 7/8 holds: true
+offset1 C=4 M=64 h=10243 q=323 primes=[17, 19] (h>=40CM:true, M>=64:true, p1=17 >=16:true) units y!=1: 287 (sampled 287) :
+  per-y bound |B|<=4q/M+g violated for 0 (y,z0) pairs; largest single bad set 19/323 (y=20) -> bound 4/M+1/p1 = 0.1213 vs actual 0.0588
+  greedy 7-set adversary: max bad union 85/323 = 0.2632 at z0=1 ; min good j count over z0 = 238 ; bad fraction <= 7/8 holds: true
+offset1 C=4 M=64 h=20483 q=323 primes=[17, 19] (h>=40CM:true, M>=64:true, p1=17 >=16:true) units y!=1: 287 (sampled 287) :
+  per-y bound |B|<=4q/M+g violated for 0 (y,z0) pairs; largest single bad set 19/323 (y=20) -> bound 4/M+1/p1 = 0.1213 vs actual 0.0588
+  greedy 7-set adversary: max bad union 85/323 = 0.2632 at z0=1 ; min good j count over z0 = 238 ; bad fraction <= 7/8 holds: true
+offset1 C=4 M=128 h=20483 q=323 primes=[17, 19] (h>=40CM:true, M>=64:true, p1=17 >=16:true) units y!=1: 287 (sampled 287) :
+  per-y bound |B|<=4q/M+g violated for 0 (y,z0) pairs; largest single bad set 19/323 (y=20) -> bound 4/M+1/p1 = 0.0901 vs actual 0.0588
+  greedy 7-set adversary: max bad union 55/323 = 0.1703 at z0=1 ; min good j count over z0 = 268 ; bad fraction <= 7/8 holds: true
+offset1 C=4 M=128 h=40961 q=323 primes=[17, 19] (h>=40CM:true, M>=64:true, p1=17 >=16:true) units y!=1: 287 (sampled 287) :
+  per-y bound |B|<=4q/M+g violated for 0 (y,z0) pairs; largest single bad set 19/323 (y=20) -> bound 4/M+1/p1 = 0.0901 vs actual 0.0588
+  greedy 7-set adversary: max bad union 55/323 = 0.1703 at z0=1 ; min good j count over z0 = 268 ; bad fraction <= 7/8 holds: true
+offset1 C=4 M=64 h=10243 q=17 primes=[17] (h>=40CM:true, M>=64:true, p1=17 >=16:true) units y!=1: 15 (sampled 15) :
+  per-y bound |B|<=4q/M+g violated for 0 (y,z0) pairs; largest single bad set 1/17 (y=2) -> bound 4/M+1/p1 = 0.1213 vs actual 0.0588
+  greedy 7-set adversary: max bad union 1/17 = 0.0588 at z0=1 ; min good j count over z0 = 16 ; bad fraction <= 7/8 holds: true
+offset1 C=4 M=64 h=20483 q=17 primes=[17] (h>=40CM:true, M>=64:true, p1=17 >=16:true) units y!=1: 15 (sampled 15) :
+  per-y bound |B|<=4q/M+g violated for 0 (y,z0) pairs; largest single bad set 1/17 (y=2) -> bound 4/M+1/p1 = 0.1213 vs actual 0.0588
+  greedy 7-set adversary: max bad union 1/17 = 0.0588 at z0=1 ; min good j count over z0 = 16 ; bad fraction <= 7/8 holds: true
+offset1 C=4 M=128 h=20483 q=17 primes=[17] (h>=40CM:true, M>=64:true, p1=17 >=16:true) units y!=1: 15 (sampled 15) :
+  per-y bound |B|<=4q/M+g violated for 0 (y,z0) pairs; largest single bad set 1/17 (y=2) -> bound 4/M+1/p1 = 0.0901 vs actual 0.0588
+  greedy 7-set adversary: max bad union 1/17 = 0.0588 at z0=1 ; min good j count over z0 = 16 ; bad fraction <= 7/8 holds: true
+offset1 C=4 M=128 h=40961 q=17 primes=[17] (h>=40CM:true, M>=64:true, p1=17 >=16:true) units y!=1: 15 (sampled 15) :
+  per-y bound |B|<=4q/M+g violated for 0 (y,z0) pairs; largest single bad set 1/17 (y=2) -> bound 4/M+1/p1 = 0.0901 vs actual 0.0588
+  greedy 7-set adversary: max bad union 1/17 = 0.0588 at z0=1 ; min good j count over z0 = 16 ; bad fraction <= 7/8 holds: true
+offset1 C=5 M=64 h=12809 q=20677 primes=[23, 29, 31] (h>=40CM:true, M>=64:true, p1=23 >=16:true) units y!=1: 18479 (sampled 402) :
+  per-y bound |B|<=4q/M+g violated for 0 (y,z0) pairs; largest single bad set 673/20677 (y=2473) -> bound 4/M+1/p1 = 0.1060 vs actual 0.0325
+  greedy 7-set adversary: max bad union 4495/20677 = 0.2174 at z0=2 ; min good j count over z0 = 16182 ; bad fraction <= 7/8 holds: true
+offset1 C=5 M=64 h=25601 q=20677 primes=[23, 29, 31] (h>=40CM:true, M>=64:true, p1=23 >=16:true) units y!=1: 18479 (sampled 402) :
+  per-y bound |B|<=4q/M+g violated for 0 (y,z0) pairs; largest single bad set 667/20677 (y=208) -> bound 4/M+1/p1 = 0.1060 vs actual 0.0323
+  greedy 7-set adversary: max bad union 4495/20677 = 0.2174 at z0=3 ; min good j count over z0 = 16182 ; bad fraction <= 7/8 holds: true
+offset1 C=5 M=128 h=25601 q=20677 primes=[23, 29, 31] (h>=40CM:true, M>=64:true, p1=23 >=16:true) units y!=1: 18479 (sampled 402) :
+  per-y bound |B|<=4q/M+g violated for 0 (y,z0) pairs; largest single bad set 667/20677 (y=16009) -> bound 4/M+1/p1 = 0.0747 vs actual 0.0323
+  greedy 7-set adversary: max bad union 2558/20677 = 0.1237 at z0=1 ; min good j count over z0 = 18119 ; bad fraction <= 7/8 holds: true
+offset1 C=5 M=128 h=51203 q=20677 primes=[23, 29, 31] (h>=40CM:true, M>=64:true, p1=23 >=16:true) units y!=1: 18479 (sampled 402) :
+  per-y bound |B|<=4q/M+g violated for 0 (y,z0) pairs; largest single bad set 667/20677 (y=16009) -> bound 4/M+1/p1 = 0.0747 vs actual 0.0323
+  greedy 7-set adversary: max bad union 2593/20677 = 0.1254 at z0=1 ; min good j count over z0 = 18084 ; bad fraction <= 7/8 holds: true
+offset1 C=6 M=64 h=15361 q=33263 primes=[29, 31, 37] (h>=40CM:true, M>=64:true, p1=29 >=16:true) units y!=1: 30239 (sampled 404) :
+  per-y bound |B|<=4q/M+g violated for 0 (y,z0) pairs; largest single bad set 1075/33263 (y=22028) -> bound 4/M+1/p1 = 0.0970 vs actual 0.0323
+  greedy 7-set adversary: max bad union 7130/33263 = 0.2144 at z0=19 ; min good j count over z0 = 26133 ; bad fraction <= 7/8 holds: true
+offset1 C=6 M=64 h=30727 q=33263 primes=[29, 31, 37] (h>=40CM:true, M>=64:true, p1=29 >=16:true) units y!=1: 30239 (sampled 404) :
+  per-y bound |B|<=4q/M+g violated for 0 (y,z0) pairs; largest single bad set 1073/33263 (y=3220) -> bound 4/M+1/p1 = 0.0970 vs actual 0.0323
+  greedy 7-set adversary: max bad union 7141/33263 = 0.2147 at z0=1 ; min good j count over z0 = 26122 ; bad fraction <= 7/8 holds: true
+offset1 C=6 M=128 h=30727 q=33263 primes=[29, 31, 37] (h>=40CM:true, M>=64:true, p1=29 >=16:true) units y!=1: 30239 (sampled 404) :
+  per-y bound |B|<=4q/M+g violated for 0 (y,z0) pairs; largest single bad set 1073/33263 (y=3220) -> bound 4/M+1/p1 = 0.0657 vs actual 0.0323
+  greedy 7-set adversary: max bad union 4138/33263 = 0.1244 at z0=1 ; min good j count over z0 = 29125 ; bad fraction <= 7/8 holds: true
+offset1 C=6 M=128 h=61441 q=33263 primes=[29, 31, 37] (h>=40CM:true, M>=64:true, p1=29 >=16:true) units y!=1: 30239 (sampled 404) :
+  per-y bound |B|<=4q/M+g violated for 0 (y,z0) pairs; largest single bad set 1073/33263 (y=3220) -> bound 4/M+1/p1 = 0.0657 vs actual 0.0323
+  greedy 7-set adversary: max bad union 4181/33263 = 0.1257 at z0=1 ; min good j count over z0 = 29082 ; bad fraction <= 7/8 holds: true
+offset1 C=8 M=64 h=20483 q=65231 primes=[37, 41, 43] (h>=40CM:true, M>=64:true, p1=37 >=16:true) units y!=1: 60479 (sampled 151) :
+  per-y bound |B|<=4q/M+g violated for 0 (y,z0) pairs; largest single bad set 2076/65231 (y=53463) -> bound 4/M+1/p1 = 0.0895 vs actual 0.0318
+  greedy 7-set adversary: max bad union 13793/65231 = 0.2114 at z0=14 ; min good j count over z0 = 51438 ; bad fraction <= 7/8 holds: true
+offset1 C=8 M=64 h=40961 q=65231 primes=[37, 41, 43] (h>=40CM:true, M>=64:true, p1=37 >=16:true) units y!=1: 60479 (sampled 151) :
+  per-y bound |B|<=4q/M+g violated for 0 (y,z0) pairs; largest single bad set 2079/65231 (y=14344) -> bound 4/M+1/p1 = 0.0895 vs actual 0.0319
+  greedy 7-set adversary: max bad union 13769/65231 = 0.2111 at z0=5 ; min good j count over z0 = 51462 ; bad fraction <= 7/8 holds: true
+offset1 C=8 M=128 h=40961 q=65231 primes=[37, 41, 43] (h>=40CM:true, M>=64:true, p1=37 >=16:true) units y!=1: 60479 (sampled 151) :
+  per-y bound |B|<=4q/M+g violated for 0 (y,z0) pairs; largest single bad set 1051/65231 (y=13477) -> bound 4/M+1/p1 = 0.0583 vs actual 0.0161
+  greedy 7-set adversary: max bad union 6999/65231 = 0.1073 at z0=13 ; min good j count over z0 = 58232 ; bad fraction <= 7/8 holds: true
+offset1 C=8 M=128 h=81929 q=65231 primes=[37, 41, 43] (h>=40CM:true, M>=64:true, p1=37 >=16:true) units y!=1: 60479 (sampled 151) :
+  per-y bound |B|<=4q/M+g violated for 0 (y,z0) pairs; largest single bad set 1038/65231 (y=23473) -> bound 4/M+1/p1 = 0.0583 vs actual 0.0159
+  greedy 7-set adversary: max bad union 6988/65231 = 0.1071 at z0=7 ; min good j count over z0 = 58243 ; bad fraction <= 7/8 holds: true
+DONE

@@ -1,0 +1,1 @@
+n=8 H=24: primitive sets=734975, tight=1, below=0, denominator-lemma violations=0, smallest ML>1/(n+1) = 2/17 (2/(2n+1)=2/17) e.g. [1, 2, 3, 4, 5, 6, 7, 16]; tight sets [[1, 2, 3, 4, 5, 6, 7, 8]]

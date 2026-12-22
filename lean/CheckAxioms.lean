@@ -1,6 +1,6 @@
-import LonelyRunnerNP.LonelyNP
-import LonelyRunnerNP.LonelyNPSharp
-import LonelyRunnerNP.LonelyNPRegime
+import LRSpectrumFull.LonelyNP
+import LRSpectrumFull.LonelyNPSharp
+import LRSpectrumFull.LonelyNPRegime
 
 -- Axiom check for every main theorem (the two source files also end with their own #print axioms lines).
 open LonelyNP in

@@ -1,0 +1,4 @@
+n=6 H=52: 1 values with reduced form s/(n s+0): s in [1]
+n=6 H=52: 12 values with reduced form s/(n s+1): s in [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+n=6 H=52: 4 values with reduced form s/(n s+3): s in [5, 8, 11, 14]
+N1-sets 8229989 survivors 396

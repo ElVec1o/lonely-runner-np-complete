@@ -1,0 +1,3 @@
+selftest ml1 OK (200 random sets vs lcm-grid)
+ML2 of rows (1,0),(0,1),(1,1),(1,-1) = 1/4
+selftest done

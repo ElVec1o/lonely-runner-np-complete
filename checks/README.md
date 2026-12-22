@@ -67,3 +67,40 @@ excerpts; a pass of a grid check is a statement about the tested parameters only
 test what was not run (for example the real parameters of the polynomial-size inapproximability construction, the
 sharp-endpoint gap control at the exact kappa, and the end-to-end decision of the real coprime reduction), and that the
 answers "no" of the deciders are exhaustive searches that are validated but not certified.
+
+## Added in 1.2.0 (checks behind the long versions of Paper A and Paper B)
+
+All programs: exact integer arithmetic (i64, i128 or u128 with overflow checks on; a failed check aborts), no floating
+point in any decision (floating point appears only in printing). Build single files with
+`rustc -O -C overflow-checks=on <file>.rs -o <name>`; the directories with a `Cargo.toml` build with `cargo build --release --offline`
+(no external crates). Usage (modes and arguments) is in the header comment and the argument parsing of each `main`.
+Binaries, run scripts and watcher files are not included; `logs/` holds the small output files (`*.out`) of the runs.
+Programs written by the run that derived a statement are listed first in each group; the reviewing runs wrote their own
+code from the definitions, and share no code with them unless stated. A pass of a finite check is a statement about the
+tested parameters only. The mapping below is taken from the reports of the runs; it refers to the statements of the long
+papers by content, not by number.
+
+| Directory | Program(s) | What it checks |
+|---|---|---|
+| `pinned_anchor_check/` | `pinned.rs` | Paper B, pinned instances: the anchor {1,...,a-1, 2a} has exactly two maximisers, the pinning lemma, the reduction at the threshold 2/(2a+1)-type values and the refined clock barrier, with controls |
+| `pinned_anchor_review/` | `rv.rs`, `ub.rs` | independent re-implementation: pinning lemma for a = 4..60, the pinned reduction with three deciders agreeing on small instances, controls that must fail, and the bound on units in a short initial segment (215,760 exact cases) |
+| `window_check/` | `window.rs` | Paper B, windows: pinned instances as systems of incongruences (one speed realises any residue class), kill-set sizes, small-case decisions of the covering criterion |
+| `window_review/` | `window_review.rs` | independent exact code for the window statements, with failing controls |
+| `per_state_survivors/` | `surv.rs`, `killer.rs` | Paper A, per-state families (exponent 1/2): survivors of the per-state reference families at idealised states, and which families kill the states that are not natural |
+| `per_state_tests/` | `ns.rs`, `lem.rs`, `full.rs`, `cert.rs` | independent tests of the natural-states hypothesis (207 runs, C = 2..64), brute force of the reference-step and offset lemmas, the full per-state reduction at toy size with an exact interval-refinement decider, and the classes killed by the reference families |
+| `per_state_theorem/` | `full_reference.rs`, `nsk.rs` | the enlarged reference set (u = kh + c') for which the natural-states statement becomes a theorem, exact survivor sets, toy end-to-end instances with the shorter clock |
+| `per_state_theorem_review/` | `ns_review.rs` | review run of the previous item: residue collapse (exhaustive over coprime cases), survivor counts, the failure for K = 5, toy instances |
+| `per_state_paper_review/` | `review.rs` | review of the per-state subsection as written: exhaustive survivor checks, size tables, yes-instance decisions at small parameters |
+| `coprime_shifts_construction/` | `coprime.rs` | Paper A, pairwise coprime speeds below 3/8: pinning certificates, the transfer on real pairwise coprime lifted sets (550 sets), controls |
+| `coprime_shifts_review/` | `review.rs`, `basem_check.py`, `certificates.txt`, `P_*.txt` | independent verification of the certificates (exact rational arithmetic; the certificate sets of the rows at 1/10 and of the gap pair are in the text files); `basem_check.py` is a short exact re-check of the divisibility lemma (Python, integers and fractions, seconds) |
+| `pi2_construction/` | `pi2.rs` | Paper A, all starting positions: the matrix construction behind the Pi_2 reduction, rows nonzero and distinct up to sign, exact kernel, bound on the constant, 700 lattices, exact covering radii in a small case |
+| `pi2_paperA_check/` | `pi2_paperA.rs` | the same checks as inserted in the paper, plus the exponent refinement on 200 Haviv-Regev-type lattices |
+| `pi2_review/` | `review.rs` | review run: 450 identity checks of the Haviv-Regev form, 400 graph-to-matrix checks, 60 formula-versus-grid checks |
+| `spectrum_gap/` | `main.rs`, `Cargo.toml` | Paper B, spectrum near the bound: exact search over sets of n = 4..8 speeds (values above 1/(n+1) that break the 2/(2n+1) pattern for n = 6, 7), merging and denominator lemmas on data |
+| `spectrum_gap_review/` | `main.rs` | independent decider confirming the window tables and the two counterexample sets of the previous item |
+| `spectrum_extension/` | `main.rs`, `Cargo.toml` | exact comparison of two relative spectra in codimension 2 over the tori tested (2,225,259 tori) |
+| `spectrum_extension_review/` | `main.rs`, `Cargo.toml` | independent exact review of the previous item (595,333 matrices for the line statement) |
+| `referee_checks_paperB_first/` | `main.rs`, `Cargo.toml` | referee checks of Paper B: window tables, tight-set counts, families, pinning and the one-speed law, re-derived from the definitions |
+| `referee_checks_paperB_second/` | `main.rs`, `Cargo.toml` | a second referee pass over Paper B: numbers quoted in the text, Table counts, pinning and kill classes |
+
+The Lean files do not depend on any of these programs. The paper appendices list what was not run.

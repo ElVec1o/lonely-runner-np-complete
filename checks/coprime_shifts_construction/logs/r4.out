@@ -1,0 +1,23 @@
+== d=1/3 m=23 r=10
+P=[6, 29, 31, 47] pinned=true eta=7/3243
+capped_main=0 capped_ctrl1=7 instances=150 noncoprime_skipped=0 yes_premise=65 compl_viol=0 G_true=86 sound_viol=0 base_no(ML<del-m*eta)=41 ctrl_noP_flips=41 ctrl_e1_answer_differs=57 G_differs_from[ML(A)>=del]=15
+== d=2/5 m=11 r=3
+P=[2, 13, 31] pinned=true eta=3/715
+capped_main=0 capped_ctrl1=4 instances=150 noncoprime_skipped=0 yes_premise=29 compl_viol=0 G_true=45 sound_viol=0 base_no(ML<del-m*eta)=97 ctrl_noP_flips=97 ctrl_e1_answer_differs=32 G_differs_from[ML(A)>=del]=3
+== d=1/4 m=17 r=8
+P=[12, 29, 31, 37, 41, 61] pinned=true eta=3/2788
+capped_main=0 capped_ctrl1=7 instances=150 noncoprime_skipped=0 yes_premise=104 compl_viol=0 G_true=127 sound_viol=0 base_no(ML<del-m*eta)=17 ctrl_noP_flips=17 ctrl_e1_answer_differs=21 G_differs_from[ML(A)>=del]=2
+== d=3/10 m=19 r=9
+P=[12, 31, 37, 41, 43] pinned=true eta=13/8170
+capped_main=0 capped_ctrl1=3 instances=100 noncoprime_skipped=0 yes_premise=59 compl_viol=0 G_true=67 sound_viol=0 base_no(ML<del-m*eta)=28 ctrl_noP_flips=28 ctrl_e1_answer_differs=34 G_differs_from[ML(A)>=del]=1
+== gap certificates (dY,dN) for Theorem quarter transfer
+-- 9/20 27/100
+-- 19/40 13/50
+cert dY=2/5 dN=7/25 m=17 r=8 |P|=87 maxP=2309 E=18 pinned=true worst_eta=56/969425 (~0.000058) eta*m=0.000982 pairwise_coprime=true good_at_star=true
+cert dY=2/5 dN=7/25 m=19 r=9 |P|=95 maxP=2999 E=18 pinned=true worst_eta=67/1319075 (~0.000051) eta*m=0.000965 pairwise_coprime=true good_at_star=true
+-- 2/5 7/25
+== delta=1/10 retry
+cert dY=1/10 dN=1/10 m=11 r=2 |P|=697 maxP=10091 E=2520 pinned=true worst_eta=9/100910 (~0.000089) eta*m=0.000981 pairwise_coprime=true good_at_star=true
+cert dY=1/10 dN=1/10 m=13 r=6 |P|=1338 maxP=20173 E=5040 pinned=true worst_eta=9/201730 (~0.000045) eta*m=0.000580 pairwise_coprime=true good_at_star=true
+== anchor a=5 (n=5)
+V=[1, 2, 3, 4, 10] ML=2/11 MLforall_UB=2/11 (=0.181818) at s=(0,[0, 0, 0, 0])/1 certified_LB=0.175481 cells=27217 UB==ML:true

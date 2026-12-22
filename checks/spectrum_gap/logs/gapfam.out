@@ -1,0 +1,11 @@
+gapfam n=4 B=28 hits=0 distinct=0
+gapfam n=5 B=35 hits=0 distinct=0
+gapfam n=6 B=42 hits=0 distinct=0
+gapfam n=7 B=49 hits=1 distinct=1
+  3/23  [1, 2, 3, 4, 5, 7, 18]
+  MIN 3/23 [1, 2, 3, 4, 5, 7, 18]  (1/(n+1)=1/8)
+gapfam n=8 B=56 hits=0 distinct=0
+gapfam n=9 B=63 hits=0 distinct=0
+gapfam n=10 B=70 hits=0 distinct=0
+gapfam n=11 B=77 hits=0 distinct=0
+gapfam n=12 B=84 hits=0 distinct=0
