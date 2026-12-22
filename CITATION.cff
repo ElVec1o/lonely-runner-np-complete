@@ -16,7 +16,6 @@ authors:
 license: CC-BY-4.0
 version: 1.2.0
 doi: 10.5281/zenodo.25525017
-# RELEASE: date-released below is the date of version 1.0.1 and MUST be set to the day of the v1.2.0 release before tagging (not a future date).
 date-released: 2026-12-22
 repository-code: "https://github.com/ElVec1o/lonely-runner-np-complete"
 identifiers:

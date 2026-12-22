@@ -1,6 +1,6 @@
 # Deciding loneliness is NP-complete: papers, Lean 4 sources and exact checks
 
-Author: Vico Bonfioli (GitHub: ElVec1o). Version 1.2.0 (<date to be filled at release>). Earlier versions: 1.0.0 and 1.0.1 (both 2026-12-22).
+Author: Vico Bonfioli (GitHub: ElVec1o). Version 1.2.0 (2026-12-22). Earlier versions: 1.0.0 and 1.0.1 (both 2026-12-22).
 Not peer reviewed; no human referee has read these papers. Licence: code Apache-2.0, papers and text CC-BY-4.0 (see `LICENSE.md`).
 
 ## What this archive is
