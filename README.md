@@ -115,6 +115,6 @@ human referee; only the parts listed in `RESULTS.md` have been machine-checked.
 - Concept DOI (all versions): https://doi.org/10.5281/zenodo.25525017
 - 1.0.0: https://doi.org/10.5281/zenodo.25525018
 - 1.0.1: https://doi.org/10.5281/zenodo.25526944
-- 1.2.0 (this release): version DOI to be added at release. (An intermediate state numbered 1.1.0 was not archived; its content is in 1.2.0.)
+- 1.2.0 (this release, 2026-12-22 UTC): version DOI 10.5281/zenodo.25546805. (An intermediate state numbered 1.1.0 was not archived; its content is in 1.2.0.)
 
 See `CITATION.cff`. No priority claim is made.
