@@ -1,8 +1,8 @@
 #!/bin/bash
-# Compile the three original Lean files, the axiom check and the full axiom audit with raw `lean`, one process at a time.
+# Compile the 36 Lean modules, the axiom check and the full axiom audit with raw `lean`, one process at a time.
 # Requires: Lean v4.30.0 (see lean/lean-toolchain) and a Mathlib v4.30.0 checkout with built oleans.
 # usage: scripts/check_lean.sh /path/to/mathlib-project   (a Lake project whose .lake/packages holds Mathlib etc.)
-# Do NOT run a bare `lake build` if memory is tight: one Lean process of this project needs about 3.5 to 6 GB.
+# Do NOT run a bare `lake build` if memory is tight: one Lean process of this project was measured at 4 to 10 GB (single module builds up to 10.2 GB).
 # The script compiles the modules of lean/LRSpectrumFull in dependency order (the order of lean/LRSpectrumFull.lean is
 # NOT a dependency order for every line; the list below is), then CheckAxioms and AxiomAudit.
 set -eu

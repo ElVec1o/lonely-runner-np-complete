@@ -1,4 +1,4 @@
-// nsk.rs -- seat the earlier run. Exact integer test of Hypothesis NS for several reference sets.
+// nsk.rs -- exact integer test of Hypothesis NS for several reference sets.
 // usage: nsk C M h K Z mode [maxprint]
 //   mode: full   : u = k h + c', 0 <= k <= 2C-2, c' in [ceil(h/M), floor(h/2)]   (the new reference, Thm NS-full)
 //         old    : u = b' (b'^-1 c' mod h), 1 <= b' <= 2C-1, same c'               (the earlier run's V_ref)

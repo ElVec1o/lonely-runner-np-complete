@@ -28,11 +28,20 @@ Version 1.0.1 additions (the v1.0.0 records above and the v1.0.0 build-record fi
 Version 1.2.0 (the v1.0.0 and v1.0.1 records above are kept unchanged):
 
 5. The Lean sources moved to lean/LRSpectrumFull/ (37 files, library LRSpectrumFull, one file per module). All 37 files are
-   byte-identical copies of the files of the development tree (programme/lean-mathlib/LRSpectrumFull); no import line was changed.
+   byte-identical copies of the files of the development tree; no import line was changed.
+   Three comment lines (LonelyNPPin.lean lines 623 and 1073, CxRed.lean line 662) are historic comments naming internal review
+   runs; they were kept so that the files stay byte-identical; code unchanged.
    The three files of 1.0.0/1.0.1 (LonelyNP, LonelyNPSharp, LonelyNPRegime) are therefore the development files; compared with the
    copies of 1.0.1 only the import lines differ (LonelyRunnerNP.* became LRSpectrumFull.*).
    lean/LonelyRunnerNP/ and lean/LonelyRunnerNP.lean were removed; lean/LRSpectrumFull.lean (root module importing all 37 files),
-   lean/lakefile.toml (library LRSpectrumFull), lean/CheckAxioms.lean (import lines only) and scripts/check_lean.sh were adapted.
+   lean/lakefile.toml (package and library LRSpectrumFull, the same file as in the development tree), lean/CheckAxioms.lean (import lines only) and scripts/check_lean.sh were adapted.
    lean/lean-toolchain and lean/lake-manifest.json are unchanged.
    Not rebuilt for this record: the Lean files of the 1.2.0 tree were built module by module in the development project
    (see PROVENANCE.md); the archive layout was checked by reading the import lines only.
+6. Packaging fixes before the 1.2.0 tag: the Cargo projects spectrum_gap, spectrum_extension, spectrum_extension_review,
+   referee_checks_paperB_first and referee_checks_paperB_second got a [[bin]] section (path = "main.rs") so that
+   `cargo build --release --offline` works; the packages of spectrum_extension_review, revised_constructions_review and
+   referee_checks_paperB_second were renamed to role names (Cargo.toml and Cargo.lock only); comments and wording in
+   checks/README.md, checks/per_state_theorem/nsk.rs and checks/coprime_shifts_review/basem_check.py were corrected; no code logic
+   was changed. scripts/set_release_date.sh (no argument) fills the release date (UTC) and regenerates SHA256SUMS.
+   README.md now lists the 37 Lean files with their line counts. The Lean files were not touched.

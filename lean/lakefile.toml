@@ -1,4 +1,4 @@
-name = "LonelyRunnerNP"
+name = "LRSpectrumFull"
 defaultTargets = ["LRSpectrumFull"]
 
 [[require]]

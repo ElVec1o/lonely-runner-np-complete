@@ -5,3 +5,7 @@ edition = "2021"
 [profile.release]
 opt-level = 3
 overflow-checks = true
+
+[[bin]]
+name = "chk"
+path = "main.rs"

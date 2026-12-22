@@ -9,7 +9,7 @@ Build (single files): `rustc -O -C overflow-checks=on <file>.rs -o <name>`.
 Build (`exact_bignum`): `cd exact_bignum && cargo build --release --offline` (crates `num-bigint`, `num-integer`,
 `num-traits`, `num-rational` must be in the local cargo registry; drop `--offline` to fetch them). Binaries:
 `exact` (main), `spec`, `hit`, `fam`. Usage of each program: see the header comment and the argument parsing at
-the top of `main`. The seat scripts that ran the full sweeps are not included.
+the top of `main`. The check scripts that ran the full sweeps are not included.
 
 | Directory | Program | Role, and the statement of the paper it supports (section "Computational checks") |
 |---|---|---|
@@ -40,8 +40,8 @@ tested parameters only.
 
 ## Added in 1.1.0 (checks behind Paper A, version 1.1.0)
 
-The mapping below uses the section names and the appendix "Computational checks" of the 38-page paper
-(`paper/paper.pdf`). Programs written by the run that wrote the construction are listed first in each pair, the
+The mapping below uses the section names and the appendix "Computational checks" of the long Paper A
+(`paper/long-A.pdf`). Programs written by the run that wrote the construction are listed first in each pair, the
 independent re-implementation by the reviewing run second; the reviewing programs share no code with the first ones.
 All programs: exact integers (i128 or u128 with checked operations, overflow aborts the run; `part078` uses
 arbitrary-precision integers), no floating point in any decision. Build single files with
@@ -54,11 +54,11 @@ the numbers in the paper come from the complete runs.
 |---|---|---|
 | `dp_exact_value/` | `dp.rs`: interval-sweep decider (exact closed set of good times, classified empty / points / interval) and the candidate-enumeration decider of the NP section, on the extended systems | Exact value, Section "DP-completeness": Proposition on three-valued systems, first run (value classes ML = 1/M, ML = beta, ML < beta; controls) |
 | `dp_exact_value_review/` | `main.rs` (own decider and generator; modes `selftest`, `small`, `coupled`), `loglog.rs` (integer bookkeeping of sizes for the log log statement) | Exact value, second run: ML({1..n}) = 1/(n+1) self-tests, dilated-clock random sets, all four satisfiable/unsatisfiable combinations at M = 11, 23, 33, 36; coupled clause at M = 36 |
-| `long_clock_gap/` | `gapc.rs` (exact tests of the long-clock layered-exclusion gap construction), `poly.rs` (brute-force classification of the maps f on {+-1}^k satisfying the antipodal and square relations) | Inapproximability, Section "Inapproximability within every constant and n^(1/5-eps)": Proposition on the long-clock gap (C = 2, 3, 4, 5), Lemma on the long clock, Lemma on the polynomial maps |
+| `long_clock_gap/` | `gapc.rs` (exact tests of the long-clock layered-exclusion gap construction), `poly.rs` (brute-force classification of the maps f on {+-1}^k satisfying the antipodal and square relations) | Inapproximability, Section "Inapproximability within every constant and n^(1/3-eps)": Proposition on the long-clock gap (C = 2, 3, 4, 5), Lemma on the long clock, Lemma on the polynomial maps |
 | `long_clock_gap_review/` | `d86.rs` (modes `gap`, `enumgap`, `lemma1`, `poly`, `amp`) | Same statements by the independent run; also Section "Large thresholds: the gap (1/4,1/2)": Proposition on the odd partition gap (81 instances, 358 vectors) and on amplification (2273 pairs) |
 | `all_starting_configs/` | `d083.rs` (modes `shifts2`, `shifts3`, `shifts4`, `transfer`, `lift`): exact values of ML over all starting configurations at rational shifts, with grid upper bounds and Lipschitz lower bounds | Remark on all starting configurations: table of triples and quadruples, two-speed formula; also the first run of the lifting and transfer tests of Section "Pairwise coprime speeds" |
 | `coprime_review/` | `main.rs` + `bits.rs` + `shifts.rs` (modes `lift`, `schain`, `transfer`, `toy`, `bits`, `shifts2`, `shifts3`, `shifts4`, `a3`, `geo`) | Pairwise coprime speeds: Lemma on the lift (20 000 pairs), Lemma on the chain (50 210 grid points), transfer (1500 systems), toy reductions (291 instances), bit lengths of the full reduction; re-evaluation of the all-starting-configurations table |
-| `revised_constructions/` | `d078.rs` (structured lemma-free decider and size tables), `part/` (the arbitrary-precision decider `part078` as a Cargo project, with the closed-form-depth assertions) | Closed-form depths (Lemma on depths and the gap section): 5976 + 106 instances and 570 gap instances against the definitions by minimality; the same programs also test the revised explicit-parameter constructions of the thresholds c/(n+1), which belong to the companion paper (in preparation) |
+| `revised_constructions/` | `d078.rs` (structured lemma-free decider and size tables), `part/` (the arbitrary-precision decider `part078` as a Cargo project, with the closed-form-depth assertions) | Closed-form depths (Lemma on depths and the gap section): 5976 + 106 instances and 570 gap instances against the definitions by minimality; the same programs also test the revised explicit-parameter constructions of the thresholds c/(n+1), which belong to Paper B (`paper/long-B.pdf`) |
 | `revised_constructions_review/` | `src/main.rs` with `depths.rs`, `sizes.rs`, `sec8.rs`, `thmf.rs`, `runs.rs`, `util.rs` (modes `depths`, `gap`, `validate`, `sec8`, `thmf`, `primes`, `sizes`) | Closed-form depths: 2 017 514 parameter sets and 400 000 gap cases compared with the definitions by minimality, with controls; the modes `sec8`, `thmf`, `primes`, `sizes` test the thresholds c/(n+1) constructions of the companion paper and are not used by Paper A |
 | `final_checks_paperA/` | `d095.rs` (modes `depths`, `depths0`, `gapdepths`, `reduce`, `gap`, `example`, `chain`, `longclock`, `lift`) | Final cross-checks of Paper A: closed-form depths, the all-delta reduction at several thresholds, the chain lemma on its window and its sharpness, the long-clock lemma, the lifting lemma, with controls |
 

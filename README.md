@@ -1,6 +1,6 @@
 # Deciding loneliness is NP-complete: papers, Lean 4 sources and exact checks
 
-Author: Vico Bonfioli (GitHub: ElVec1o). Version 1.2.0 (date: to be filled at release). Earlier versions: 1.0.0 and 1.0.1 (both 2026-12-22).
+Author: Vico Bonfioli (GitHub: ElVec1o). Version 1.2.0 (<date to be filled at release>). Earlier versions: 1.0.0 and 1.0.1 (both 2026-12-22).
 Not peer reviewed; no human referee has read these papers. Licence: code Apache-2.0, papers and text CC-BY-4.0 (see `LICENSE.md`).
 
 ## What this archive is
@@ -23,16 +23,60 @@ conjecture. The long papers are archived long versions; short papers will follow
 - `paper/` : `long-A.tex`, `long-A.pdf`, `long-B.tex`, `long-B.pdf`; `archive/paper_v1.0.1.pdf` is the paper of version 1.0.1.
 - `lean/` : the Lean 4 project. `lean/LRSpectrumFull/` holds 37 files (36 modules and `AxiomAudit.lean`), `lean/LRSpectrumFull.lean`
   imports all of them, `CheckAxioms.lean` is the `#print axioms` file of version 1.0.x, `lakefile.toml`, `lean-toolchain`
-  (Lean v4.30.0) and `lake-manifest.json` (Mathlib v4.30.0). The Lean files are byte-identical to the files of the development tree.
+  (Lean v4.30.0) and `lake-manifest.json` (Mathlib v4.30.0). The Lean files are byte-identical to the files of the development tree; three comment lines
+  (`LonelyNPPin.lean` lines 623 and 1073, `CxRed.lean` line 662) are historic comments naming internal review runs; code unchanged.
 - `checks/` : Rust sources of the exact checks and small logs; `checks/README.md` says what each program checks.
 - `RESULTS.md` : one row per numbered statement of the two papers with its hypotheses, status, imports, location and related work.
   `PROVENANCE.md` : how the results were produced and checked, run by run, what was not run, and what was not read.
-- `build-record/` : logs of the clean checks of 1.0.0 and 1.0.1 and `CHANGES.txt`. `scripts/check_lean.sh`, `SHA256SUMS`.
+- `build-record/` : logs of the clean checks of 1.0.0 and 1.0.1 and `CHANGES.txt`. `scripts/check_lean.sh`, `scripts/set_release_date.sh` (release bookkeeping), `SHA256SUMS`.
+
+## The 37 Lean files (`lean/LRSpectrumFull/`, line counts by `wc -l`)
+
+| File | Lines |
+|---|---|
+| `AxiomAudit.lean` | 78 |
+| `CxCore.lean` | 975 |
+| `CxGap.lean` | 703 |
+| `CxGap2.lean` | 308 |
+| `CxGap3.lean` | 615 |
+| `CxGap4.lean` | 388 |
+| `CxGap5.lean` | 279 |
+| `CxGap5b.lean` | 297 |
+| `CxGap5c.lean` | 208 |
+| `CxGap5d.lean` | 434 |
+| `CxGapExp.lean` | 230 |
+| `CxLib.lean` | 249 |
+| `CxNP.lean` | 429 |
+| `CxRed.lean` | 713 |
+| `LonelyNP.lean` | 2149 |
+| `LonelyNPCnf.lean` | 147 |
+| `LonelyNPCnf2.lean` | 191 |
+| `LonelyNPCoprime.lean` | 715 |
+| `LonelyNPDP.lean` | 657 |
+| `LonelyNPDP2.lean` | 938 |
+| `LonelyNPGap.lean` | 1295 |
+| `LonelyNPGap2.lean` | 1016 |
+| `LonelyNPNS.lean` | 397 |
+| `LonelyNPNS2.lean` | 541 |
+| `LonelyNPNS2b.lean` | 400 |
+| `LonelyNPNS2c.lean` | 346 |
+| `LonelyNPPin.lean` | 1229 |
+| `LonelyNPReg2.lean` | 330 |
+| `LonelyNPReg2b.lean` | 509 |
+| `LonelyNPRegime.lean` | 1311 |
+| `LonelyNPSearch.lean` | 112 |
+| `LonelyNPSearch2.lean` | 443 |
+| `LonelyNPSharp.lean` | 1713 |
+| `LonelyNPWide.lean` | 641 |
+| `LonelyNPWindow.lean` | 306 |
+| `LonelySpec.lean` | 435 |
+| `LonelySpec2.lean` | 214 |
+| total (37 files) | 21941 |
 
 ## Checking the Lean files and the audit
 
 Needs Lean v4.30.0 (via `elan`, from `lean/lean-toolchain`) and Mathlib at tag v4.30.0 with built oleans. One Lean process of
-this project needs about 4 to 6 GB; do not run a bare `lake build` on a small machine.
+this project was measured at 4 to 10 GB (single module builds up to 10.2 GB); do not run a bare `lake build` on a small machine.
 
 1. Build the modules one after the other, in dependency order, for instance `cd lean && lake build LRSpectrumFull.LonelyNP`, then
    the next module, and so on, or with an existing Mathlib project `PROJ` run `scripts/check_lean.sh PROJ` (raw `lean`, one
@@ -40,9 +84,9 @@ this project needs about 4 to 6 GB; do not run a bare `lake build` on a small ma
 2. Run the audit from `lean/`: `lake env lean LRSpectrumFull/AxiomAudit.lean`. The file takes every theorem declared in each of 36
    modules and asks the kernel for its axioms; it fails to compile if any theorem depends on an axiom other than `propext`,
    `Classical.choice`, `Quot.sound` (in particular on `sorryAx` or a `native_decide` axiom). The recorded run covers 36 modules and
-   3,082 theorems (to be re-confirmed at release). Negative control: a scratch theorem proved by `sorry` and one proved by
+   3,082 theorem constants (kernel constants declared as theorems in the 36 modules, including auxiliary and generated theorems; about 1,070 of them are written as `theorem` or `lemma` in the sources) (to be re-confirmed at release). Negative control: a scratch theorem proved by `sorry` and one proved by
    `native_decide` are rejected.
-3. No file contains `sorry`, none declares an axiom, `native_decide` occurs only in two comments saying it is not used.
+3. No file contains `sorry`, none declares an axiom, `native_decide` appears only in comments and docstrings, never in code.
 
 What Lean checks, and what it does not, is stated in the Lean sections of the papers and in `RESULTS.md`. In short: the correctness of the
 reductions at the level of the predicate "some real t has distance at least delta from the integers for every speed", and, in an explicit

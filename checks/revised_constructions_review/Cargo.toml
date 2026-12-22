@@ -1,9 +1,9 @@
 [package]
-name = "d090"
+name = "revised_review"
 version = "0.1.0"
 edition = "2021"
 [[bin]]
-name = "d090"
+name = "revised_review"
 path = "src/main.rs"
 [profile.release]
 opt-level = 3

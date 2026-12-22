@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # exact (Fraction/int) re-check of Lemma basem: kappa -> m*kappa in Theorem gap (general K) and Prop oddgap2.
 # Thin glue: a few seconds, bounded memory (numbers of a few thousand bits, < 100 elements per instance).
-# Re-implements the constructions from releases/np-lonely-A/paper.tex (lines 338-380 and 725-748) independently.
+# Re-implements the constructions from the construction of Paper A (Section "Pairwise coprime speeds") independently.
 import sys, random, faulthandler, signal
 faulthandler.register(signal.SIGUSR1, all_threads=True)
 from fractions import Fraction as F

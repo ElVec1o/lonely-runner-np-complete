@@ -1,5 +1,5 @@
 [package]
-name = "d127"
+name = "spec22_review"
 version = "0.1.0"
 edition = "2021"
 
@@ -9,3 +9,7 @@ edition = "2021"
 opt-level = 3
 overflow-checks = true
 debug-assertions = false
+
+[[bin]]
+name = "spec22_review"
+path = "main.rs"
