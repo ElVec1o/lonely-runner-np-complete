@@ -10,8 +10,7 @@ authors:
   - family-names: Bonfioli
     given-names: Vico
     alias: ElVec1o
-license: Apache-2.0 AND CC-BY-4.0
+license: CC-BY-4.0
 version: 1.0.0
-date-released: 2026-12-23
-# PLACEHOLDER: confirm the repository URL before release.
+date-released: 2026-12-22
 repository-code: "https://github.com/ElVec1o/lonely-runner-np-complete"
