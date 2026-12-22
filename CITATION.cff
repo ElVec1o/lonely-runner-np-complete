@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software or its results, please cite it as below."
+title: "Deciding loneliness is NP-complete"
+abstract: >-
+  Paper, Lean 4 sources and exact Rust checks for the computational complexity of deciding loneliness for sets of
+  integer speeds (is the maximum loneliness of a finite set of positive integers at least a given rational
+  threshold?). Part of the argument is machine-checked in Lean 4; the rest is a paper proof tested by exact
+  computations. Not peer reviewed.
+authors:
+  - family-names: Bonfioli
+    given-names: Vico
+    alias: ElVec1o
+license: Apache-2.0 AND CC-BY-4.0
+version: 1.0.0
+date-released: 2026-12-23
+# PLACEHOLDER: confirm the repository URL before release.
+repository-code: "https://github.com/ElVec1o/lonely-runner-np-complete"

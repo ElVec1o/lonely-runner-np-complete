@@ -1,0 +1,12 @@
+Changes relative to the development tree files LRSpectrumFull/LonelyNP.lean and LRSpectrumFull/LonelyNPSharp.lean
+(programme/lean-mathlib, Lean v4.30.0 / Mathlib v4.30.0):
+
+1. lean/LonelyRunnerNP/LonelyNP.lean      : byte-identical copy of LonelyNP.lean (no change at all).
+2. lean/LonelyRunnerNP/LonelyNPSharp.lean : one line changed (line 7):
+       import LRSpectrumFull.LonelyNP   ->   import LonelyRunnerNP.LonelyNP
+   Everything else (statements, proofs, namespaces, trailing #print axioms lines) is byte-identical.
+3. Added lean/LonelyRunnerNP.lean (root module importing the two files), lean/lakefile.toml (library
+   LonelyRunnerNP, Mathlib rev v4.30.0), lean/CheckAxioms.lean (#print axioms for every main theorem).
+   lean/lean-toolchain and lean/lake-manifest.json are copied from programme/lean-mathlib unchanged.
+   The manifest was copied, not regenerated (no `lake update`, nothing downloaded).
+No namespace was renamed (namespaces LonelyNP, LonelyNPSharp are unchanged).

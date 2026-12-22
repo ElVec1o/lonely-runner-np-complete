@@ -1,0 +1,19 @@
+CNF h=41 M=40 c=2/1 nv=2 ncl=3 sat=true |V|=79 (|V0|=64) |V|+1=cM=true  d*=Y(10963n) d1/M=Y(10961n) d>1/M=N(540194n)  1.2s
+CNF h=41 M=40 c=2/1 nv=2 ncl=3 sat=true |V|=79 (|V0|=63) |V|+1=cM=true  d*=Y(7449n) d1/M=Y(7447n) d>1/M=N(555161n)  1.1s
+CNF h=41 M=40 c=2/1 nv=2 ncl=3 sat=true |V|=79 (|V0|=64) |V|+1=cM=true  d*=Y(18178n) d1/M=Y(18175n) d>1/M=N(539404n)  1.2s
+CNF h=41 M=40 c=2/1 nv=2 ncl=3 sat=true |V|=79 (|V0|=64) |V|+1=cM=true  d*=Y(10963n) d1/M=Y(10961n) d>1/M=N(540194n)  1.2s
+CNF h=41 M=40 c=2/1 nv=2 ncl=3 sat=true |V|=79 (|V0|=63) |V|+1=cM=true  d*=Y(11284n) d1/M=Y(11283n) d>1/M=N(556211n)  1.2s
+CNF h=41 M=40 c=2/1 nv=2 ncl=3 sat=true |V|=79 (|V0|=63) |V|+1=cM=true  d*=Y(96n) d1/M=Y(96n) d>1/M=N(555046n)  1.2s
+CNF h=41 M=40 c=2/1 nv=2 ncl=3 sat=true |V|=79 (|V0|=64) |V|+1=cM=true  d*=Y(95n) d1/M=Y(95n) d>1/M=N(539304n)  1.1s
+CNF h=41 M=40 c=2/1 nv=2 ncl=3 sat=true |V|=79 (|V0|=64) |V|+1=cM=true  d*=Y(18178n) d1/M=Y(18175n) d>1/M=N(539404n)  1.2s
+CNF h=41 M=40 c=2/1 nv=2 ncl=3 sat=true |V|=79 (|V0|=63) |V|+1=cM=true  d*=Y(7459n) d1/M=Y(7458n) d>1/M=N(556056n)  1.1s
+CNF h=41 M=40 c=2/1 nv=2 ncl=3 sat=true |V|=79 (|V0|=63) |V|+1=cM=true  d*=Y(7449n) d1/M=Y(7447n) d>1/M=N(555161n)  1.2s
+CNF h=41 M=40 c=2/1 nv=2 ncl=3 sat=true |V|=79 (|V0|=63) |V|+1=cM=true  d*=Y(11284n) d1/M=Y(11283n) d>1/M=N(556211n)  1.3s
+CNF h=41 M=40 c=2/1 nv=2 ncl=3 sat=true |V|=79 (|V0|=63) |V|+1=cM=true  d*=Y(7449n) d1/M=Y(7447n) d>1/M=N(555161n)  1.2s
+CNF SUMMARY instances 12 correct 12 wrong 0 unresolved 0 (satisfiable 12); no-ref controls on unsat: 0 of which become yes 0
+CNF h=41 M=40 c=2/1 nv=2 ncl=4 sat=false |V|=79 (|V0|=65) |V|+1=cM=true  d*=N(532516n) d1/M=N(532466n) d>1/M=N(524771n)  3.0s
+  control no-ref (unsat instance): Y(1122n)
+CNF h=41 M=40 c=2/1 nv=2 ncl=4 sat=false |V|=79 (|V0|=65) |V|+1=cM=true  d*=N(532516n) d1/M=N(532466n) d>1/M=N(524771n)  3.0s
+  control no-ref (unsat instance): Y(1122n)
+CNF SUMMARY instances 2 correct 2 wrong 0 unresolved 0 (satisfiable 0); no-ref controls on unsat: 2 of which become yes 2
+CNF h=121 M=120 c=2/1 nv=2 ncl=3 sat=true |V|=239 (|V0|=178) |V|+1=cM=true  d*=Y(112404n) d1/M=Y(112404n) d>1/M=N(16815849n)  106.8s

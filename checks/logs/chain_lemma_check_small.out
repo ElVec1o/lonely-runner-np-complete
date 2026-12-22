@@ -1,0 +1,10 @@
+K=1 done; first beyond-window failure: K=1 depth=1 eps/eps_max=1/1
+K=2 done; first beyond-window failure: K=2 depth=1 eps/eps_max=1/1
+K=3 done; first beyond-window failure: K=3 depth=1 eps/eps_max=1/1
+K=4 done; first beyond-window failure: K=4 depth=1 eps/eps_max=1/1
+SUMMARY in-window: ok=168 MISMATCH=0 skipped(overflow/cap)=0
+SUMMARY beyond-window: lemma-fails=117 lemma-still-passes=0 skipped=0
+CONTROL swap j1/j2 (K>=2): flips 126/126
+CONTROL wrong multiplier (2M+1, g+1): flips 336/336
+CONTROL wrong depth scaling g^(k-1): flips 168/168
+CONTROL depth 0 (eps=0.99 emax): lemma fails 3/12

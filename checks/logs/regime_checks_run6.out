@@ -1,0 +1,23 @@
+13:11:26
+inst 0 sat=false delta*=false 1/M=false above=false n=175
+inst 1 sat=true delta*=true 1/M=true above=false n=168
+inst 2 sat=true delta*=true 1/M=true above=false n=173
+inst 3 sat=false delta*=false 1/M=false above=false n=175
+inst 4 sat=false delta*=false 1/M=false above=false n=174
+inst 5 sat=true delta*=true 1/M=true above=false n=171
+inst 6 sat=false delta*=false 1/M=false above=false n=175
+inst 7 sat=false delta*=false 1/M=false above=false n=172
+CNF h=107 M=106 primes=[3, 5, 7] padc=0 total=8 sat=3 unsat=5 OK=8 FAIL=0 | max n=175 min (n+1)/M=1.5943 | control noref: 5/5 unsat became yes
+13:27:40
+inst 0 sat=true delta*=true 1/M=true above=false n=211
+inst 1 sat=true delta*=true 1/M=true above=false n=211
+inst 2 sat=true delta*=true 1/M=true above=false n=211
+CNF h=107 M=106 primes=[3, 5, 7] padc=2 total=3 sat=3 unsat=0 OK=3 FAIL=0 | max n=211 min (n+1)/M=2.0000 | control noref: 0/0 unsat became yes
+13:30:14
+inst 0 sat=false delta*=false 1/M=false above=false n=191
+inst 1 sat=false delta*=false 1/M=false above=false n=190
+inst 2 sat=true delta*=true 1/M=true above=false n=184
+inst 3 sat=false delta*=false 1/M=false above=false n=189
+CNF h=121 M=120 primes=[3, 5, 7] padc=0 total=4 sat=1 unsat=3 OK=4 FAIL=0 | max n=191 min (n+1)/M=1.5417 | control noref: 3/3 unsat became yes
+13:45:23
+DONE

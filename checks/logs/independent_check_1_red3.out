@@ -1,0 +1,26 @@
+== m=3 (K=1 only, one yes one no)
+INST delta=1/3 K=1 Tmode=0 T=10 a=[1, 1, 2] n=29 maxv=1.473e13 depths ks=[4, 5, 5] ku=2 k0=8 | truth=true closed=Some(true)(27737010) strict=Some(true)(27737010) nosum=Some(true)(12451854) | closed_ok=Some(true) strict_ok=Some(true) nosum_yes=Some(true)
+INST delta=1/3 K=1 Tmode=0 T=13 a=[1, 2, 4] n=31 maxv=3.234e13 depths ks=[5, 5, 6] ku=2 k0=8 | truth=false closed=Some(false)(99258125) strict=Some(false)(99258125) nosum=Some(true)(22375245) | closed_ok=Some(true) strict_ok=Some(true) nosum_yes=Some(true)
+== K=5 delta=1/7 m=2
+INST delta=1/7 K=5 Tmode=0 T=44 a=[1, 1] n=110 maxv=7.875e16 depths ks=[4, 4] ku=2 k0=8 | truth=true closed=Some(true)(4211306) strict=Some(true)(3485472) nosum=Some(true)(3797581) | closed_ok=Some(true) strict_ok=Some(true) nosum_yes=Some(true)
+INST delta=1/7 K=5 Tmode=1 T=126 a=[1, 1] n=115 maxv=6.458e17 depths ks=[4, 5] ku=2 k0=8 | truth=true closed=Some(true)(12705502) strict=Some(true)(10481391) nosum=Some(true)(11598348) | closed_ok=Some(true) strict_ok=Some(true) nosum_yes=Some(true)
+INST delta=1/7 K=5 Tmode=0 T=45 a=[1, 2] n=110 maxv=8.237e16 depths ks=[4, 4] ku=2 k0=8 | truth=false closed=Some(false)(49670067) strict=Some(false)(42639667) nosum=Some(true)(3883443) | closed_ok=Some(true) strict_ok=Some(true) nosum_yes=Some(true)
+thread 'main' (26303365) panicked at chk.rs:3:46:
+OVERFLOW mul
+INST delta=1/7 K=5 Tmode=0 T=47 a=[2, 3] n=110 maxv=8.986e16 depths ks=[4, 4] ku=2 k0=8 | truth=false closed=Some(false)(52125626) strict=Some(false)(44579609) nosum=Some(true)(4064984) | closed_ok=Some(true) strict_ok=Some(true) nosum_yes=Some(true)
+thread 'main' (26331063) panicked at chk.rs:3:46:
+OVERFLOW mul
+== CONTROL forced wrong K (hypothesis violated)
+INST delta=1/4 K=1 Tmode=1 T=12 a=[1, 1] n=23 maxv=3.647e8 depths ks=[4, 5] ku=3 k0=7 | truth=true closed=Some(true)(5580) strict=Some(true)(5150) nosum=Some(true)(4394) | closed_ok=Some(true) strict_ok=Some(true) nosum_yes=Some(true)
+INST delta=1/4 K=1 Tmode=1 T=16 a=[1, 2] n=23 maxv=6.475e8 depths ks=[4, 5] ku=3 k0=7 | truth=false closed=Some(true)(7527) strict=Some(false)(27735) nosum=Some(true)(5911) | closed_ok=Some(false) strict_ok=Some(true) nosum_yes=Some(true)
+INST delta=1/4 K=1 Tmode=1 T=24 a=[2, 3] n=25 maxv=4.365e9 depths ks=[5, 5] ku=3 k0=8 | truth=false closed=Some(true)(12094) strict=Some(false)(45209) nosum=Some(true)(9690) | closed_ok=Some(false) strict_ok=Some(true) nosum_yes=Some(true)
+INST delta=1/4 K=1 Tmode=1 T=20 a=[1, 3] n=23 maxv=1.011e9 depths ks=[4, 5] ku=3 k0=7 | truth=false closed=Some(true)(9425) strict=Some(false)(34718) nosum=Some(true)(7381) | closed_ok=Some(false) strict_ok=Some(true) nosum_yes=Some(true)
+INST delta=1/5 K=1 Tmode=1 T=30 a=[1, 1] n=28 maxv=2.045e10 depths ks=[5, 6] ku=4 k0=9 | truth=true closed=Some(true)(13619) strict=Some(true)(12473) nosum=Some(true)(43) | closed_ok=Some(true) strict_ok=Some(true) nosum_yes=Some(true)
+INST delta=1/5 K=1 Tmode=1 T=40 a=[1, 2] n=28 maxv=3.634e10 depths ks=[5, 6] ku=4 k0=9 | truth=false closed=Some(true)(390) strict=Some(true)(16829) nosum=Some(true)(44) | closed_ok=Some(false) strict_ok=Some(false) nosum_yes=Some(true)
+INST delta=1/5 K=1 Tmode=1 T=60 a=[2, 3] n=30 maxv=2.451e11 depths ks=[6, 6] ku=4 k0=10 | truth=false closed=Some(true)(29694) strict=Some(true)(27331) nosum=Some(true)(53) | closed_ok=Some(false) strict_ok=Some(false) nosum_yes=Some(true)
+INST delta=1/5 K=1 Tmode=1 T=50 a=[1, 3] n=28 maxv=5.676e10 depths ks=[5, 6] ku=4 k0=9 | truth=false closed=Some(true)(3094) strict=Some(true)(6927) nosum=Some(true)(46) | closed_ok=Some(false) strict_ok=Some(false) nosum_yes=Some(true)
+INST delta=1/5 K=2 Tmode=1 T=45 a=[1, 1] n=52 maxv=1.958e13 depths ks=[5, 5] ku=3 k0=9 | truth=true closed=Some(true)(245) strict=Some(true)(289) nosum=Some(true)(103) | closed_ok=Some(true) strict_ok=Some(true) nosum_yes=Some(true)
+INST delta=1/5 K=2 Tmode=1 T=60 a=[1, 2] n=54 maxv=3.480e13 depths ks=[5, 6] ku=3 k0=9 | truth=false closed=Some(true)(298713) strict=Some(false)(1615473) nosum=Some(true)(197) | closed_ok=Some(false) strict_ok=Some(true) nosum_yes=Some(true)
+INST delta=1/5 K=2 Tmode=1 T=90 a=[2, 3] n=56 maxv=7.829e13 depths ks=[5, 6] ku=4 k0=9 | truth=false closed=Some(false)(2648683) strict=Some(false)(2496769) nosum=Some(true)(121) | closed_ok=Some(true) strict_ok=Some(true) nosum_yes=Some(true)
+INST delta=1/5 K=2 Tmode=1 T=75 a=[1, 3] n=54 maxv=5.437e13 depths ks=[5, 6] ku=3 k0=9 | truth=false closed=Some(true)(276) strict=Some(false)(2015199) nosum=Some(true)(191) | closed_ok=Some(false) strict_ok=Some(true) nosum_yes=Some(true)
+DONE

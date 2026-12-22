@@ -1,0 +1,104 @@
+== GAP exact kappa (continued)
+  lambda=5/2 T=32 S=29 kappa_bits=109 exact_kappa=true k*=57 s_1_bits=5 m_i_bits=118 k_u=2 k_0=4 |V|=248 maxV_bits=244 hyp=true 
+BATCH gap K=2 eps=1/30 eps'=1/12 kappa=exact m=2 amax=4 instances=10 agree=10 disagree=0 yes=4 no=6
+  lambda=5/2 T=33 S=43 kappa_bits=181 exact_kappa=true k*=93 s_1_bits=4 m_i_bits=190 k_u=3 k_0=4 |V|=582 maxV_bits=578 hyp=true 
+BATCH gap K=2 eps=1/30 eps'=1/12 kappa=exact m=3 amax=4 instances=20 agree=20 disagree=0 yes=4 no=16
+  lambda=5/2 T=34 S=58 kappa_bits=266 exact_kappa=true k*=136 s_1_bits=5 m_i_bits=276 k_u=3 k_0=4 |V|=1114 maxV_bits=1111 hyp=true 
+BATCH gap K=2 eps=1/30 eps'=1/12 kappa=exact m=4 amax=3 instances=15 agree=15 disagree=0 yes=8 no=7
+  lambda=10/3 T=42 S=82 kappa_bits=414 exact_kappa=true k*=210 s_1_bits=6 m_i_bits=424 k_u=3 k_0=4 |V|=862 maxV_bits=857 hyp=true 
+BATCH gap K=2 eps=1/40 eps'=1/12 kappa=exact m=2 amax=4 instances=10 agree=10 disagree=0 yes=4 no=6
+  lambda=10/3 T=43 S=123 kappa_bits=687 exact_kappa=true k*=347 s_1_bits=6 m_i_bits=698 k_u=3 k_0=5 |V|=2108 maxV_bits=2105 hyp=true 
+BATCH gap K=2 eps=1/40 eps'=1/12 kappa=exact m=3 amax=4 instances=20 agree=20 disagree=0 yes=4 no=16
+  lambda=10/3 T=44 S=164 kappa_bits=981 exact_kappa=true k*=494 s_1_bits=6 m_i_bits=992 k_u=3 k_0=5 |V|=3980 maxV_bits=3979 hyp=true 
+BATCH gap K=2 eps=1/40 eps'=1/12 kappa=exact m=4 amax=3 instances=15 agree=15 disagree=0 yes=8 no=7
+  lambda=1 T=22 S=7 kappa_bits=20 exact_kappa=true k*=10 s_1_bits=3 m_i_bits=26 k_u=2 k_0=4 |V|=90 maxV_bits=63 hyp=true 
+BATCH gap K=3 eps=1/20 eps'=1/20 kappa=exact m=2 amax=4 instances=10 agree=10 disagree=0 yes=4 no=6
+  lambda=1 T=23 S=11 kappa_bits=33 exact_kappa=true k*=16 s_1_bits=3 m_i_bits=40 k_u=2 k_0=4 |V|=177 maxV_bits=130 hyp=true 
+BATCH gap K=3 eps=1/20 eps'=1/20 kappa=exact m=3 amax=4 instances=20 agree=20 disagree=0 yes=4 no=16
+  lambda=1 T=24 S=14 kappa_bits=44 exact_kappa=true k*=21 s_1_bits=4 m_i_bits=52 k_u=2 k_0=4 |V|=288 maxV_bits=217 hyp=true 
+BATCH gap K=3 eps=1/20 eps'=1/20 kappa=exact m=4 amax=3 instances=15 agree=15 disagree=0 yes=8 no=7
+  lambda=3 T=62 S=32 kappa_bits=125 exact_kappa=true k*=56 s_1_bits=4 m_i_bits=134 k_u=2 k_0=4 |V|=366 maxV_bits=279 hyp=true 
+BATCH gap K=3 eps=1/60 eps'=1/20 kappa=exact m=2 amax=4 instances=10 agree=10 disagree=0 yes=4 no=6
+  lambda=3 T=63 S=48 kappa_bits=210 exact_kappa=true k*=93 s_1_bits=5 m_i_bits=220 k_u=3 k_0=4 |V|=873 maxV_bits=671 hyp=true 
+BATCH gap K=3 eps=1/60 eps'=1/20 kappa=exact m=3 amax=4 instances=20 agree=20 disagree=0 yes=4 no=16
+  lambda=3 T=64 S=64 kappa_bits=303 exact_kappa=true k*=133 s_1_bits=4 m_i_bits=313 k_u=3 k_0=4 |V|=1635 maxV_bits=1263 hyp=true 
+BATCH gap K=3 eps=1/60 eps'=1/20 kappa=exact m=4 amax=3 instances=15 agree=15 disagree=0 yes=8 no=7
+  lambda=9/2 T=92 S=182 kappa_bits=1116 exact_kappa=true k*=484 s_1_bits=6 m_i_bits=1129 k_u=3 k_0=4 |V|=2937 maxV_bits=2268 hyp=true 
+BATCH gap K=3 eps=1/90 eps'=1/20 kappa=exact m=2 amax=4 instances=10 agree=10 disagree=0 yes=4 no=6
+  lambda=9/2 T=93 S=273 kappa_bits=1828 exact_kappa=true k*=791 s_1_bits=7 m_i_bits=1842 k_u=3 k_0=4 |V|=7155 maxV_bits=5535 hyp=true 
+BATCH gap K=3 eps=1/90 eps'=1/20 kappa=exact m=3 amax=4 instances=20 agree=20 disagree=0 yes=4 no=16
+  lambda=9/2 T=94 S=364 kappa_bits=2585 exact_kappa=true k*=1117 s_1_bits=8 m_i_bits=2599 k_u=3 k_0=4 |V|=13443 maxV_bits=10404 hyp=true 
+BATCH gap K=3 eps=1/90 eps'=1/20 kappa=exact m=4 amax=3 instances=15 agree=15 disagree=0 yes=8 no=7
+  lambda=10/3 T=102 S=32 kappa_bits=126 exact_kappa=true k*=51 s_1_bits=5 m_i_bits=137 k_u=2 k_0=4 |V|=448 maxV_bits=285 hyp=true 
+BATCH gap K=4 eps=1/100 eps'=1/30 kappa=exact m=2 amax=4 instances=10 agree=10 disagree=0 yes=4 no=6
+  lambda=10/3 T=103 S=48 kappa_bits=211 exact_kappa=true k*=84 s_1_bits=5 m_i_bits=222 k_u=2 k_0=4 |V|=1052 maxV_bits=678 hyp=true 
+BATCH gap K=4 eps=1/100 eps'=1/30 kappa=exact m=3 amax=4 instances=20 agree=20 disagree=0 yes=4 no=16
+  lambda=10/3 T=104 S=64 kappa_bits=304 exact_kappa=true k*=120 s_1_bits=5 m_i_bits=315 k_u=2 k_0=4 |V|=1968 maxV_bits=1272 hyp=true 
+BATCH gap K=4 eps=1/100 eps'=1/30 kappa=exact m=4 amax=3 instances=15 agree=15 disagree=0 yes=8 no=7
+  lambda=100/21 T=202 S=62 kappa_bits=293 exact_kappa=true k*=107 s_1_bits=6 m_i_bits=306 k_u=3 k_0=4 |V|=1125 maxV_bits=625 hyp=true 
+BATCH gap K=5 eps=1/200 eps'=1/42 kappa=exact m=2 amax=4 instances=10 agree=10 disagree=0 yes=4 no=6
+  lambda=100/21 T=203 S=93 kappa_bits=488 exact_kappa=true k*=176 s_1_bits=5 m_i_bits=500 k_u=3 k_0=4 |V|=2700 maxV_bits=1512 hyp=true 
+BATCH gap K=5 eps=1/200 eps'=1/42 kappa=exact m=3 amax=4 instances=20 agree=20 disagree=0 yes=4 no=16
+  lambda=100/21 T=204 S=124 kappa_bits=697 exact_kappa=true k*=251 s_1_bits=6 m_i_bits=710 k_u=3 k_0=4 |V|=5085 maxV_bits=2853 hyp=true 
+BATCH gap K=5 eps=1/200 eps'=1/42 kappa=exact m=4 amax=3 instances=15 agree=15 disagree=0 yes=8 no=7
+== GAP near the limit lambda -> g
+  lambda=83/28 T=252 S=998 kappa_bits=8514 exact_kappa=true k*=5380 s_1_bits=9 m_i_bits=8530 k_u=6 k_0=8 |V|=10778 maxV_bits=17073 hyp=true 
+BATCH gap K=1 eps=21/250 eps'=249/1000 kappa=exact m=2 amax=3 instances=6 agree=6 disagree=0 yes=3 no=3
+  lambda=83/28 T=253 S=1497 kappa_bits=13641 exact_kappa=true k*=8616 s_1_bits=11 m_i_bits=13659 k_u=6 k_0=8 |V|=25867 maxV_bits=40989 hyp=true 
+  lambda=125/33 T=502 S=288 kappa_bits=1949 exact_kappa=true k*=980 s_1_bits=7 m_i_bits=1964 k_u=4 k_0=6 |V|=3948 maxV_bits=3941 hyp=true 
+BATCH gap K=2 eps=11/500 eps'=1/12 kappa=exact m=2 amax=3 instances=6 agree=6 disagree=0 yes=3 no=3
+  lambda=125/33 T=503 S=432 kappa_bits=3171 exact_kappa=true k*=1591 s_1_bits=7 m_i_bits=3186 k_u=4 k_0=6 |V|=9576 maxV_bits=9571 hyp=true 
+BATCH gap K=2 eps=11/500 eps'=1/12 kappa=exact m=3 amax=2 instances=4 agree=4 disagree=0 yes=1 no=3
+  lambda=100/21 T=2002 S=402 kappa_bits=2911 exact_kappa=true k*=1259 s_1_bits=7 m_i_bits=2928 k_u=5 k_0=6 |V|=7599 maxV_bits=5872 hyp=true 
+BATCH gap K=3 eps=21/2000 eps'=1/20 kappa=exact m=2 amax=3 instances=6 agree=6 disagree=0 yes=3 no=3
+  lambda=100/21 T=2003 S=603 kappa_bits=4713 exact_kappa=true k*=2036 s_1_bits=9 m_i_bits=4733 k_u=5 k_0=6 |V|=18372 maxV_bits=14212 hyp=true 
+BATCH gap K=3 eps=21/2000 eps'=1/20 kappa=exact m=3 amax=2 instances=4 agree=4 disagree=0 yes=1 no=3
+== far-lower threshold results (non-vacuity), all gap results of this job:
+== CROSS
+CROSS red: distinct D050 instances replayed=120 all four answers equal=120 different=0
+CROSS gap: distinct D050 instances replayed=37 all answers equal=37 different=0 (far-lower threshold not compared because of the interval cap in 10 of them)
+== SCAN
+SCAN K=1 formula exact (depth 1..3) for f/1000 in [1000..1495] contiguous=true first failing f=Some(1500) (eps = f/1000 /(M(M+1)))
+SCAN K=2 formula exact (depth 1..3) for f/1000 in [1000..1595] contiguous=true first failing f=Some(1600) (eps = f/1000 /(M(M+1)))
+SCAN K=3 formula exact (depth 1..3) for f/1000 in [1000..1665] contiguous=true first failing f=Some(1670) (eps = f/1000 /(M(M+1)))
+SCAN K=4 formula exact (depth 1..3) for f/1000 in [1000..1710] contiguous=true first failing f=Some(1715) (eps = f/1000 /(M(M+1)))
+SCAN K=5 formula exact (depth 1..3) for f/1000 in [1000..1745] contiguous=true first failing f=Some(1750) (eps = f/1000 /(M(M+1)))
+SCAN K=6 formula exact (depth 1..3) for f/1000 in [1000..1775] contiguous=true first failing f=Some(1780) (eps = f/1000 /(M(M+1)))
+SCAN K=7 formula exact (depth 1..3) for f/1000 in [1000..1795] contiguous=true first failing f=Some(1800) (eps = f/1000 /(M(M+1)))
+SCAN K=8 formula exact (depth 1..3) for f/1000 in [1000..1815] contiguous=true first failing f=Some(1820) (eps = f/1000 /(M(M+1)))
+SCAN K=9 formula exact (depth 1..3) for f/1000 in [1000..1830] contiguous=true first failing f=Some(1835) (eps = f/1000 /(M(M+1)))
+SCAN K=10 formula exact (depth 1..3) for f/1000 in [1000..1845] contiguous=true first failing f=Some(1850) (eps = f/1000 /(M(M+1)))
+SCAN K=11 formula exact (depth 1..3) for f/1000 in [1000..1855] contiguous=true first failing f=Some(1860) (eps = f/1000 /(M(M+1)))
+SCAN K=12 formula exact (depth 1..3) for f/1000 in [1000..1865] contiguous=true first failing f=Some(1870) (eps = f/1000 /(M(M+1)))
+== bigger K and m
+BATCH red K=30 eps=1/992 std m=2 amax=4 instances=10 agree=10 disagree=0 yes=4 no=6
+BATCH red K=30 eps=1/992 std m=3 amax=3 instances=10 agree=10 disagree=0 yes=2 no=8
+BATCH red K=30 eps=1/992 std m=5 amax=2 instances=6 agree=6 disagree=0 yes=2 no=4
+BATCH red K=30 eps=1/992 tvar m=2 amax=4 instances=10 agree=10 disagree=0 yes=4 no=6
+BATCH red K=30 eps=1/992 tvar m=3 amax=3 instances=10 agree=10 disagree=0 yes=2 no=8
+BATCH red K=30 eps=1/992 tvar m=5 amax=2 instances=6 agree=6 disagree=0 yes=2 no=4
+BATCH red K=50 eps=1/2652 std m=2 amax=4 instances=10 agree=10 disagree=0 yes=4 no=6
+BATCH red K=50 eps=1/2652 std m=3 amax=3 instances=10 agree=10 disagree=0 yes=2 no=8
+BATCH red K=50 eps=1/2652 std m=5 amax=2 instances=6 agree=6 disagree=0 yes=2 no=4
+BATCH red K=50 eps=1/2652 tvar m=2 amax=4 instances=10 agree=10 disagree=0 yes=4 no=6
+BATCH red K=50 eps=1/2652 tvar m=3 amax=3 instances=10 agree=10 disagree=0 yes=2 no=8
+BATCH red K=50 eps=1/2652 tvar m=5 amax=2 instances=6 agree=6 disagree=0 yes=2 no=4
+BATCH red K=2 eps=1/12 std m=10 amax=2 instances=11 agree=11 disagree=0 yes=6 no=5
+BATCH red K=2 eps=1/12 std m=12 amax=2 instances=13 agree=13 disagree=0 yes=7 no=6
+BATCH red K=2 eps=1/12 std m=7 amax=3 instances=36 agree=36 disagree=0 yes=14 no=22
+BATCH red K=2 eps=1/12 tvar m=10 amax=2 instances=11 agree=11 disagree=0 yes=6 no=5
+BATCH red K=2 eps=1/12 tvar m=12 amax=2 instances=13 agree=13 disagree=0 yes=7 no=6
+BATCH red K=2 eps=1/12 tvar m=7 amax=3 instances=36 agree=36 disagree=0 yes=14 no=22
+BATCH red K=1 eps=1/6 std m=10 amax=2 instances=11 agree=11 disagree=0 yes=6 no=5
+BATCH red K=1 eps=1/6 std m=12 amax=2 instances=13 agree=13 disagree=0 yes=7 no=6
+BATCH red K=1 eps=1/6 std m=7 amax=3 instances=36 agree=36 disagree=0 yes=14 no=22
+BATCH red K=1 eps=1/6 tvar m=10 amax=2 instances=11 agree=11 disagree=0 yes=6 no=5
+BATCH red K=1 eps=1/6 tvar m=12 amax=2 instances=13 agree=13 disagree=0 yes=7 no=6
+BATCH red K=1 eps=1/6 tvar m=7 amax=3 instances=36 agree=36 disagree=0 yes=14 no=22
+BATCH red K=4 eps=1/30 std m=10 amax=2 instances=11 agree=11 disagree=0 yes=6 no=5
+BATCH red K=4 eps=1/30 std m=12 amax=2 instances=13 agree=13 disagree=0 yes=7 no=6
+BATCH red K=4 eps=1/30 std m=7 amax=3 instances=36 agree=36 disagree=0 yes=14 no=22
+BATCH red K=4 eps=1/30 tvar m=10 amax=2 instances=11 agree=11 disagree=0 yes=6 no=5
+BATCH red K=4 eps=1/30 tvar m=12 amax=2 instances=13 agree=13 disagree=0 yes=7 no=6
+BATCH red K=4 eps=1/30 tvar m=7 amax=3 instances=36 agree=36 disagree=0 yes=14 no=22
+DONE
