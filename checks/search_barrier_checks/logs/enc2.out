@@ -1,0 +1,9 @@
+prime supply P_b (count*b >= 2^(b+1)) for 2<=b<=26: true
+small: formulas sat=52 unsat=18; per h (37,38): [sat,unsat,solcount mismatches,ML mismatches] = [[52, 18, 0, 0], [52, 18, 0, 0], [0, 0, 0, 0]]
+control (i)-pairs omitted: unsat formulas accepted at 1/M: 7/10 (expect >0)
+control first clause dropped: solution-count mismatches 24/40 (expect >0)
+padded (c=2,h=38,|V|=2M-1=73): 12 formulas, ML decisions agree with satisfiability
+nu=16 k=3 b=4 beta=4 E0=10496 h=262146 (2^((b+2)k)+2=262146) p_beta=29 p_beta^k<=h-2: true  supply cond b+log2h<=2^b: false
+   |Z|+|X|=4984 <= E0 ok; |V0|=310288 |V|=2M-1=524289 n+1=cM ok; max V bits=55 ; nu=16 ; bound nu+2nu/b+2log2h+b+2+log2(5)=71
+nu=32 k=3 b=5 beta=7 E0=82816 h=2097154 (2^((b+2)k)+2=2097154) p_beta=61 p_beta^k<=h-2: true  supply cond b+log2h<=2^b: true
+   |Z|+|X|=47505 <= E0 ok; |V0|=2636930 |V|=2M-1=4194305 n+1=cM ok; max V bits=82 ; nu=32 ; bound nu+2nu/b+2log2h+b+2+log2(5)=98

@@ -1,0 +1,37 @@
+LonelyRunnerNP/LonelyNP.lean:452:68: warning: unused variable `hu0`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+LonelyRunnerNP/LonelyNP.lean:743:37: warning: 'push_cast' tactic does nothing
+
+Note: This linter can be disabled with `set_option linter.unusedTactic false`
+LonelyRunnerNP/LonelyNP.lean:1149:27: warning: This simp argument is unused:
+  h1'
+
+Hint: Omit it from the simp argument list.
+  simp only [xres, aσ, h̵1̵'̵,̵ ̵if_false, h1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+LonelyRunnerNP/LonelyNP.lean:1149:32: warning: This simp argument is unused:
+  if_false
+
+Hint: Omit it from the simp argument list.
+  simp only [xres, aσ, h1', i̵f̵_̵f̵a̵l̵s̵e̵,̵ ̵h1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+LonelyRunnerNP/LonelyNP.lean:1801:53: warning: unused variable `hq`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+LonelyRunnerNP/LonelyNP.lean:1999:33: warning: unused variable `hA`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+LonelyRunnerNP/LonelyNP.lean:2001:37: warning: unused variable `hS3`
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+'LonelyNP.lonely_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LonelyNP.lonely_iff_verify' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LonelyNP.block_lemma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LonelyNP.chain_lemma' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LonelyNP.NPData.complete' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LonelyNP.NPData.sound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LonelyNP.NPData.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LonelyNP.reduction_correct' depends on axioms: [propext, Classical.choice, Quot.sound]

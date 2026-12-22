@@ -1,0 +1,118 @@
+seed 20261222
+A1 prime supply: pi(2^(b+2)) - pi(2^b) >= 2^(b+1)/b  (exact count, sieve)
+  b= 2 primes in (2^b,2^(b+2)]=       4  2^(b+1)/b=       4.0  ok
+  b= 3 primes in (2^b,2^(b+2)]=       7  2^(b+1)/b=       5.3  ok
+  b= 4 primes in (2^b,2^(b+2)]=      12  2^(b+1)/b=       8.0  ok
+  b= 5 primes in (2^b,2^(b+2)]=      20  2^(b+1)/b=      12.8  ok
+  b= 6 primes in (2^b,2^(b+2)]=      36  2^(b+1)/b=      21.3  ok
+  b= 7 primes in (2^b,2^(b+2)]=      66  2^(b+1)/b=      36.6  ok
+  b= 8 primes in (2^b,2^(b+2)]=     118  2^(b+1)/b=      64.0  ok
+  b= 9 primes in (2^b,2^(b+2)]=     212  2^(b+1)/b=     113.8  ok
+  b=10 primes in (2^b,2^(b+2)]=     392  2^(b+1)/b=     204.8  ok
+  b=11 primes in (2^b,2^(b+2)]=     719  2^(b+1)/b=     372.4  ok
+  b=12 primes in (2^b,2^(b+2)]=    1336  2^(b+1)/b=     682.7  ok
+  b=13 primes in (2^b,2^(b+2)]=    2484  2^(b+1)/b=    1260.3  ok
+  b=14 primes in (2^b,2^(b+2)]=    4642  2^(b+1)/b=    2340.6  ok
+  b=15 primes in (2^b,2^(b+2)]=    8739  2^(b+1)/b=    4369.1  ok
+  b=16 primes in (2^b,2^(b+2)]=   16458  2^(b+1)/b=    8192.0  ok
+  b=17 primes in (2^b,2^(b+2)]=   31139  2^(b+1)/b=   15420.2  ok
+  b=18 primes in (2^b,2^(b+2)]=   59025  2^(b+1)/b=   29127.1  ok
+  b=19 primes in (2^b,2^(b+2)]=  112221  2^(b+1)/b=   55188.2  ok
+  b=20 primes in (2^b,2^(b+2)]=  213922  2^(b+1)/b=  104857.6  ok
+  b=21 primes in (2^b,2^(b+2)]=  408552  2^(b+1)/b=  199728.8  ok
+A2 size table for the block-grouped encoding (unpadded instance; logs in floating point, APPROXIMATE, table only)
+   k      nu   b   beta    pmax  log2(h)  sum log2 p   B=log2 maxV    B/nu   bound nu+2nu/b+b+2+2log2h   |Z|+|X| bound (m=(2nu)^k worst case, log2)
+   3      16   4      4      29     15.6        17.7          48.9  3.0541         61.1                         27.1
+   3      64   6     11     109     21.3        71.0         113.6  1.7754        135.9                         39.0
+   3     256   8     32     443     27.4       269.8         324.6  1.2678        384.7                         51.0
+   3    1024  10    103    1777     33.4      1074.3        1141.1  1.1143       1307.6                         63.0
+   3    4096  12    342    7043     39.3      4250.4        4329.1  1.0569       4871.4                         75.0
+   3   16384  14   1171   28163     45.3     16889.8       16980.5  1.0364      18831.3                         87.0
+   3   65536  16   4096  112213     51.3     67251.2       67353.9  1.0277      73848.7                         99.0
+   3  262144  18  14564  448093     57.3    268244.0      268358.6  1.0237     291405.8                        111.0
+   3 1048576  20  52429 1791289     63.3   1070490.6     1070617.2  1.0210    1153582.2                        123.0
+   4      16   4      4      29     20.4        17.7          58.6  3.6613         70.9                         36.2
+   4      64   6     11     109     28.1        71.0         127.2  1.9869        149.5                         52.0
+   4     256   8     32     443     36.2       269.8         342.1  1.3365        402.3                         68.0
+   4    1024  10    103    1777     44.2      1074.3        1162.6  1.1354       1329.2                         84.0
+   4    4096  12    342    7043     52.1      4250.4        4354.7  1.0631       4896.9                        100.0
+   4   16384  14   1171   28163     60.1     16889.8       17010.0  1.0382      18860.8                        116.0
+   4   65536  16   4096  112213     68.1     67251.2       67387.4  1.0283      73882.2                        132.0
+   4  262144  18  14564  448093     76.1    268244.0      268396.2  1.0239     291443.3                        148.0
+   4 1048576  20  52429 1791289     84.1   1070490.6     1070658.8  1.0211    1153623.8                        164.0
+A3 end-to-end: block-grouped encoding of 2-CNF on 4 variables (b=2, primes 5,7), V(S) built as in the paper, exact decision of ML
+  h=37 formula  0: clauses= 4 sat_assignments= 0 system_solutions(mod 35)= 0 |X|= 6 |V|= 60 maxV=45325 ML>=1/M:false ML>=delta*:false ok
+  h=37 formula  1: clauses= 4 sat_assignments= 0 system_solutions(mod 35)= 0 |X|=18 |V|= 72 maxV=45325 ML>=1/M:false ML>=delta*:false ok
+  h=37 formula  2: clauses= 1 sat_assignments= 8 system_solutions(mod 35)= 8 |X|= 4 |V|= 58 maxV=45325 ML>=1/M:true ML>=delta*:true ok
+  h=37 formula  3: clauses= 2 sat_assignments= 0 system_solutions(mod 35)= 0 |X|= 6 |V|= 60 maxV=45325 ML>=1/M:false ML>=delta*:false ok
+  h=37 formula  4: clauses= 4 sat_assignments= 2 system_solutions(mod 35)= 2 |X|=13 |V|= 67 maxV=45325 ML>=1/M:true ML>=delta*:true ok
+  h=37 formula  5: clauses= 5 sat_assignments= 1 system_solutions(mod 35)= 1 |X|=15 |V|= 69 maxV=45325 ML>=1/M:true ML>=delta*:true ok
+  h=37 formula  6: clauses= 7 sat_assignments= 0 system_solutions(mod 35)= 0 |X|=18 |V|= 72 maxV=45325 ML>=1/M:false ML>=delta*:false ok
+  h=37 formula  7: clauses=10 sat_assignments= 1 system_solutions(mod 35)= 1 |X|=19 |V|= 73 maxV=45325 ML>=1/M:true ML>=delta*:true ok
+  h=37 formula  8: clauses= 3 sat_assignments= 4 system_solutions(mod 35)= 4 |X|= 9 |V|= 63 maxV=45325 ML>=1/M:true ML>=delta*:true ok
+  h=37 formula  9: clauses= 5 sat_assignments= 0 system_solutions(mod 35)= 0 |X|=17 |V|= 71 maxV=45325 ML>=1/M:false ML>=delta*:false ok
+  h=37 formula 10: clauses= 4 sat_assignments= 3 system_solutions(mod 35)= 3 |X|=13 |V|= 67 maxV=45325 ML>=1/M:true ML>=delta*:true ok
+  h=37 formula 11: clauses= 3 sat_assignments= 8 system_solutions(mod 35)= 8 |X|=11 |V|= 65 maxV=45325 ML>=1/M:true ML>=delta*:true ok
+  h=37 formula 12: clauses=10 sat_assignments= 0 system_solutions(mod 35)= 0 |X|=20 |V|= 74 maxV=45325 ML>=1/M:false ML>=delta*:false ok
+  h=37 formula 13: clauses= 6 sat_assignments= 4 system_solutions(mod 35)= 4 |X|=13 |V|= 67 maxV=45325 ML>=1/M:true ML>=delta*:true ok
+  h=37 formula 14: clauses= 6 sat_assignments= 2 system_solutions(mod 35)= 2 |X|=15 |V|= 69 maxV=45325 ML>=1/M:true ML>=delta*:true ok
+  h=37 formula 15: clauses= 7 sat_assignments= 1 system_solutions(mod 35)= 1 |X|=17 |V|= 71 maxV=45325 ML>=1/M:true ML>=delta*:true ok
+  h=37 formula 16: clauses=10 sat_assignments= 0 system_solutions(mod 35)= 0 |X|=17 |V|= 71 maxV=45325 ML>=1/M:false ML>=delta*:false ok
+  h=37 formula 17: clauses= 4 sat_assignments= 2 system_solutions(mod 35)= 2 |X|=16 |V|= 70 maxV=45325 ML>=1/M:true ML>=delta*:true ok
+  h=37 formula 18: clauses= 7 sat_assignments= 1 system_solutions(mod 35)= 1 |X|=19 |V|= 73 maxV=45325 ML>=1/M:true ML>=delta*:true ok
+  h=37 formula 19: clauses= 3 sat_assignments= 8 system_solutions(mod 35)= 8 |X|= 7 |V|= 61 maxV=45325 ML>=1/M:true ML>=delta*:true ok
+  h=37 formula 20: clauses= 9 sat_assignments= 2 system_solutions(mod 35)= 2 |X|=15 |V|= 69 maxV=45325 ML>=1/M:true ML>=delta*:true ok
+  h=37 formula 21: clauses= 8 sat_assignments= 0 system_solutions(mod 35)= 0 |X|=17 |V|= 71 maxV=45325 ML>=1/M:false ML>=delta*:false ok
+  h=37 formula 22: clauses= 5 sat_assignments= 2 system_solutions(mod 35)= 2 |X|=14 |V|= 68 maxV=45325 ML>=1/M:true ML>=delta*:true ok
+  h=37 formula 23: clauses= 3 sat_assignments= 2 system_solutions(mod 35)= 2 |X|= 9 |V|= 63 maxV=45325 ML>=1/M:true ML>=delta*:true ok
+  h=37 formula 24: clauses= 5 sat_assignments= 1 system_solutions(mod 35)= 1 |X|=12 |V|= 66 maxV=45325 ML>=1/M:true ML>=delta*:true ok
+  h=37 formula 25: clauses= 9 sat_assignments= 0 system_solutions(mod 35)= 0 |X|=16 |V|= 70 maxV=45325 ML>=1/M:false ML>=delta*:false ok
+  h=38 formula  0: clauses= 4 sat_assignments= 0 system_solutions(mod 35)= 0 |X|= 6 |V|= 54 maxV=47880 ML>=1/M:false ML>=delta*:false ok
+  h=38 formula  1: clauses= 4 sat_assignments= 0 system_solutions(mod 35)= 0 |X|=18 |V|= 66 maxV=47880 ML>=1/M:false ML>=delta*:false ok
+  h=38 formula  2: clauses= 1 sat_assignments= 8 system_solutions(mod 35)= 8 |X|= 4 |V|= 52 maxV=47880 ML>=1/M:true ML>=delta*:true ok
+  h=38 formula  3: clauses= 2 sat_assignments= 0 system_solutions(mod 35)= 0 |X|= 6 |V|= 54 maxV=47880 ML>=1/M:false ML>=delta*:false ok
+  h=38 formula  4: clauses= 6 sat_assignments= 0 system_solutions(mod 35)= 0 |X|=17 |V|= 65 maxV=47880 ML>=1/M:false ML>=delta*:false ok
+  h=38 formula  5: clauses= 9 sat_assignments= 0 system_solutions(mod 35)= 0 |X|=18 |V|= 66 maxV=47880 ML>=1/M:false ML>=delta*:false ok
+  h=38 formula  6: clauses= 5 sat_assignments= 2 system_solutions(mod 35)= 2 |X|=13 |V|= 61 maxV=47880 ML>=1/M:true ML>=delta*:true ok
+  h=38 formula  7: clauses= 8 sat_assignments= 0 system_solutions(mod 35)= 0 |X|=17 |V|= 65 maxV=47880 ML>=1/M:false ML>=delta*:false ok
+  h=38 formula  8: clauses= 7 sat_assignments= 0 system_solutions(mod 35)= 0 |X|=18 |V|= 66 maxV=47880 ML>=1/M:false ML>=delta*:false ok
+  h=38 formula  9: clauses= 7 sat_assignments= 1 system_solutions(mod 35)= 1 |X|=19 |V|= 67 maxV=47880 ML>=1/M:true ML>=delta*:true ok
+  h=38 formula 10: clauses= 8 sat_assignments= 0 system_solutions(mod 35)= 0 |X|=19 |V|= 67 maxV=47880 ML>=1/M:false ML>=delta*:false ok
+  h=38 formula 11: clauses= 4 sat_assignments= 4 system_solutions(mod 35)= 4 |X|=13 |V|= 61 maxV=47880 ML>=1/M:true ML>=delta*:true ok
+  h=38 formula 12: clauses= 8 sat_assignments= 0 system_solutions(mod 35)= 0 |X|=24 |V|= 72 maxV=47880 ML>=1/M:false ML>=delta*:false ok
+  h=38 formula 13: clauses= 4 sat_assignments= 2 system_solutions(mod 35)= 2 |X|=12 |V|= 60 maxV=47880 ML>=1/M:true ML>=delta*:true ok
+  h=38 formula 14: clauses= 6 sat_assignments= 0 system_solutions(mod 35)= 0 |X|=14 |V|= 62 maxV=47880 ML>=1/M:false ML>=delta*:false ok
+  h=38 formula 15: clauses= 7 sat_assignments= 0 system_solutions(mod 35)= 0 |X|=21 |V|= 69 maxV=47880 ML>=1/M:false ML>=delta*:false ok
+  h=38 formula 16: clauses= 4 sat_assignments= 5 system_solutions(mod 35)= 5 |X|=12 |V|= 60 maxV=47880 ML>=1/M:true ML>=delta*:true ok
+  h=38 formula 17: clauses= 3 sat_assignments= 8 system_solutions(mod 35)= 8 |X|=10 |V|= 58 maxV=47880 ML>=1/M:true ML>=delta*:true ok
+  h=38 formula 18: clauses=10 sat_assignments= 0 system_solutions(mod 35)= 0 |X|=20 |V|= 68 maxV=47880 ML>=1/M:false ML>=delta*:false ok
+  h=38 formula 19: clauses=10 sat_assignments= 0 system_solutions(mod 35)= 0 |X|=16 |V|= 64 maxV=47880 ML>=1/M:false ML>=delta*:false ok
+  h=38 formula 20: clauses= 3 sat_assignments= 4 system_solutions(mod 35)= 4 |X|=12 |V|= 60 maxV=47880 ML>=1/M:true ML>=delta*:true ok
+  h=38 formula 21: clauses= 4 sat_assignments= 4 system_solutions(mod 35)= 4 |X|=14 |V|= 62 maxV=47880 ML>=1/M:true ML>=delta*:true ok
+  h=38 formula 22: clauses= 5 sat_assignments= 2 system_solutions(mod 35)= 2 |X|= 7 |V|= 55 maxV=47880 ML>=1/M:true ML>=delta*:true ok
+  h=38 formula 23: clauses= 8 sat_assignments= 0 system_solutions(mod 35)= 0 |X|=19 |V|= 67 maxV=47880 ML>=1/M:false ML>=delta*:false ok
+  h=38 formula 24: clauses= 5 sat_assignments= 1 system_solutions(mod 35)= 1 |X|=15 |V|= 63 maxV=47880 ML>=1/M:true ML>=delta*:true ok
+  h=38 formula 25: clauses= 4 sat_assignments= 2 system_solutions(mod 35)= 2 |X|=13 |V|= 61 maxV=47880 ML>=1/M:true ML>=delta*:true ok
+  A3 totals: satisfiable 29 unsatisfiable 23
+  A3 CONTROL (unused residues NOT excluded, unsatisfiable formula): ML>=1/M = true  -> control fails as it must (a false yes appears)
+B dyadic search (method of conditional expectations)
+  B1 closed form of |B_v cap [0,x)| vs direct sum over arcs: 4000 cases, 0 mismatches; CONTROL (formula without the last term): 678 mismatches detected (control fails as it must)
+  B2 small instances (n<=6, v<=80, largest p/q < 1/(2n)): 2992/2992 good times found, verified exactly, brute-force decision agrees
+  B3 large instances (n<=8, v<2^40): 1999/1999 good times found and verified exactly; max halving steps 41
+  B4 variant at delta = 1/(2n) exactly: 3000/3000 good times found and verified; CONTROL: the plain estimator (sum = |I| at the start) is refused in 3000/3000 cases, as it must be
+  B5 CONTROL V={1,2,3}, delta=0.26 > ML=1/4: Some("invariant sum < |I| violated at depth 1"); V={1..5}, delta=0.17 > ML=1/6 (variant): Some("invariant sum < |I| violated at depth 1")
+C barrier proposition
+  C1 random instances (M in 3..11, L<=40, |W|<=7): 6000 ; counting identity #bad units = U(m_w,M) phi(ML)/phi(m_w) violated in 0 ; hypothesis sum<1 holds in 3241 of which a good unit exists and ML(V)=1/M (exact decision) in 3241 ; hypothesis fails in 2759 of which ML(V)<1/M in 645
+  C1 simple form (sum m_w/phi(m_w) <= M/2) holds in 1921 instances, of which it fails to imply sum<1 in 0
+  C2 h= 5 M= 4 W = reference speeds b in [1,h/2): sum U/phi = 1/1  ML(V)>=1/M: false  equality case, not lonely: the bound 1 is sharp (CONTROL 'sum<=1 suffices' fails as it must)
+  C2 h= 5 M= 4 W = reference speeds b in [2,h/2): sum U/phi = 1/2  ML(V)>=1/M: true  ok
+  C2 h= 7 M= 6 W = reference speeds b in [1,h/2): sum U/phi = 1/1  ML(V)>=1/M: false  equality case, not lonely: the bound 1 is sharp (CONTROL 'sum<=1 suffices' fails as it must)
+  C2 h= 7 M= 6 W = reference speeds b in [2,h/2): sum U/phi = 2/3  ML(V)>=1/M: true  ok
+  C2 h=11 M=10 W = reference speeds b in [1,h/2): sum U/phi = 1/1  ML(V)>=1/M: false  equality case, not lonely: the bound 1 is sharp (CONTROL 'sum<=1 suffices' fails as it must)
+  C2 h=11 M=10 W = reference speeds b in [2,h/2): sum U/phi = 4/5  ML(V)>=1/M: true  ok
+  C2 h=13 M=12 W = reference speeds b in [1,h/2): sum U/phi = 1/1  ML(V)>=1/M: false  equality case, not lonely: the bound 1 is sharp (CONTROL 'sum<=1 suffices' fails as it must)
+  C2 h=13 M=12 W = reference speeds b in [2,h/2): sum U/phi = 5/6  ML(V)>=1/M: true  ok
+  C2 h=17 M=16 W = reference speeds b in [1,h/2): sum U/phi = 1/1  ML(V)>=1/M: false  equality case, not lonely: the bound 1 is sharp (CONTROL 'sum<=1 suffices' fails as it must)
+  C2 h=17 M=16 W = reference speeds b in [2,h/2): sum U/phi = 7/8  ML(V)>=1/M: true  ok
+SUMMARY A1 true A3 true B true C true
+ALL CHECKS PASS

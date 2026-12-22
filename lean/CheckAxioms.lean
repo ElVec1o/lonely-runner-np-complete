@@ -1,5 +1,6 @@
 import LonelyRunnerNP.LonelyNP
 import LonelyRunnerNP.LonelyNPSharp
+import LonelyRunnerNP.LonelyNPRegime
 
 -- Axiom check for every main theorem (the two source files also end with their own #print axioms lines).
 open LonelyNP in
@@ -38,3 +39,29 @@ open LonelyNPSharp in
 #print axioms strict_reduction
 open LonelyNPSharp in
 #print axioms strict_all_delta
+open LonelyNPRegime in
+#print axioms clock_lemma
+open LonelyNPRegime in
+#print axioms RSys.regime_complete_N
+open LonelyNPRegime in
+#print axioms RSys.regime_complete
+open LonelyNPRegime in
+#print axioms RSys.regime_sound
+open LonelyNPRegime in
+#print axioms RSys.regime_iff
+open LonelyNPRegime in
+#print axioms RSys.regime_iff_dstar
+open LonelyNPRegime in
+#print axioms RSys.not_lonely_above
+open LonelyNPRegime in
+#print axioms RSys.div_forms
+open LonelyNPRegime in
+#print axioms CNFData.sat_iff_solves
+open LonelyNPRegime in
+#print axioms CNFData.cnf_regime
+open LonelyNPRegime in
+#print axioms RSys.pad_complete
+open LonelyNPRegime in
+#print axioms RSys.pad_sound
+open LonelyNPRegime in
+#print axioms RSys.pad_iff

@@ -1,0 +1,9 @@
+exhaustive: sets=6475 instances=68810 ok=68810  max halvings=5
+random big: 4000/4000
+G closed form mismatches: 0
+ratio set [1, 2, 4, 8, 16] ok t=F { n: 51, d: 160 }
+ratio set [3, 6, 9, 12] ok t=F { n: 1, d: 24 }
+ratio set [5, 10, 15, 20, 25, 30] ok t=F { n: 1, d: 60 }
+ratio set [7, 14, 21, 28, 35, 42, 49] ok t=F { n: 1, d: 98 }
+control: infeasible deltas 13989 valid outputs 0 (must be 0); feasible-but-above-1/(2n): 13587 of which algorithm failed 11873 (shows invariant is needed)
+control no-modification at delta=1/(2n): refused 247/247

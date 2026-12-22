@@ -1,0 +1,8 @@
+random: 4000 instances, per-speed bad-unit counts all match (13891); hypothesis(sum<1) holds 2549 -> good unit exists 2549, ML=1/M decided 2549 ; hypothesis fails 1451 of which ML<1/M 327; corollary checked 327 ok 327
+h=5 sum=1/1 ML>=1/M for sharpness set: false (must be false); without b=1: true (must be true)
+h=7 sum=1/1 ML>=1/M for sharpness set: false (must be false); without b=1: true (must be true)
+h=11 sum=1/1 ML>=1/M for sharpness set: false (must be false); without b=1: true (must be true)
+h=13 sum=1/1 ML>=1/M for sharpness set: false (must be false); without b=1: true (must be true)
+h=17 sum=1/1 ML>=1/M for sharpness set: false (must be false); without b=1: true (must be true)
+h=19 sum=1/1 ML>=1/M for sharpness set: false (must be false); without b=1: true (must be true)
+h=23 sum=1/1 ML>=1/M for sharpness set: false (must be false); without b=1: true (must be true)

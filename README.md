@@ -1,6 +1,6 @@
 # Deciding loneliness is NP-complete
 
-Author: Vico Bonfioli (GitHub: ElVec1o). Version 1.0.0, 2026-12-23. Not peer reviewed.
+Author: Vico Bonfioli (GitHub: ElVec1o). Version 1.0.1 (in preparation; version 1.0.0 was released 2026-12-22). Not peer reviewed.
 Licence: code Apache-2.0, paper and text CC-BY-4.0 (see `LICENSE.md`).
 
 ## Abstract
@@ -14,58 +14,68 @@ for thresholds shrinking like |V|^(-gamma), gamma < 1, that distinguishing ML(V)
 NP-hard in a range of thresholds (so ML cannot be approximated within a factor below 5/3 unless P = NP), and, by a
 separate reduction from 3-SAT, that for every fixed rational c > 1 the question "is ML(V) >= c/(|V|+1)?" is
 NP-complete. All hardness is of the weak kind: the problem is solvable in time polynomial in |V|, max V and the
-bit length of delta. Nothing here bears on the truth of the conjecture. The paper is in `paper/` (to be added
-before release).
+bit length of delta. Nothing here bears on the truth of the conjecture. The paper is in `paper/`.
 
 ## What is proved and what is not
 
-The paper's section "Formal verification" states the scope as follows (quoted from `paper/paper.tex`):
+Version 1.0.1 adds a third Lean file, `LonelyNPRegime.lean` (1311 lines), for the section of the paper on thresholds
+c/(n+1). The scope statements below describe the Lean files; the paper's section "Formal verification" is
+authoritative and may be worded differently.
 
-> Part of the argument has been checked in Lean 4 with Mathlib. The section on thresholds c/(n+1)
-> (Section regime: Lemma clock, Proposition regime, Theorem regime, Corollary regime and the remarks) is not
-> formalised in Lean; none of the files below contains any of it. The Lean work is in two files of the same
-> project: `LonelyNP.lean` (2149 lines, importing Mathlib only) and `LonelyNPSharp.lean` (1713 lines, importing
-> Mathlib and `LonelyNP`; it extends the first file and does not edit it). Neither file contains `sorry` or
-> `native_decide`, and neither adds an axiom; both were built with `lake` in the development project, and both compile, together with a small file of `#print axioms` commands, with the plain `lean` compiler from a clean standalone copy (the `lakefile` of this repository was not run).
+Machine-checked in Lean 4 with Mathlib (no `sorry`, no `native_decide`, no added axiom; every main theorem depends on
+exactly `propext`, `Classical.choice`, `Quot.sound`, except `RSys.div_forms`, which uses `propext` and `Quot.sound`):
 
-and
+- `LonelyNP.lean` (2149 lines) and `LonelyNPSharp.lean` (1713 lines): the combinatorial core of the NP-membership
+  (`lonely_endpoint`, `lonely_of_endpoint`, `lonely_iff_verify`), the block and chain lemmas, and the correctness of
+  the PARTITION reduction in its closed and strict forms for every rational delta in (0,1/2) (`reduction_all_delta`,
+  `strict_all_delta`; the strict form for the scaled instance q*a_i).
+- `LonelyNPRegime.lean` (1311 lines, new in 1.0.1): the clock lemma (`clock_lemma`); the core proposition for a system
+  of incongruences, completeness with an explicit time (`RSys.regime_complete_N`, `RSys.regime_complete`), soundness
+  (`RSys.regime_sound`), the equivalence at 1/M and at the threshold 1/M - 1/M^3 (`RSys.regime_iff`,
+  `RSys.regime_iff_dstar`), the upper bound ML(V) <= 1/M without a supremum (`RSys.not_lonely_above`), the agreement
+  of the integer-division forms of the speeds with the division-free forms used in the definitions
+  (`RSys.div_forms`); the 3-SAT passage for clauses of arbitrary width, with the width-3 case as a special case
+  (`CNFData.sat_iff_solves`, `CNFData.cnf_regime`), stated with explicit size hypotheses on the primes and moduli; and the
+  consistency of padding (`RSys.pad_complete`, `RSys.pad_sound`, `RSys.pad_iff`).
 
-> What is not formalised. (i) Everything of complexity-theoretic nature: polynomial-time computability of V,
-> polynomial size and bit-length bounds, NP membership and NP-hardness as complexity-class statements, the
-> corollaries (Turing reductions, coNP); no cost model is used, only the combinatorial equivalences are
-> machine-checked. (ii) [the single chain lemma on the window 1/(K+3) < delta < 1/(K+1)] ... (viii) Everything
-> in Section regime ... no Lean statement about the 3-SAT reduction exists.
+Not formalised (paper proofs, reviewed by hand and tested by exact computation, not machine-checked):
 
-In short, the Lean files prove the combinatorial core: the NP-membership core (`lonely_endpoint`,
-`lonely_of_endpoint`, `lonely_iff_verify`), the block and chain lemmas, and the correctness of the PARTITION reduction in its closed
-and strict forms for every rational delta in (0,1/2) (`reduction_all_delta`, `strict_all_delta`; the strict form
-for the scaled instance q*a_i). The complexity-class statements, the gap and shrinking-threshold theorems, the
-single chain lemma on the wider window, and the whole 3-SAT reduction at thresholds c/(|V|+1) are paper proofs,
-reviewed by hand and tested by exact computation, not machine-checked. The exact checks are finite tests of
-all-parameter statements; they are not proofs. See the paper for the complete list.
+- Everything of complexity-theoretic nature: polynomial-time computability of the constructed sets, polynomial size and
+  bit-length bounds, NP membership and NP-hardness as complexity-class statements, the corollaries (Turing reductions,
+  coNP). No cost model is used in Lean; only the combinatorial equivalences are checked.
+- The gap and shrinking-threshold theorems and the single chain lemma on the wider window.
+- For the section on thresholds c/(n+1): the choice of h and of the constants and the existence of the primes, the size
+  requirements, the count |V|+1 = cM and the padding count, the theorem as a complexity statement, the corollary parts
+  and the remark on covering systems (the dictionary itself is `RSys.regime_iff_dstar`). The 3-SAT passage in Lean takes
+  any admissible choice of primes; a lemma tying it to a concrete choice is not in the file.
+- Anything in the paper added after these files were written (see the paper for the complete list).
+
+The exact checks in `checks/` are finite tests of all-parameter statements; they are not proofs.
 
 ## Contents
 
-- `lean/` : Lean 4 sources (`LonelyRunnerNP/LonelyNP.lean`, `LonelyRunnerNP/LonelyNPSharp.lean`),
+- `lean/` : Lean 4 sources (`LonelyRunnerNP/LonelyNP.lean`, `LonelyRunnerNP/LonelyNPSharp.lean`,
+  `LonelyRunnerNP/LonelyNPRegime.lean`),
   `CheckAxioms.lean`, `lakefile.toml`, `lean-toolchain` (Lean v4.30.0), `lake-manifest.json` (Mathlib v4.30.0).
 - `checks/` : Rust sources of the exact checks behind the computational section; `checks/README.md`.
-- `paper/` : the paper (placeholder until release).
-- `build-record/` : logs of the clean check (compiler output, axioms, peak memory), `CHANGES.txt`.
+- `paper/` : the paper.
+- `build-record/` : logs of the clean check of 1.0.0 (compiler output, axioms, peak memory), `CHANGES.txt`;
+  `build-record/v1.0.1/` : the same for 1.0.1 (four modules).
 - `scripts/check_lean.sh` : recompile the Lean files with raw `lean`.
 - `SHA256SUMS` : checksums of all files.
 
 ## Rebuilding the Lean files
 
 Needs Lean v4.30.0 (via `elan`, from `lean/lean-toolchain`) and Mathlib at tag v4.30.0 with built oleans.
-One Lean process needs about 3.5 GB (measured peak: 3.4 GB for each of the two files).
+One Lean process needs about 3.5 GB (measured peak in version 1.0.1: see `build-record/v1.0.1/SUMMARY.txt`; about 3.4 GB for each of the first two files).
 
 Either `cd lean && lake exe cache get && lake build LonelyRunnerNP` (one Lean worker per core is started by
 default; on a small machine build the two modules one after the other, `lake build LonelyRunnerNP.LonelyNP`
-first), or, with an existing Mathlib project `PROJ`, `scripts/check_lean.sh PROJ`, which compiles
-`LonelyNP`, `LonelyNPSharp` and `CheckAxioms` in sequence with raw `lean`. The expected output of
+first, then `LonelyNPSharp`, then `LonelyNPRegime`), or, with an existing Mathlib project `PROJ`, `scripts/check_lean.sh PROJ`, which compiles
+`LonelyNP`, `LonelyNPSharp`, `LonelyNPRegime` and `CheckAxioms` in sequence with raw `lean`. The expected output of
 `CheckAxioms.lean` is, for every listed theorem, `depends on axioms: [propext, Classical.choice, Quot.sound]`;
-the recorded run is in `build-record/axioms.out`. The two source files are copies of files of a larger
-development tree; the only change is one import line (see `build-record/CHANGES.txt`).
+the recorded run is in `build-record/axioms.out`. The three source files are copies of files of a larger
+development tree; the only changes are import lines (see `build-record/CHANGES.txt`).
 
 ## Running the checks
 
@@ -80,7 +90,10 @@ in the paper). No AI system is an author. The author directed the work, selected
 responsibility for the text and the code. The proofs have not been refereed; only the parts listed above have
 been machine-checked.
 
-## Citation
+## Citation and version history
 
-Archived release v1.0.0: https://doi.org/10.5281/zenodo.25525018 (concept DOI for all versions: https://doi.org/10.5281/zenodo.25525017). See `CITATION.cff`.
+- 1.0.0, 2026-12-22: archived release, https://doi.org/10.5281/zenodo.25525018.
+- 1.0.1: in preparation (adds `LonelyNPRegime.lean`, further exact checks, and the revised paper).
+
+Concept DOI for all versions: https://doi.org/10.5281/zenodo.25525017. See `CITATION.cff`.
 No priority claim is made.

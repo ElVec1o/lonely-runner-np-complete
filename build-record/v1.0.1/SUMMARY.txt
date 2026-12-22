@@ -1,0 +1,13 @@
+Clean check for version 1.0.1, 2026-12-22, raw lean v4.30.0, one Lean process at a time, via launch_oneoff_6000.sh 12000
+(watchdog kill at 10800 MB). Sources: copies of lean/ in a scratch directory; LEAN_PATH = scratch oleans + the package
+oleans (Mathlib etc.) of the development project; the live LRSpectrumFull oleans were not on the path. No lake build.
+No foreign lean process was running at any launch (ps showed none).
+Order and results (peak RSS of the process tree, 2 s sampling; all exit=0, only linter warnings: 7 in LonelyNP, 2 in LonelyNPSharp, none elsewhere):
+  np      LonelyNP           peak 3292 MB  exit=0
+  sharp   LonelyNPSharp      peak 3225 MB  exit=0
+  regime  LonelyNPRegime     peak 5563 MB  exit=0 (no warning)
+  axioms  CheckAxioms        peak 4967 MB  exit=0
+Axioms: all 18 theorems of the first two files and 12 of the 13 theorems of LonelyNPRegime depend on exactly
+[propext, Classical.choice, Quot.sound]; LonelyNPRegime.RSys.div_forms depends on [propext, Quot.sound].
+grep for sorry|native_decide|axiom|admit in lean/LonelyRunnerNP/*.lean (excluding '#print axioms' lines): no match.
+Files: np/sharp/regime/axioms .out .err .watch; run.sh and leanpath.txt with paths anonymised.

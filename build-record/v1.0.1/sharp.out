@@ -1,0 +1,23 @@
+LonelyRunnerNP/LonelyNPSharp.lean:751:27: warning: This simp argument is unused:
+  h1'
+
+Hint: Omit it from the simp argument list.
+  simp only [xres, aσ, h̵1̵'̵,̵ ̵if_false, h1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+LonelyRunnerNP/LonelyNPSharp.lean:751:32: warning: This simp argument is unused:
+  if_false
+
+Hint: Omit it from the simp argument list.
+  simp only [xres, aσ, h1', i̵f̵_̵f̵a̵l̵s̵e̵,̵ ̵h1]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+'LonelyNPSharp.block_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LonelyNPSharp.chain_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LonelyNPSharp.tiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LonelyNPSharp.reduction_correct_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LonelyNPSharp.reduction_all_delta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LonelyNPSharp.strict_reduction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LonelyNPSharp.strict_all_delta' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LonelyNPSharp.NPDataS.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'LonelyNPSharp.NPDataS.strict_complete' depends on axioms: [propext, Classical.choice, Quot.sound]

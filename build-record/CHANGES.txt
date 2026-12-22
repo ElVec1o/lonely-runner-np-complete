@@ -10,3 +10,17 @@ Changes relative to the development tree files LRSpectrumFull/LonelyNP.lean and 
    lean/lean-toolchain and lean/lake-manifest.json are copied from programme/lean-mathlib unchanged.
    The manifest was copied, not regenerated (no `lake update`, nothing downloaded).
 No namespace was renamed (namespaces LonelyNP, LonelyNPSharp are unchanged).
+
+Version 1.0.1 additions (the v1.0.0 records above and the v1.0.0 build-record files are kept unchanged):
+
+4. lean/LonelyRunnerNP/LonelyNPRegime.lean : adapted copy of the development tree file
+   LRSpectrumFull/LonelyNPRegime.lean (1311 lines). Only lines 2-3 differ:
+       import LRSpectrumFull.LonelyNP        ->   import LonelyRunnerNP.LonelyNP
+       import LRSpectrumFull.LonelyNPSharp   ->   import LonelyRunnerNP.LonelyNPSharp
+   Everything else, including namespace LonelyNPRegime and the trailing #print axioms lines, is byte-identical.
+   It formalises the clock lemma, the core proposition for systems of incongruences, the padding consistency and the
+   3-SAT passage (the combinatorial core of the section on thresholds c/(n+1)); see README.md for what is not formalised.
+5. lean/LonelyRunnerNP.lean : now also imports LonelyRunnerNP.LonelyNPRegime.
+   lean/CheckAxioms.lean    : now also imports LonelyNPRegime and prints axioms for 13 theorems of that file.
+   scripts/check_lean.sh    : compiles LonelyNPRegime between LonelyNPSharp and CheckAxioms.
+6. build-record/v1.0.1/ : records of the clean check of 1.0.1 (raw lean, four modules in sequence).

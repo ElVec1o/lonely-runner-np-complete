@@ -10,6 +10,6 @@ OUT="$ROOT/out/oleans"; mkdir -p "$OUT/LonelyRunnerNP"
 LP="$OUT"; for p in "$PROJ"/.lake/packages/*; do LP="$LP:$p/.lake/build/lib/lean"; done
 export LEAN_PATH="$LP"
 cd "$ROOT/lean"
-for F in LonelyRunnerNP/LonelyNP LonelyRunnerNP/LonelyNPSharp CheckAxioms; do
+for F in LonelyRunnerNP/LonelyNP LonelyRunnerNP/LonelyNPSharp LonelyRunnerNP/LonelyNPRegime CheckAxioms; do
   echo "== $F"; lean --root=. -o "$OUT/$F.olean" "$F.lean"
 done
