@@ -1,0 +1,6 @@
+  param eps'=eps=1/20 eps0'=7/50 eps0=6/125 r=1 Q-factor ceil(1/(eps-eps0))=500: instances 78 (base-yes 73, base-no 5)
+  param eps'=eps=1/16 eps0'=3/20 eps0=3/50 r=1 Q-factor ceil(1/(eps-eps0))=400: instances 78 (base-yes 73, base-no 5)
+  param eps'=eps=1/12 eps0'=1/5 eps0=7/100 r=1 Q-factor ceil(1/(eps-eps0))=75: instances 73 (base-yes 69, base-no 4)
+  param eps'=eps=1/10 eps0'=9/40 eps0=2/25 r=2 Q-factor ceil(1/(eps-eps0))=50: instances 62 (base-yes 58, base-no 2)
+control Q = rad only (no 1/(eps-eps0) factor): base-yes but ML<delta in 0 of 273
+toy end-to-end on genuinely pairwise coprime lifted sets: 291 instances, base-yes 273, base-no 16, VIOLATIONS (yes but ML<delta, or no but ML>=delta) 0; not coprime / not exactly one even 0; skipped (too large for exact sweep) 1309; max sum of speeds 1645644007

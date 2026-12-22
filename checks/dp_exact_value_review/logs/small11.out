@@ -1,0 +1,10 @@
+M=11 empty-clause P1sat=true P2sat=true expect ML=1/M : S OK n=34 maxV=96600 L=9660 | F(1/M): 20 pieces; F(beta): 40 pieces, 20 of positive length -> ML=1/M | G: ML=1/M agree
+M=11 empty-clause P1sat=true P2sat=false expect ML=beta : S OK n=35 maxV=96600 L=9660 | F(1/M): 0 pieces; F(beta): 20 pieces, 0 of positive length -> ML=beta | G: ML=beta agree
+M=11 empty-clause P1sat=false P2sat=true expect ML<beta : S OK n=35 maxV=96600 L=9660 | F(1/M): 0 pieces; F(beta): 0 pieces, 0 of positive length -> ML<beta | G: ML<beta agree
+M=11 empty-clause P1sat=false P2sat=false expect ML<beta : S OK n=36 maxV=96600 L=9660 | F(1/M): 0 pieces; F(beta): 0 pieces, 0 of positive length -> ML<beta | G: ML<beta agree
+M=11 CONTROL middle case, no w+- : deviates (good) n=33 maxV=96600 L=9660 | F(1/M): 20 pieces; F(beta): 20 pieces, 20 of positive length -> ML=1/M
+M=11 CONTROL middle case, w+ only : deviates (good) n=34 maxV=96600 L=9660 | F(1/M): 0 pieces; F(beta): 20 pieces, 20 of positive length -> beta<ML<1/M
+M=11 CONTROL middle case, w- only : deviates (good) n=34 maxV=96600 L=9660 | F(1/M): 0 pieces; F(beta): 20 pieces, 20 of positive length -> beta<ML<1/M
+M=11 CONTROL middle case, no coupling speed : deviates (good) n=34 maxV=96600 L=9660 | F(1/M): 20 pieces; F(beta): 40 pieces, 20 of positive length -> ML=1/M
+M=11 CONTROL middle case, no pinning speeds : deviates (good) n=26 maxV=96600 L=9660 | F(1/M): 280 pieces; F(beta): 320 pieces, 300 of positive length -> ML=1/M
+M=11 suite done, problems=0

@@ -1,0 +1,4 @@
+== joint constraints mod 35 (C=2, M=64, h=2579, chain clock) ==
+YES (2,2) allowed                  n=1875  maxV=207158175    system_solvable=true  ML>=1/M:true  ML>=1/(CM):true 
+NO  all four excluded              n=1879  maxV=207158175    system_solvable=false ML>=1/M:false ML>=1/(CM):false
+ctl: only layer z=1                n=1849  maxV=207158175    system_solvable=false ML>=1/M:false ML>=1/(CM):true 

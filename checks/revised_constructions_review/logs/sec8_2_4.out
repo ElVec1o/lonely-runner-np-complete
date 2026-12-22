@@ -1,0 +1,32 @@
+== sec8 c=2/1 ls=[2] P=2 Q=2 nu=4
+nu=4 m=8 h=2048 M=2047 |V0|=2584 pad=1509 |V|+1=4094 cM=4094 sat=0 sols=0 1/M:false
+nu=4 m=7 h=2048 M=2047 |V0|=2583 pad=1510 |V|+1=4094 cM=4094 sat=2 sols=2 1/M:true
+nu=4 m=9 h=2048 M=2047 |V0|=2585 pad=1508 |V|+1=4094 cM=4094 sat=3 sols=3 1/M:true
+nu=4 m=4 h=2048 M=2047 |V0|=2580 pad=1513 |V|+1=4094 cM=4094 sat=8 sols=8 1/M:true
+nu=4 m=12 h=2048 M=2047 |V0|=2588 pad=1505 |V|+1=4094 cM=4094 sat=1 sols=1 1/M:true
+nu=4 m=11 h=2048 M=2047 |V0|=2587 pad=1506 |V|+1=4094 cM=4094 sat=4 sols=4 1/M:true
+nu=4 m=4 h=2048 M=2047 |V0|=2580 pad=1513 |V|+1=4094 cM=4094 sat=9 sols=9 1/M:true
+nu=4 m=2 h=2048 M=2047 |V0|=2578 pad=1515 |V|+1=4094 cM=4094 sat=12 sols=12 1/M:true
+nu=4 m=9 h=2048 M=2047 |V0|=2585 pad=1508 |V|+1=4094 cM=4094 sat=4 sols=4 1/M:true
+nu=4 m=3 h=2048 M=2047 |V0|=2579 pad=1514 |V|+1=4094 cM=4094 sat=10 sols=10 1/M:true
+nu=4 m=6 h=2048 M=2047 |V0|=2582 pad=1511 |V|+1=4094 cM=4094 sat=7 sols=7 1/M:true
+nu=4 m=3 h=2048 M=2047 |V0|=2579 pad=1514 |V|+1=4094 cM=4094 sat=11 sols=11 1/M:true
+nu=4 m=5 h=2048 M=2047 |V0|=2581 pad=1512 |V|+1=4094 cM=4094 sat=9 sols=9 1/M:true
+nu=4 m=11 h=2048 M=2047 |V0|=2587 pad=1506 |V|+1=4094 cM=4094 sat=1 sols=1 1/M:true
+nu=4 m=2 h=2048 M=2047 |V0|=2578 pad=1515 |V|+1=4094 cM=4094 sat=13 sols=13 1/M:true
+nu=4 m=8 h=2048 M=2047 |V0|=2584 pad=1509 |V|+1=4094 cM=4094 sat=4 sols=4 1/M:true
+nu=4 m=5 h=2048 M=2047 |V0|=2581 pad=1512 |V|+1=4094 cM=4094 sat=9 sols=9 1/M:true
+nu=4 m=4 h=2048 M=2047 |V0|=2580 pad=1513 |V|+1=4094 cM=4094 sat=9 sols=9 1/M:true
+nu=4 m=5 h=2048 M=2047 |V0|=2581 pad=1512 |V|+1=4094 cM=4094 sat=8 sols=8 1/M:true
+nu=4 m=5 h=2048 M=2047 |V0|=2581 pad=1512 |V|+1=4094 cM=4094 sat=10 sols=10 1/M:true
+nu=4 m=10 h=2048 M=2047 |V0|=2586 pad=1507 |V|+1=4094 cM=4094 sat=2 sols=2 1/M:true
+nu=4 m=1 h=2048 M=2047 |V0|=2577 pad=1516 |V|+1=4094 cM=4094 sat=14 sols=14 1/M:true
+nu=4 m=9 h=2048 M=2047 |V0|=2585 pad=1508 |V|+1=4094 cM=4094 sat=3 sols=3 1/M:true
+nu=4 m=7 h=2048 M=2047 |V0|=2583 pad=1510 |V|+1=4094 cM=4094 sat=6 sols=6 1/M:true
+nu=4 m=1 h=2048 M=2047 |V0|=2577 pad=1516 |V|+1=4094 cM=4094 sat=14 sols=14 1/M:true
+nu=4 m=7 h=2048 M=2047 |V0|=2583 pad=1510 |V|+1=4094 cM=4094 sat=6 sols=6 1/M:true
+nu=4 m=3 h=2048 M=2047 |V0|=2579 pad=1514 |V|+1=4094 cM=4094 sat=10 sols=10 1/M:true
+nu=4 m=8 h=2048 M=2047 |V0|=2584 pad=1509 |V|+1=4094 cM=4094 sat=6 sols=6 1/M:true
+nu=4 m=4 h=2048 M=2047 |V0|=2580 pad=1513 |V|+1=4094 cM=4094 sat=8 sols=8 1/M:true
+nu=4 m=9 h=2048 M=2047 |V0|=2585 pad=1508 |V|+1=4094 cM=4094 sat=5 sols=5 1/M:true
+RESULT sec8 c=2/1 nu=4: formulas=30 (sat 29, unsat 1), h values {2048}; |V|+1==cM ok in 30/30; solution count==SAT count in 30/30; ML decided at 1/M in 30 agree 30; at delta_* in 0 agree 0; control(omit ref speeds): unsat formulas becoming 'yes' at 1/M: 1/1; max bits 33

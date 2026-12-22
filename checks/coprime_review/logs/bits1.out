@@ -1,0 +1,5 @@
+PARTITION m=1 a=[1]  eps0=1/16 eps0'=3/20 eps'=1/16  lambda=12/5  r=1
+  T=17 S=25 kappa bits=88 s_1=12  m_i bits ~95  L bits=95  u bits=96
+  depths: k*=58 k_u=3 k0=5 k0'=7  |A| = 71 (before dedup 71), max A bits = 107
+  #pairs 2485; sum of bit lengths of the differences (upper bound on bits of the product) = 185794  (~0 MB as a binary number)
+  Q = 2 L ceil(1/(eps-eps0)) prod(diffs): bits <= 185910; largest lifted speed Q*maxA+1 bits <= 186017

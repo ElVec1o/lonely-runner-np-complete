@@ -1,0 +1,71 @@
+== shifts3
+V=[1, 2, 3] sum=6 | MLall in [0.249977112,0.250007629] ~ 1/4 | witness s=[0, 0]/4 UB=r EXACT | ML=1/4 =ML | pair=1/3  | vol=0.295876 | =1/(n+1) | lev=11 cells=16396
+V=[1, 2, 4] sum=7 | MLall in [0.285714229,0.285714289] ~ 2/7 | witness s=[1, 3]/7 UB=r EXACT | ML=1/3 <ML | pair=1/3  | vol=0.311018 |  | lev=20 cells=24
+V=[1, 2, 5] sum=8 | MLall in [0.285701207,0.285716466] ~ 2/7 | witness s=[0, 7]/14 UB=r EXACT | ML=1/3 <ML | pair=1/3  | vol=0.323223 |  | lev=12 cells=22480
+V=[1, 2, 6] sum=9 | MLall in [0.285701207,0.285716466] ~ 2/7 | witness s=[0, 0]/7 UB=r EXACT | ML=2/7 =ML | pair=1/3  | vol=0.333333 |  | lev=12 cells=24978
+V=[1, 2, 7] sum=10 | MLall in [0.304347780,0.304347833] ~ 7/23 | witness s=[2, 10]/23 UB=r EXACT | ML=1/3 <ML | pair=1/3  | vol=0.341886 |  | lev=20 cells=60
+V=[1, 2, 8] sum=11 | MLall in [0.299987793,0.300003052] ~ 3/10 | witness s=[0, 5]/10 UB=r EXACT | ML=1/3 <ML | pair=1/3  | vol=0.349244 |  | lev=12 cells=19676
+V=[1, 3, 4] sum=8 | MLall in [0.285688128,0.285718645] ~ 2/7 | witness s=[0, 0]/7 UB=r EXACT | ML=2/7 =ML | pair=3/8  | vol=0.323223 |  | lev=11 cells=28100
+V=[1, 3, 5] sum=9 | MLall in [0.312469482,0.312500000] ~ 5/16 | witness s=[13, 3]/16 UB=r EXACT | ML=1/2 <ML | pair=3/8  | vol=0.333333 |  | lev=11 cells=24588
+V=[1, 3, 6] sum=10 | MLall in [0.333221436,0.333343506] ~ 1/3 | witness s=[0, 0]/3 UB=r EXACT | ML=1/3 =ML | pair=1/3 =PAIR | vol=0.341886 |  | lev=9 cells=16408
+V=[1, 3, 7] sum=11 | MLall in [0.312493324,0.312500954] ~ 5/16 | witness s=[8, 8]/16 UB=r EXACT | ML=1/2 <ML | pair=3/8  | vol=0.349244 |  | lev=13 cells=23422
+V=[1, 3, 8] sum=12 | MLall in [0.333306207,0.333336724] ~ 1/3 | witness s=[3, 0]/6 UB=r EXACT | ML=4/11 <ML | pair=3/8  | vol=0.355662 |  | lev=11 cells=27322
+V=[1, 4, 5] sum=10 | MLall in [0.277764214,0.277779473] ~ 5/18 | witness s=[9, 9]/18 UB=r EXACT | ML=1/3 <ML | pair=2/5  | vol=0.341886 |  | lev=12 cells=21860
+V=[1, 4, 6] sum=11 | MLall in [0.299993896,0.300001526] ~ 3/10 | witness s=[5, 0]/10 UB=r EXACT | ML=2/5 <ML | pair=2/5  | vol=0.349244 |  | lev=13 cells=26232
+V=[1, 4, 7] sum=12 | MLall in [0.318167947,0.318183205] ~ 7/22 | witness s=[11, 11]/22 UB=r EXACT | ML=3/8 <ML | pair=2/5  | vol=0.355662 |  | lev=12 cells=17892
+V=[1, 4, 8] sum=13 | MLall in [0.333251953,0.333374023] ~ 1/3 | witness s=[0, 0]/3 UB=r EXACT | ML=1/3 =ML | pair=1/3 =PAIR | vol=0.361325 |  | lev=9 cells=16384
+V=[1, 5, 6] sum=12 | MLall in [0.285707746,0.285715376] ~ 2/7 | witness s=[0, 0]/7 UB=r EXACT | ML=2/7 =ML | pair=5/12  | vol=0.355662 |  | lev=13 cells=24984
+V=[1, 5, 7] sum=13 | MLall in [0.312486649,0.312501907] ~ 5/16 | witness s=[0, 8]/16 UB=r EXACT | ML=1/2 <ML | pair=5/12  | vol=0.361325 |  | lev=12 cells=23424
+V=[1, 5, 8] sum=14 | MLall in [0.330188622,0.330188682] ~ 35/106 | witness s=[104, 3]/106 UB=r EXACT | ML=1/3 <ML | pair=5/12  | vol=0.366369 |  | lev=20 cells=84
+V=[1, 6, 7] sum=14 | MLall in [0.307635968,0.307697003] ~ 4/13 | witness s=[0, 0]/13 UB=r EXACT | ML=4/13 =ML | pair=3/7  | vol=0.366369 |  | lev=10 cells=15140
+V=[1, 6, 8] sum=15 | MLall in [0.333306207,0.333336724] ~ 1/3 | witness s=[3, 0]/6 UB=r EXACT | ML=3/7 <ML | pair=3/7  | vol=0.370901 |  | lev=11 cells=27326
+V=[1, 7, 8] sum=16 | MLall in [0.299985758,0.300001017] ~ 3/10 | witness s=[5, 5]/10 UB=r EXACT | ML=1/3 <ML | pair=7/16  | vol=0.375000 |  | lev=12 cells=26232
+V=[2, 3, 4] sum=9 | MLall in [0.299990845,0.300006104] ~ 3/10 | witness s=[5, 0]/20 UB=r EXACT | ML=1/3 <ML | pair=1/3  | vol=0.333333 |  | lev=12 cells=17504
+V=[2, 3, 5] sum=10 | MLall in [0.285703387,0.285718645] ~ 2/7 | witness s=[0, 0]/7 UB=r EXACT | ML=2/7 =ML | pair=2/5  | vol=0.341886 |  | lev=12 cells=29976
+V=[2, 3, 6] sum=11 | MLall in [0.333227539,0.333349609] ~ 1/3 | witness s=[0, 0]/3 UB=r EXACT | ML=1/3 =ML | pair=1/3 =PAIR | vol=0.349244 |  | lev=9 cells=16400
+V=[2, 3, 7] sum=12 | MLall in [0.333285862,0.333346897] ~ 1/3 | witness s=[3, 0]/6 UB=r EXACT | ML=2/5 <ML | pair=2/5  | vol=0.355662 |  | lev=10 cells=23424
+V=[2, 3, 8] sum=13 | MLall in [0.318167947,0.318183205] ~ 7/22 | witness s=[0, 11]/22 UB=r EXACT | ML=2/5 <ML | pair=2/5  | vol=0.361325 |  | lev=12 cells=17892
+V=[2, 4, 5] sum=11 | MLall in [0.315789421,0.315789481] ~ 6/19 | witness s=[1, 2]/19 UB=r EXACT | ML=1/3 <ML | pair=1/3  | vol=0.349244 |  | lev=20 cells=40
+V=[2, 4, 7] sum=13 | MLall in [0.319999955,0.320000015] ~ 8/25 | witness s=[1, 11]/25 UB=r EXACT | ML=1/3 <ML | pair=1/3  | vol=0.361325 |  | lev=20 cells=76
+V=[2, 5, 6] sum=13 | MLall in [0.346153796,0.346153855] ~ 9/26 | witness s=[15, 20]/52 UB=r EXACT | ML=4/11 <ML | pair=3/8  | vol=0.361325 |  | lev=20 cells=56
+V=[2, 5, 7] sum=14 | MLall in [0.291651408,0.291666667] ~ 7/24 | witness s=[6, 6]/24 UB=r EXACT | ML=1/3 <ML | pair=3/7  | vol=0.366369 |  | lev=12 cells=15228
+V=[2, 5, 8] sum=15 | MLall in [0.346097506,0.346158541] ~ 9/26 | witness s=[8, 5]/26 UB=r EXACT | ML=2/5 <ML | pair=2/5  | vol=0.370901 |  | lev=10 cells=19432
+V=[2, 6, 7] sum=15 | MLall in [0.346139761,0.346155020] ~ 9/26 | witness s=[13, 0]/26 UB=r EXACT | ML=5/13 <ML | pair=3/8  | vol=0.370901 |  | lev=12 cells=15144
+V=[2, 7, 8] sum=17 | MLall in [0.366609701,0.366670736] ~ 11/30 | witness s=[8, 7]/30 UB=r EXACT | ML=2/5 <ML | pair=2/5  | vol=0.378732 |  | lev=10 cells=21864
+V=[3, 4, 5] sum=12 | MLall in [0.333306207,0.333336724] ~ 1/3 | witness s=[2, 1]/6 UB=r EXACT | ML=3/8 <ML | pair=3/7  | vol=0.355662 |  | lev=11 cells=27324
+V=[3, 4, 6] sum=13 | MLall in [0.333251953,0.333374023] ~ 1/3 | witness s=[0, 0]/3 UB=r EXACT | ML=1/3 =ML | pair=1/3 =PAIR | vol=0.361325 |  | lev=9 cells=16392
+V=[3, 4, 7] sum=14 | MLall in [0.299972534,0.300003052] ~ 3/10 | witness s=[0, 0]/10 UB=r EXACT | ML=3/10 =ML | pair=3/7  | vol=0.366369 |  | lev=11 cells=16872
+V=[3, 4, 8] sum=15 | MLall in [0.333251953,0.333374023] ~ 1/3 | witness s=[0, 0]/3 UB=r EXACT | ML=1/3 =ML | pair=1/3 =PAIR | vol=0.370901 |  | lev=9 cells=16384
+V=[3, 5, 6] sum=14 | MLall in [0.333236694,0.333358765] ~ 1/3 | witness s=[0, 0]/3 UB=r EXACT | ML=1/3 =ML | pair=1/3 =PAIR | vol=0.366369 |  | lev=9 cells=16388
+V=[3, 5, 7] sum=15 | MLall in [0.333318075,0.333333333] ~ 1/3 | witness s=[5, 1]/6 UB=r EXACT | ML=1/2 <ML | pair=7/16  | vol=0.370901 |  | lev=12 cells=28418
+V=[3, 5, 8] sum=16 | MLall in [0.307664138,0.307694655] ~ 4/13 | witness s=[0, 0]/13 UB=r EXACT | ML=4/13 =ML | pair=7/16  | vol=0.375000 |  | lev=11 cells=22074
+V=[3, 6, 7] sum=16 | MLall in [0.333239746,0.333361816] ~ 1/3 | witness s=[0, 0]/3 UB=r EXACT | ML=1/3 =ML | pair=1/3 =PAIR | vol=0.375000 |  | lev=9 cells=16388
+V=[3, 6, 8] sum=17 | MLall in [0.333251953,0.333374023] ~ 1/3 | witness s=[0, 0]/3 UB=r EXACT | ML=1/3 =ML | pair=1/3 =PAIR | vol=0.378732 |  | lev=9 cells=16388
+V=[3, 7, 8] sum=18 | MLall in [0.349986267,0.350001526] ~ 7/20 | witness s=[10, 0]/20 UB=r EXACT | ML=2/5 <ML | pair=9/20  | vol=0.382149 |  | lev=12 cells=28114
+V=[4, 5, 6] sum=15 | MLall in [0.333316379,0.333346897] ~ 1/3 | witness s=[0, 3]/6 UB=r EXACT | ML=2/5 <ML | pair=2/5  | vol=0.370901 |  | lev=11 cells=17528
+V=[4, 5, 7] sum=16 | MLall in [0.363597523,0.363658558] ~ 4/11 | witness s=[0, 0]/11 UB=r EXACT | ML=4/11 =ML | pair=4/9  | vol=0.375000 |  | lev=10 cells=17920
+V=[4, 5, 8] sum=17 | MLall in [0.333251953,0.333374023] ~ 1/3 | witness s=[0, 0]/3 UB=r EXACT | ML=1/3 =ML | pair=1/3 =PAIR | vol=0.378732 |  | lev=9 cells=16384
+V=[4, 6, 7] sum=17 | MLall in [0.361702075,0.361702135] ~ 17/47 | witness s=[19, 12]/47 UB=r EXACT | ML=4/11 <ML | pair=2/5  | vol=0.378732 |  | lev=20 cells=64
+V=[4, 7, 8] sum=19 | MLall in [0.333251953,0.333374023] ~ 1/3 | witness s=[0, 0]/3 UB=r EXACT | ML=1/3 =ML | pair=1/3 =PAIR | vol=0.385292 |  | lev=9 cells=16384
+V=[5, 6, 7] sum=18 | MLall in [0.346125676,0.346156194] ~ 9/26 | witness s=[9, 4]/26 UB=r EXACT | ML=5/12 <ML | pair=5/11  | vol=0.382149 |  | lev=11 cells=23552
+V=[5, 6, 8] sum=19 | MLall in [0.357129778,0.357145037] ~ 5/14 | witness s=[0, 7]/14 UB=r EXACT | ML=5/13 <ML | pair=3/7  | vol=0.385292 |  | lev=12 cells=18756
+V=[5, 7, 8] sum=20 | MLall in [0.374944051,0.375005086] ~ 3/8 | witness s=[4, 4]/8 UB=r EXACT | ML=5/13 <ML | pair=11/24  | vol=0.388197 |  | lev=10 cells=17242
+V=[6, 7, 8] sum=21 | MLall in [0.346140935,0.346156194] ~ 9/26 | witness s=[13, 0]/52 UB=r EXACT | ML=3/7 <ML | pair=3/7  | vol=0.390891 |  | lev=12 cells=28844
+== transfer
+transfer: 600 instances; patterns (E1,G,E2): 000=412 001=51 011=67 111=70 | 010=0 100=0 101=0 110=0
+transfer: VIOLATIONS of E1=>G=>E2: 0
+control no-anchor (G true with E2 false; must be >0): 412
+control factor-1 tolerance (G true, no y at tolerance eps'/3^k; >0 means the factor 2 cannot be replaced by 1): 2
+info: instances where dropping the shift (+1) changes the answer: 39
+== shifts4
+V=[1, 2, 3, 4] sum=10 | MLall in [0.199975586,0.200006104] ~ 1/5 | witness s=[0, 0, 0]/5 UB=r EXACT | ML=1/5 =ML | pair=1/3  | vol=0.267921 | =1/(n+1) | lev=11 cells=39348
+V=[1, 2, 3, 5] sum=11 | MLall in [0.213448661,0.214425223] ~ 3/14 | witness s=[7, 7, 0]/14 UB=r EXACT | ML=1/4 <ML | pair=1/3  | vol=0.275178 |  | lev=6 cells=45142
+V=[1, 2, 4, 5] sum=12 | MLall in [0.221788194,0.222276476] ~ 2/9 | witness s=[9, 0, 0]/18 UB=r EXACT | ML=1/3 <ML | pair=1/3  | vol=0.281605 |  | lev=7 cells=41968
+V=[1, 3, 4, 5] sum=13 | MLall in [0.214076451,0.214320592] ~ 3/14 | witness s=[5, 2, 2]/28 UB=r EXACT | ML=2/9 <ML | pair=3/8  | vol=0.287355 |  | lev=8 cells=102724
+V=[2, 3, 4, 5] sum=14 | MLall in [0.248046875,0.250000000] ~ 1/4 | witness s=[0, 2, 0]/4 UB=r EXACT | ML=2/7 <ML | pair=1/3  | vol=0.292543 |  | lev=5 cells=52364
+== extra
+V=[1, 3, 9] sum=13 | MLall in [0.346153796,0.346153855] ~ 9/26 | witness s=[16, 12]/26 UB=r EXACT | ML=1/2 <ML | pair=3/8  | vol=0.361325 |  | lev=20 cells=80
+V=[1, 4, 16] sum=21 | MLall in [0.380952334,0.380952382] ~ 8/21 | witness s=[2, 10]/21 UB=r EXACT | ML=2/5 <ML | pair=2/5  | vol=0.390891 |  | lev=20 cells=144
+V=[2, 3, 10] sum=15 | MLall in [0.333330154,0.333333969] ~ 1/3 | witness s=[0, 0]/3 UB=r EXACT | ML=1/3 =ML | pair=2/5  | vol=0.370901 |  | lev=14 cells=139836
+V=[1, 5, 10] sum=16 | MLall in [0.333323161,0.333338420] ~ 1/3 | witness s=[0, 0]/3 UB=r EXACT | ML=1/3 =ML | pair=1/3 =PAIR | vol=0.375000 |  | lev=12 cells=131072
+V=[3, 4, 11] sum=18 | MLall in [0.333331553,0.333333460] ~ 1/3 | witness s=[2, 1]/6 UB=r EXACT | ML=3/7 <ML | pair=3/7  | vol=0.382149 |  | lev=15 cells=127122

@@ -1,0 +1,2 @@
+lifting lemma: 20000 random (A,l) sets, overflow-skipped 0, violations of 'pairwise coprime and exactly one even': 0
+control (Q an unrelated even multiple of l): not pairwise coprime in 6561/20000

@@ -1,0 +1,7 @@
+medium M=36 Phi1=S Phi2=S          M=36  n=108  maxV=36395975     top(comp,int)=(24, 0) beta(comp,int)=(72, 24) => ML=1/M  expected ML=1/M
+medium M=36 Phi1=S Phi2=U          M=36  n=109  maxV=36395975     top(comp,int)=(0, 0) beta(comp,int)=(48, 0) => ML=beta  expected ML=beta
+medium M=36 Phi1=U Phi2=S          M=36  n=109  maxV=36395975     top(comp,int)=(0, 0) beta(comp,int)=(0, 0) => ML<beta  expected ML<beta
+medium M=36 Phi1=U Phi2=U          M=36  n=110  maxV=36395975     top(comp,int)=(0, 0) beta(comp,int)=(0, 0) => ML<beta  expected ML<beta
+CONTROL no-soft M=36 (S,U)         M=36  n=107  maxV=36395975     top(comp,int)=(48, 0) beta(comp,int)=(48, 48) => ML=1/M  control (not expected to equal beta)
+CONTROL one-soft M=36 (S,U)        M=36  n=108  maxV=36395975     top(comp,int)=(0, 0) beta(comp,int)=(48, 48) => beta<ML<1/M  control (not expected to equal beta)
+CONTROL no-coupling M=36 (S,U)     M=36  n=108  maxV=36395975     top(comp,int)=(48, 0) beta(comp,int)=(96, 48) => ML=1/M  control (not expected to equal beta)

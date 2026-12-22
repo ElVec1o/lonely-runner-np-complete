@@ -1,0 +1,3 @@
+chain lemma, K<=8, depths 1..3 (K>=6: <=2), eps in {.999,.9,.75,.5,1/7}*2/(M(M+2)): in-window cases=105 set-equality failures=0
+at eps = 2/(M(M+2)) exactly: cases=21 equality fails in 21
+control swap j1<->j2 (K>=2): differs in 90/90; control depth-0 formula at 0.99*2/(M(M+2)): fails in 5/8

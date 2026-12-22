@@ -1,0 +1,11 @@
+M=36 coupled-clause P1sat=true P2sat=true expect ML=1/M : S OK n=108 maxV=36395975 L=1039885 | F(1/M): 24 pieces; F(beta): 72 pieces, 24 of positive length -> ML=1/M
+M=36 coupled-clause P1sat=true P2sat=false expect ML=beta : S OK n=109 maxV=36395975 L=1039885 | F(1/M): 0 pieces; F(beta): 48 pieces, 0 of positive length -> ML=beta
+M=36 coupled-clause P1sat=false P2sat=true expect ML<beta : S OK n=109 maxV=36395975 L=1039885 | F(1/M): 0 pieces; F(beta): 0 pieces, 0 of positive length -> ML<beta
+M=36 coupled-clause P1sat=false P2sat=false expect ML<beta : S OK n=110 maxV=36395975 L=1039885 | F(1/M): 0 pieces; F(beta): 0 pieces, 0 of positive length -> ML<beta
+M=36 CONTROL middle case, no w+- : deviates (good) n=107 maxV=36395975 L=1039885 | F(1/M): 48 pieces; F(beta): 48 pieces, 48 of positive length -> ML=1/M
+M=36 CONTROL middle case, w+ only : deviates (good) n=108 maxV=36395975 L=1039885 | F(1/M): 0 pieces; F(beta): 48 pieces, 48 of positive length -> beta<ML<1/M
+M=36 CONTROL middle case, w- only : deviates (good) n=108 maxV=36395975 L=1039885 | F(1/M): 0 pieces; F(beta): 48 pieces, 48 of positive length -> beta<ML<1/M
+M=36 CONTROL middle case, no coupling speed : deviates (good) n=108 maxV=36395975 L=1039885 | F(1/M): 48 pieces; F(beta): 96 pieces, 48 of positive length -> ML=1/M
+M=36 CONTROL middle case, no pinning speeds : deviates (good) n=75 maxV=36395975 L=1039885 | F(1/M): 3072 pieces; F(beta): 3168 pieces, 3120 of positive length -> ML=1/M
+M=36 CONTROL middle case, Phi2 clauses uncoupled from pi: ML<beta as predicted n=109 maxV=36395975 L=1039885 | F(1/M): 0 pieces; F(beta): 0 pieces, 0 of positive length -> ML<beta
+M=36 suite done, problems=0

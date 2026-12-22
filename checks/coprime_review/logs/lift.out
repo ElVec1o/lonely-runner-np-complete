@@ -1,0 +1,2 @@
+lift: 20000 random (A,l); Q=full product: pairwise coprime 20000 (skipped overflow 0); Q=2*rad(l*prod diffs)*k: pairwise coprime 20000 of 20000; exactly one even 20000 of 20000; identity 20000 of 20000
+control Q=unrelated even multiple of l: NOT coprime in 7105 of 20000; control radical missing one odd prime of a difference: not coprime in 9198 of 59623 

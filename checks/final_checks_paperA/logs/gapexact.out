@@ -1,0 +1,1 @@
+gap K=1 delta=1/2-1/10 delta'=1/2-3/25 kappa=43545600 a=[1, 1] PARTITION=true ML>=delta:None ML>=delta':None OK=CAP | kstar=18 ku=2 k0=4 s=[4, 5] |V|=46 maxV=442350033870037708881 G2lo=1.079 G2hi=1.624(<3) G3a=0.000(<=1) G3b=0.367(<1) (257.6s)

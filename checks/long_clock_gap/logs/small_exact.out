@@ -1,0 +1,15 @@
+== theorem instances (C=2, M=8, h=331, N=192, B'=6) ==
+YES p=5 X={2,3}                    n=301   maxV=316105       system_solvable=true  ML>=1/M:true  ML>=1/(CM):true  ML=1/8 (M*ML=1.0000, calls=32)
+NO  p=5 X={1,2,3,4}                n=309   maxV=316105       system_solvable=false ML>=1/M:false ML>=1/(CM):false ML=1/32 (M*ML=0.2500, calls=34)
+YES p=7 X={1,3,4,6}                n=309   maxV=442547       system_solvable=true  ML>=1/M:true  ML>=1/(CM):true  ML=1/8 (M*ML=1.0000, calls=32)
+NO  p=7 X={1..6}                   n=317   maxV=442547       system_solvable=false ML>=1/M:false ML>=1/(CM):false ML=1/32 (M*ML=0.2500, calls=32)
+== chain clock (g=3,k=2,N=36) ==
+YES chain                          n=207   maxV=536220       system_solvable=true  ML>=1/M:true  ML>=1/(CM):true  ML=1/8 (M*ML=1.0000, calls=33)
+NO  chain                          n=215   maxV=536220       system_solvable=false ML>=1/M:false ML>=1/(CM):false ML=1/32 (M*ML=0.2500, calls=33)
+== controls on the NO instance (must NOT give ML<1/(CM)) ==
+ctl: only layer z=1                n=297   maxV=316105       system_solvable=false ML>=1/M:false ML>=1/(CM):true  ML=4137/63251 (M*ML=0.5232, calls=47)
+ctl: layers z<=2                   n=301   maxV=316105       system_solvable=false ML>=1/M:false ML>=1/(CM):false ML=2842/63251 (M*ML=0.3595, calls=45)
+ctl: layers z<=3                   n=305   maxV=316105       system_solvable=false ML>=1/M:false ML>=1/(CM):false ML=2299/63347 (M*ML=0.2903, calls=49)
+ctl: no reference speeds           n=185   maxV=316105       system_solvable=false ML>=1/M:true  ML>=1/(CM):true  ML=1/8 (M*ML=1.0000, calls=32)
+ctl: short clock N=M-1             n=148   maxV=63744        system_solvable=false ML>=1/M:false ML>=1/(CM):true  ML=44/443 (M*ML=0.7946, calls=36)
+ctl: one exclusion removed (=YES)  n=305   maxV=316105       system_solvable=true  ML>=1/M:true  ML>=1/(CM):true  ML=1/8 (M*ML=1.0000, calls=32)

@@ -1,0 +1,5 @@
+== C=3, M=8, h=673, chain clock g=3 k=4 N=100, B'=60 ==
+YES p=7                            n=601   maxV=38159100     system_solvable=true  ML>=1/M:true  ML>=1/(CM):true  ML=1/8 (M*ML=1.0000, calls=42)
+NO  p=7                            n=613   maxV=38159100     system_solvable=false ML>=1/M:false ML>=1/(CM):false ML=34463/1704463 (M*ML=0.1618, calls=63)
+ctl: layers z<=4                   n=601   maxV=38159100     system_solvable=false ML>=1/M:false ML>=1/(CM):false ML=44387/1703503 (M*ML=0.2085, calls=65)
+ctl: only layer z=1                n=583   maxV=38159100     system_solvable=false ML>=1/M:false ML>=1/(CM):true  ML=109693/1703663 (M*ML=0.5151, calls=63)

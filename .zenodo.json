@@ -2,19 +2,21 @@
  "title": "Deciding loneliness is NP-complete: paper, Lean 4 sources and exact checks",
  "upload_type": "publication",
  "publication_type": "preprint",
- "description": "<p>Paper, Lean 4 sources and exact Rust checks on the computational complexity of deciding loneliness for sets of integer speeds: given distinct positive integers v_1,...,v_n and a rational delta, is the maximum over real t of min_i ||t v_i|| at least delta? The problem is in NP and NP-hard for every fixed rational delta in (0,1/2); the strict version is NP-complete; hardness persists at thresholds 1/ceil(n^gamma), gamma&lt;1; the maximum loneliness is NP-hard to approximate within any factor below 5/3; and for every fixed rational c&gt;1, deciding whether the maximum loneliness is at least c/(n+1) is NP-complete, whereas under the Lonely Runner Conjecture the thresholds c&lt;=1 are trivial. All hardness is weak (pseudo-polynomial algorithm). The correctness of the reduction for all delta in (0,1/2) is checked in Lean 4 (Mathlib, standard axioms only); the section on thresholds c/(n+1), the complexity-class statements, the gap and shrinking-threshold theorems and the wide-window chain lemma are paper proofs tested by exact computations, not machine-checked. No priority claim beyond the hedged statements in the paper. Not peer reviewed. Code is licensed Apache-2.0 and text CC-BY-4.0 (see LICENSE.md). AI systems (Claude, Anthropic) produced proofs, code, checks and text under the direction of the author, who takes responsibility; see the disclosure in the paper.</p><p>Version 1.0.1 adds a Lean 4 formalisation of the core of the section on thresholds c/(n+1) and further results (see the paper).</p>",
+ "description": "<p>Paper, Lean 4 sources and exact Rust checks on the computational complexity of deciding loneliness for sets of integer speeds: given distinct positive integers v_1,...,v_n (in binary) and a rational delta, is the maximum over real t of min_i ||t v_i|| at least delta? The problem is in NP and NP-complete for every fixed rational delta in (0,1/2) (in P at delta = 1/2); the strict version is also NP-complete; hardness persists at thresholds 1/ceil(n^gamma), gamma&lt;1. Deciding whether the maximum loneliness equals delta, with delta part of the input, is DP-complete. Unless P = NP, the maximum loneliness cannot be approximated within any constant factor, nor within the factor n^(1/5-epsilon), and gaps between thresholds in (1/4,1/2) are NP-hard (additive error below 1/8). Hardness persists for pairwise coprime speeds and thresholds in (3/8,1/2). All hardness is weak: a pseudo-polynomial algorithm exists. Nothing here bears on the truth of the Lonely Runner Conjecture. The correctness of the reduction for all delta in (0,1/2), in closed and strict form, is checked in Lean 4 (Mathlib, standard axioms only), not its complexity bounds; the DP-completeness, inapproximability and coprime-speed results, the gap and shrinking-threshold theorems and the wide-window chain lemma are paper proofs tested by exact computations, not machine-checked. The Lean file LonelyNPRegime.lean belongs to a companion paper in preparation and is kept for continuity with version 1.0.1. Not peer reviewed; no human referee. Code is licensed Apache-2.0 and text CC-BY-4.0 (see LICENSE.md). AI systems (Anthropic's Claude models) produced proofs, code, checks and text under the direction of the author, Vico Bonfioli, who takes responsibility; no AI system is an author; see the disclosure in the paper.</p>",
  "creators": [
   {
    "name": "Bonfioli, Vico"
   }
  ],
  "license": "cc-by-4.0",
- "version": "1.0.1",
+ "version": "1.1.0",
  "access_right": "open",
  "keywords": [
   "lonely runner conjecture",
   "computational complexity",
   "NP-completeness",
+  "DP-completeness",
+  "hardness of approximation",
   "Diophantine approximation",
   "formal verification",
   "Lean 4"

@@ -1,0 +1,3 @@
+n=309 (clock 168 ref 124 Z 1 X 16) maxspeed=316105 Lambda=79440
+delta=1/8 INFEASIBLE nodes=19615 949.333µs
+delta=1/16 INFEASIBLE nodes=191360 8.351833ms

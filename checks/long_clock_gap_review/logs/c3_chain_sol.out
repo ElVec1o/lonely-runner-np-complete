@@ -1,0 +1,4 @@
+n=607 (clock 324 ref 252 Z 1 X 30) maxspeed=38159100 Lambda=2261280
+delta=1/8 FEASIBLE t=3193425/290009160 verify=true nodes=1923 54.542µs
+delta=1/24 FEASIBLE t=32785/8932056 verify=true nodes=23410 434.583µs
+delta=2001/16000 INFEASIBLE nodes=14532 277.25µs

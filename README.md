@@ -1,103 +1,108 @@
 # Deciding loneliness is NP-complete
 
-Author: Vico Bonfioli (GitHub: ElVec1o). Version 1.0.1 (version 1.0.0 was released 2026-12-22, DOI 10.5281/zenodo.25525018). Not peer reviewed.
+Author: Vico Bonfioli (GitHub: ElVec1o). Version 1.1.0 (earlier versions: 1.0.0 and 1.0.1, both 2026-12-22). Not peer reviewed.
 Licence: code Apache-2.0, paper and text CC-BY-4.0 (see `LICENSE.md`).
 
 ## Abstract
 
-For a finite set V of positive integers ("speeds") let ML(V) be the largest value of min over v in V of the
-distance from t*v to the nearest integer, taken over all real t. The Lonely Runner Conjecture says
-ML(V) >= 1/(|V|+1). The paper studies the decision problem LONELY: given V in binary and a rational delta, is
-ML(V) >= delta? It shows that LONELY is in NP and is NP-complete for every fixed rational delta in (0, 1/2)
-(polynomial at delta = 1/2), that the same holds for the strict question ML(V) > delta, that hardness persists
-for thresholds shrinking like |V|^(-gamma), gamma < 1, that distinguishing ML(V) >= delta from ML(V) < delta' is
-NP-hard in a range of thresholds (so ML cannot be approximated within a factor below 5/3 unless P = NP), and, by a
-separate reduction from 3-SAT, that for every fixed rational c > 1 the question "is ML(V) >= c/(|V|+1)?" is
-NP-complete. Under SETH the classical O(n^2 max V) algorithm cannot be improved in its dependence on max V
-(for fixed c > 1); a good time is found in polynomial time for delta <= 1/(2n) (search version, with a TFNP
-statement under the conjecture); and a barrier proposition limits the clock method to c = 1 + Omega(1/log(bit length)).
-All hardness is of the weak kind: the problem is solvable in time polynomial in |V|, max V and the
-bit length of delta. Nothing here bears on the truth of the conjecture. The paper is in `paper/`.
+For a finite set V of positive integers let ML(V) = max over real t of min over v in V of the distance from tv to
+the nearest integer; the Lonely Runner Conjecture asserts ML(V) >= 1/(|V|+1). With binary speeds, deciding
+ML(V) >= delta is in NP, and NP-complete for every fixed rational delta in (0,1/2), also strictly, and for
+thresholds 1/ceil(|V|^gamma), gamma < 1; at delta = 1/2 it is in P. Deciding whether ML(V) = delta, with delta
+part of the input, is DP-complete. Unless P = NP, ML cannot be approximated within any constant factor, nor within
+the factor |V|^(1/5-epsilon), and gaps between thresholds in (1/4,1/2) are NP-hard (additive error below 1/8).
+Hardness persists for pairwise coprime speeds and thresholds in (3/8,1/2). It is weak: a pseudo-polynomial
+algorithm exists. Nothing here bears on the truth of the conjecture. The correctness of the reduction behind the
+fixed-threshold hardness (not its complexity bounds) is machine-checked in Lean 4. The paper is in `paper/`.
 
 ## What is proved and what is not
 
-Version 1.0.1 adds a third Lean file, `LonelyNPRegime.lean` (1311 lines), for the section of the paper on thresholds
-c/(n+1). The scope statements below describe the Lean files; the paper's section "Formal verification" is
-authoritative and may be worded differently.
+The paper's section "Formal verification" is authoritative; the summary below follows it. Three Lean files are in
+this repository, all unchanged since version 1.0.1. No file contains `sorry` or `native_decide`, none adds an axiom;
+the theorems named in the paper depend exactly on `propext`, `Classical.choice`, `Quot.sound`
+(except `RSys.div_forms` in `LonelyNPRegime.lean`, which uses `propext` and `Quot.sound`).
 
-Machine-checked in Lean 4 with Mathlib (no `sorry`, no `native_decide`, no added axiom; every main theorem depends on
-exactly `propext`, `Classical.choice`, `Quot.sound`, except `RSys.div_forms`, which uses `propext` and `Quot.sound`):
+Machine-checked in Lean 4 with Mathlib:
 
 - `LonelyNP.lean` (2149 lines) and `LonelyNPSharp.lean` (1713 lines): the combinatorial core of the NP-membership
-  (`lonely_endpoint`, `lonely_of_endpoint`, `lonely_iff_verify`), the block and chain lemmas, and the correctness of
-  the PARTITION reduction in its closed and strict forms for every rational delta in (0,1/2) (`reduction_all_delta`,
-  `strict_all_delta`; the strict form for the scaled instance q*a_i).
-- `LonelyNPRegime.lean` (1311 lines, new in 1.0.1): the clock lemma (`clock_lemma`); the core proposition for a system
-  of incongruences, completeness with an explicit time (`RSys.regime_complete_N`, `RSys.regime_complete`), soundness
-  (`RSys.regime_sound`), the equivalence at 1/M and at the threshold 1/M - 1/M^3 (`RSys.regime_iff`,
-  `RSys.regime_iff_dstar`), the upper bound ML(V) <= 1/M without a supremum (`RSys.not_lonely_above`), the agreement
-  of the integer-division forms of the speeds with the division-free forms used in the definitions
-  (`RSys.div_forms`); the 3-SAT passage for clauses of arbitrary width, with the width-3 case as a special case
-  (`CNFData.sat_iff_solves`, `CNFData.cnf_regime`), stated with explicit size hypotheses on the primes and moduli; and the
-  consistency of padding (`RSys.pad_complete`, `RSys.pad_sound`, `RSys.pad_iff`).
+  (`lonely_endpoint`, `lonely_of_endpoint`, `lonely_iff_verify`), the block and chain lemmas on the range
+  1/(K+2) <= delta < 1/(K+1), and the correctness of the PARTITION reduction in its closed and strict forms for every
+  rational delta in (0,1/2) (`reduction_all_delta`; `strict_all_delta`, for the scaled instance q*a_i).
+- `LonelyNPRegime.lean` (1311 lines): belongs to the companion paper on the conjecture scale (thresholds c/(n+1)),
+  which is in preparation; it stays in this repository for continuity with version 1.0.1. Paper A uses only two
+  results of it as ingredients, the clock lemma (`clock_lemma`) and the dictionary for systems of incongruences
+  (`RSys.regime_complete_N`, `RSys.regime_complete`, `RSys.regime_sound`) with the 3-SAT passage
+  (`CNFData.sat_iff_solves`). None of the statements of the sections on exact values, inapproximability and coprime
+  speeds is itself formalised.
 
-Not formalised (paper proofs, reviewed by hand and tested by exact computation, not machine-checked):
+Not formalised (paper proofs, reviewed line by line by a second run and tested by exact computation, not
+machine-checked):
 
-- Everything of complexity-theoretic nature: polynomial-time computability of the constructed sets, polynomial size and
-  bit-length bounds, NP membership and NP-hardness as complexity-class statements, the corollaries (Turing reductions,
-  coNP). No cost model is used in Lean; only the combinatorial equivalences are checked.
-- The gap and shrinking-threshold theorems, the single chain lemma on the wider window, Theorem F (fine-grained
-  optimality), the search and TFNP propositions and the barrier proposition.
-- For the section on thresholds c/(n+1): the choice of h and of the constants and the existence of the primes, the size
-  requirements, the count |V|+1 = cM and the padding count, the theorem as a complexity statement, the corollary parts
-  and the remark on covering systems (the dictionary itself is `RSys.regime_iff_dstar`). The 3-SAT passage in Lean takes
-  any admissible choice of primes; a lemma tying it to a concrete choice is not in the file.
-- Anything in the paper added after these files were written (see the paper for the complete list).
+- Everything of complexity-theoretic nature: polynomial-time computability of the constructed sets, size and
+  bit-length bounds, NP membership, NP-, coNP- and DP-hardness and DP-membership as complexity-class statements, and
+  all corollaries. No cost model is used in Lean; only combinatorial equivalences are checked.
+- The chain lemma as a single lemma on the wider window 1/(K+3) < delta < 1/(K+1) (Lean has the two-lemma form on
+  1/(K+2) <= delta < 1/(K+1)); the literal strict version with T = q(A+1) and unscaled a_i (the scaled form is
+  formalised); the closed-form depths; the shrinking-threshold theorem; the gap theorem and its corollary.
+- Everything of the sections on DP-completeness, inapproximability (long clock, the gap on (1/4,1/2), amplification)
+  and pairwise coprime speeds, including the imported Label Cover theorem.
+- The remarks (pseudo-polynomial bound, delta = 1/2, shifted version, fixed n, parameterisations, all starting
+  configurations).
 
-The exact checks in `checks/` are finite tests of all-parameter statements; they are not proofs.
+The exact checks in `checks/` are finite tests of all-parameter statements; they are not proofs, and their "no"
+answers are exhaustive searches that are validated but not certified. The paper lists in its appendix what was not
+run (for example the real parameters of the polynomial-size inapproximability construction and the real coprime
+reduction are out of reach of any exact decider).
 
 ## Contents
 
 - `lean/` : Lean 4 sources (`LonelyRunnerNP/LonelyNP.lean`, `LonelyRunnerNP/LonelyNPSharp.lean`,
-  `LonelyRunnerNP/LonelyNPRegime.lean`),
-  `CheckAxioms.lean`, `lakefile.toml`, `lean-toolchain` (Lean v4.30.0), `lake-manifest.json` (Mathlib v4.30.0).
-- `checks/` : Rust sources of the exact checks behind the computational section; `checks/README.md`.
-- `paper/` : the paper.
-- `build-record/` : logs of the clean check of 1.0.0 (compiler output, axioms, peak memory), `CHANGES.txt`;
-  `build-record/v1.0.1/` : the same for 1.0.1 (four modules).
+  `LonelyRunnerNP/LonelyNPRegime.lean`), `CheckAxioms.lean`, `lakefile.toml`, `lean-toolchain` (Lean v4.30.0),
+  `lake-manifest.json` (Mathlib v4.30.0).
+- `checks/` : Rust sources of the exact checks and a few small logs; `checks/README.md` maps each program to the
+  statement of the paper it supports. New in 1.1.0: the programs for the exact-value, inapproximability, coprime-speeds,
+  closed-form-depth and all-starting-configurations statements.
+- `paper/` : the paper (`paper.tex`, `paper.pdf`, 38 pages); `paper/archive/paper_v1.0.1.pdf` is the paper of version 1.0.1.
+- `build-record/` : logs of the clean checks of 1.0.0 and 1.0.1 (compiler output, axioms, peak memory), `CHANGES.txt`.
+  The Lean files were not rebuilt for 1.1.0 because they are byte-identical to those of 1.0.1.
 - `scripts/check_lean.sh` : recompile the Lean files with raw `lean`.
 - `SHA256SUMS` : checksums of all files.
 
 ## Rebuilding the Lean files
 
 Needs Lean v4.30.0 (via `elan`, from `lean/lean-toolchain`) and Mathlib at tag v4.30.0 with built oleans.
-One Lean process needs about 3.5 GB (measured peak in version 1.0.1: see `build-record/v1.0.1/SUMMARY.txt`; about 3.4 GB for each of the first two files).
+One Lean process needs about 3.5 GB (measured peak in version 1.0.1: see `build-record/v1.0.1/SUMMARY.txt`).
 
 Either `cd lean && lake exe cache get && lake build LonelyRunnerNP` (one Lean worker per core is started by
-default; on a small machine build the two modules one after the other, `lake build LonelyRunnerNP.LonelyNP`
-first, then `LonelyNPSharp`, then `LonelyNPRegime`), or, with an existing Mathlib project `PROJ`, `scripts/check_lean.sh PROJ`, which compiles
-`LonelyNP`, `LonelyNPSharp`, `LonelyNPRegime` and `CheckAxioms` in sequence with raw `lean`. The expected output of
-`CheckAxioms.lean` is, for every listed theorem, `depends on axioms: [propext, Classical.choice, Quot.sound]`;
-the recorded run is in `build-record/axioms.out`. The three source files are copies of files of a larger
-development tree; the only changes are import lines (see `build-record/CHANGES.txt`).
+default; on a small machine build the modules one after the other, `lake build LonelyRunnerNP.LonelyNP` first, then
+`LonelyNPSharp`, then `LonelyNPRegime`), or, with an existing Mathlib project `PROJ`, `scripts/check_lean.sh PROJ`,
+which compiles `LonelyNP`, `LonelyNPSharp`, `LonelyNPRegime` and `CheckAxioms` in sequence with raw `lean`. The expected
+output of `CheckAxioms.lean` is, for every listed theorem, `depends on axioms: [propext, Classical.choice, Quot.sound]`;
+the recorded run is in `build-record/axioms.out`. The source files are copies of files of a larger development tree;
+the only changes are import lines (see `build-record/CHANGES.txt`).
 
 ## Running the checks
 
 See `checks/README.md`. Short form: `rustc -O -C overflow-checks=on checks/<dir>/<file>.rs` for the single-file
-programs, `cargo build --release --offline` in `checks/exact_bignum` (needs the four `num-*` crates).
+programs; `cargo build --release --offline` in `checks/exact_bignum`, `checks/revised_constructions/part` (needs the
+four `num-*` crates) and `rustc -O -C overflow-checks=on checks/revised_constructions_review/src/main.rs` (multi-module).
 
 ## AI disclosure
 
-Anthropic's Claude models were used for much of the work: constructions and write-ups of proofs, line-by-line
-review runs, the Lean 4 files, the Rust checks, and literature and bibliographic checks (with the limits stated
-in the paper). No AI system is an author. The author directed the work, selected the results and takes
-responsibility for the text and the code. The proofs have not been refereed; only the parts listed above have
-been machine-checked.
+Anthropic's Claude models were used for much of the work: constructions and write-ups of proofs, line-by-line review
+runs, the Lean 4 files, the Rust checks, and literature and bibliographic checks (with the limits stated in the
+paper). No AI system is an author. The author, Vico Bonfioli, directed the work, selected the results and takes
+responsibility for the text and the code. The proofs have not been refereed by a human referee; only the parts listed
+above have been machine-checked.
 
 ## Citation and version history
 
-- 1.0.0, 2026-12-22: archived release, https://doi.org/10.5281/zenodo.25525018.
-- 1.0.1, 2026-12-22: adds `LonelyNPRegime.lean`, further exact checks, and the revised paper (fine-grained optimality, search version, barrier). Version DOI: https://doi.org/10.5281/zenodo.25526944 (concept DOI for all versions: https://doi.org/10.5281/zenodo.25525017).
+- 1.0.0, 2026-12-22: https://doi.org/10.5281/zenodo.25525018 (`LonelyNP.lean`, `LonelyNPSharp.lean`, first paper).
+- 1.0.1, 2026-12-22: https://doi.org/10.5281/zenodo.25526944 (adds `LonelyNPRegime.lean`, further exact checks, revised paper).
+- 1.1.0 (this release): Paper A, 38 pages, with title "Deciding loneliness is NP-complete: exact values,
+  inapproximability and coprime speeds": DP-completeness of the exact value, inapproximability within every constant
+  and within n^(1/5-epsilon), the gap on (1/4,1/2), pairwise coprime speeds, closed-form depths and further revisions of
+  the constructions; new exact checks (see `checks/README.md`). DOI to be added after archiving.
 
 Concept DOI for all versions: https://doi.org/10.5281/zenodo.25525017. See `CITATION.cff`.
 No priority claim is made.

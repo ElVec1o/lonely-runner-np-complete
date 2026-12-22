@@ -1,0 +1,54 @@
+=== ftable 20:23:41
+C  Chebyshev form used: pi(2^j) >= (2^j - j - 1)/j (from Mathlib Chebyshev.pi_ge at n = 2^j), exact check by sieve for j = 1..25
+   j= 1 pi(2^j)=       1 (2^j-j-1)/j=       0.0 ok
+   j= 2 pi(2^j)=       2 (2^j-j-1)/j=       0.5 ok
+   j= 3 pi(2^j)=       4 (2^j-j-1)/j=       1.3 ok
+   j= 4 pi(2^j)=       6 (2^j-j-1)/j=       2.8 ok
+   j= 5 pi(2^j)=      11 (2^j-j-1)/j=       5.2 ok
+   j= 6 pi(2^j)=      18 (2^j-j-1)/j=       9.5 ok
+   j=10 pi(2^j)=     172 (2^j-j-1)/j=     101.3 ok
+   j=15 pi(2^j)=    3512 (2^j-j-1)/j=    2183.5 ok
+   j=20 pi(2^j)=   82025 (2^j-j-1)/j=   52427.8 ok
+   j=25 pi(2^j)= 2063689 (2^j-j-1)/j= 1342176.2 ok
+   k-th prime <= 4^max(3, clog2(k+2)) < 4(k+6)^2 for all k <= 2063689 : true (max of p_k / (4(k+6)^2) = 0.0285)
+F size table (c = 2, ell = 2, Q = 2; m = 4 nu clauses of width k, worst-case pairs per clause; logs in floating point, APPROXIMATE)
+   k      nu   N0  beta  bmin bmax    p_beta   4^a-bound  log2 h   sum log2 p    B=log2(j0 L)   B/nu   proved bound   | old (b=ceil log2 nu, primes>2^b): beta_old  B_old/nu
+   3      16      16      4   4   4        29        4096      17         17.7           54.0  3.3774         69.3   |        4    3.3774
+   3      64      64     11   6   6       109       65536      25         71.0          123.3  1.9271        144.3   |       11    1.9271
+   3     256     256     32   8   8       443     1048576      33        269.8          338.1  1.3208        377.3   |       32    1.3208
+   3    1024    1024    103  10  10      1777    16777216      41       1074.3         1158.6  1.1314       1236.3   |      103    1.1314
+   3    4096    4096    342  12  12      7043   268435456      49       4250.4         4350.7  1.0622       4567.3   |      342    1.0622
+   3   16384   16384   1171  14  14     28163  4294967296      57      16889.8        17006.1  1.0380      17704.3   |     1171    1.0380
+   3   65536   65536   4096  16  16    112213 68719476736      65      67251.2        67383.5  1.0282      69801.3   |     4096    1.0282
+   3  262144  262144  14564  18  18    448093 1099511627776      73     268244.0       268392.3  1.0238     276897.3   |    14564    1.0238
+   3 1048576 1048576  52429  20  20   1791289 17592186044416      81    1070490.6      1070654.9  1.0211    1101214.3   |    52429    1.0211
+   4      16      16      4   4   4        29        4096      20         17.7           60.0  3.7524         75.3   |        4    3.7524
+   4      64      64     11   6   6       109       65536      30         71.0          133.3  2.0834        154.3   |       11    2.0834
+   4     256     256     32   8   8       443     1048576      40        269.8          352.1  1.3755        391.3   |       32    1.3755
+   4    1024    1024    103  10  10      1777    16777216      50       1074.3         1176.6  1.1490       1254.3   |      103    1.1490
+   4    4096    4096    342  12  12      7043   268435456      60       4250.4         4372.7  1.0676       4589.3   |      342    1.0676
+   4   16384   16384   1171  14  14     28163  4294967296      70      16889.8        17032.1  1.0396      17730.3   |     1171    1.0396
+   4   65536   65536   4096  16  16    112213 68719476736      79      67251.2        67411.5  1.0286      69829.3   |     4096    1.0286
+   4  262144  262144  14564  18  18    448093 1099511627776      89     268244.0       268424.3  1.0240     276929.3   |    14564    1.0240
+   4 1048576 1048576  52429  20  20   1791289 17592186044416      99    1070490.6      1070690.9  1.0211    1101250.3   |    52429    1.0211
+RESULT ftable PASS
+ALL CHECKS PASS
+=== book 20:23:41
+BOOK (ii): revised Section 8 construction at nu = 16, 32 (exact construction and exact count, no decision of ML)
+  c=2/1 nu= 3 m=  8 p_nu=  7 (bound 64) Q=2 X0=345 h=512 |V0|=654 = clock 510 + ref 127 + other 17; pad=367 j0=878 (<= M+2pad: true); |V|+1 = 1022 = cM: true; log2 maxV ~ 25.5  ok
+  c=2/1 nu= 5 m= 20 p_nu= 13 (bound 256) Q=2 X0=2199 h=4096 |V0|=5163 = clock 4094 + ref 1023 + other 46; pad=3026 j0=7121 (<= M+2pad: true); |V|+1 = 8190 = cM: true; log2 maxV ~ 38.7  ok
+  c=2/1 nu=16 m= 64 p_nu= 59 (bound 1024) Q=2 X0=205381 h=262144 |V0|=328145 = clock 262142 + ref 65535 + other 468; pad=196140 j0=458283 (<= M+2pad: true); |V|+1 = 524286 = cM: true; log2 maxV ~ 106.5  ok
+  c=2/1 nu=32 m=128 p_nu=137 (bound 4096) Q=2 X0=2571355 h=4194304 |V0|=5244925 = clock 4194302 + ref 1048575 + other 2048; pad=3143680 j0=7337983 (<= M+2pad: true); |V|+1 = 8388606 = cM: true; log2 maxV ~ 219.4  ok
+  c=3/2 nu= 3 m=  8 p_nu= 17 (bound 256) Q=105 X0=4915 h=11025 |V0|=13587 = clock 11023 + ref 2519 + other 45; pad=2948 j0=13972 (<= M+2pad: true); |V|+1 = 16536 = cM: true; log2 maxV ~ 38.4  ok
+  c=3/2 nu= 5 m= 20 p_nu= 23 (bound 256) Q=105 X0=12169 h=1157625 |V0|=1422317 = clock 1157623 + ref 264599 + other 95; pad=314118 j0=1471742 (<= M+2pad: true); |V|+1 = 1736436 = cM: true; log2 maxV ~ 60.7  ok
+  c=3/2 nu=16 m= 64 p_nu= 71 (bound 1024) Q=105 X0=357913 h=1157625 |V0|=1422878 = clock 1157623 + ref 264599 + other 656; pad=313557 j0=1471181 (<= M+2pad: true); |V|+1 = 1736436 = cM: true; log2 maxV ~ 121.8  ok
+  c=3/2 nu=32 m=128 p_nu=151 (bound 4096) Q=105 X0=3442953 h=121550625 |V0|=149336095 = clock 121550623 + ref 27782999 + other 2473; pad=32989840 j0=154540464 (<= M+2pad: true); |V|+1 = 182325936 = cM: true; log2 maxV ~ 243.5  ok
+  c=5/4: P = product of 19 primes has 27 digits; Q = P^phi(4) = P^2; h is a power of Q >= 53 digits: not constructed (primes for nu=3: [73, 79, 83])
+=== f 20:23:45
+F (iii): Theorem F with variable-size blocks (primes > max(nu, ell_J), block of floor(log2 p) variables) and explicit h
+  c=2/1 nu=4 k=2: formulas=31 (sat 13, unsat 18) all checks ok in 31 | h values [64, 128] | last: primes=[5, 7] blocks=[2, 2] a=4 Q=2 X0=51 h=64 |X|=9 |V0|=88 pad=37 |V|+1=cM=126 sat=4 sols(mod 35)=4 ML>=1/M:true ML>=delta*:true above:false
+  c=2/1 nu=5 k=2: formulas=21 (sat 12, unsat 9) all checks ok in 21 | h values [128, 256] | last: primes=[7, 11] blocks=[2, 3] a=4 Q=2 X0=123 h=128 |X|=27 |V0|=187 pad=66 |V|+1=cM=254 sat=7 sols(mod 77)=7 ML>=1/M:true ML>=delta*:true above:false
+  c=2/1 nu=6 k=2: formulas=17 (sat 7, unsat 10) all checks ok in 17 | h values [256, 512] | last: primes=[7, 11, 13] blocks=[2, 3, 1] a=4 Q=2 X0=193 h=256 |X|=64 |V0|=385 pad=124 |V|+1=cM=510 sat=0 sols(mod 1001)=0 ML>=1/M:false ML>=delta*:false above:false
+  c=2/1 nu=7 k=2: formulas=15 (sat 6, unsat 9) all checks ok in 15 | h values [512] | last: primes=[11, 13, 17] blocks=[3, 3, 1] a=5 Q=2 X0=291 h=512 |X|=89 |V0|=730 pad=291 |V|+1=cM=1022 sat=0 sols(mod 2431)=0 ML>=1/M:false ML>=delta*:false above:false
+  c=2/1 nu=9 k=2: formulas=11 (sat 4, unsat 7) all checks ok in 11 | h values [512] | last: primes=[11, 13, 17] blocks=[3, 3, 3] a=5 Q=2 X0=329 h=512 |X|=136 |V0|=777 pad=244 |V|+1=cM=1022 sat=0 sols(mod 2431)=0 ML>=1/M:false ML>=delta*:false above:false
+  c=2/1 nu=6 k=3: formulas=14 (sat 6, unsat 8) all checks ok in 14 | h values [4096] | last: primes=[7, 11, 13] blocks=[2, 3, 1] a=4 Q=2 X0=2199 h=4096 |X|=80 |V0|=5199 pad=2990 |V|+1=cM=8190 sat=0 sols(mod 1001)=0 ML>=1/M:false ML>=delta*:false above:false

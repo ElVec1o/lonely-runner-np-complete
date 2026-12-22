@@ -1,0 +1,5 @@
+== shifts2
+shifts2: pairs 78 formula inside certified interval 78; control (gcd dropped) rejected on 32 non-coprime pairs
+== lift
+lift: 20000 instances, failures (must be 0): 0; control with unrelated Q, non-coprime (must be >0): 6412
+== transfer

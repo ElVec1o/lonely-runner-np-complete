@@ -1,0 +1,17 @@
+y=2   h=y#=2                        omega=1   phi(h)/(2h)=0.25000  (phi/2h)*loglog(h)=-0.0916
+y=3   h=y#=6                        omega=2   phi(h)/(2h)=0.16667  (phi/2h)*loglog(h)=0.0972
+y=5   h=y#=30                       omega=3   phi(h)/(2h)=0.13333  (phi/2h)*loglog(h)=0.1632
+y=7   h=y#=210                      omega=4   phi(h)/(2h)=0.11429  (phi/2h)*loglog(h)=0.1916
+y=11  h=y#=2310                     omega=5   phi(h)/(2h)=0.10390  (phi/2h)*loglog(h)=0.2127
+y=13  h=y#=30030                    omega=6   phi(h)/(2h)=0.09590  (phi/2h)*loglog(h)=0.2238
+y=17  h=y#=510510                   omega=7   phi(h)/(2h)=0.09026  (phi/2h)*loglog(h)=0.2325
+y=19  h=y#=9699690                  omega=8   phi(h)/(2h)=0.08551  (phi/2h)*loglog(h)=0.2376
+y=23  h=y#=223092870                omega=9   phi(h)/(2h)=0.08179  (phi/2h)*loglog(h)=0.2418
+y=29  h=y#=6469693230               omega=10  phi(h)/(2h)=0.07897  (phi/2h)*loglog(h)=0.2462
+y=31  h=y#=200560490130             omega=11  phi(h)/(2h)=0.07643  (phi/2h)*loglog(h)=0.2491
+y=37  h=y#=7420738134810            omega=12  phi(h)/(2h)=0.07436  (phi/2h)*loglog(h)=0.2520
+y=41  h=y#=304250263527210          omega=13  phi(h)/(2h)=0.07255  (phi/2h)*loglog(h)=0.2544
+y=43  h=y#=13082761331670030        omega=14  phi(h)/(2h)=0.07086  (phi/2h)*loglog(h)=0.2561
+y=47  h=y#=614889782588491410       omega=15  phi(h)/(2h)=0.06935  (phi/2h)*loglog(h)=0.2575
+y=53  h=y#=32589158477190044730     omega=16  phi(h)/(2h)=0.06804  (phi/2h)*loglog(h)=0.2589
+y=59  h=y#=1922760350154212639070   omega=17  phi(h)/(2h)=0.06689  (phi/2h)*loglog(h)=0.2603

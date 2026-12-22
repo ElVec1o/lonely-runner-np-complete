@@ -1,0 +1,40 @@
+tiny M=11 Phi1=S Phi2=S            M=11  n=34   maxV=96600        top(comp,int)=(20, 0) beta(comp,int)=(40, 20) => ML=1/M | brute: ML=1/M AGREE  expected ML=1/M
+tiny M=11 Phi1=S Phi2=U            M=11  n=35   maxV=96600        top(comp,int)=(0, 0) beta(comp,int)=(20, 0) => ML=beta | brute: ML=beta AGREE  expected ML=beta
+tiny M=11 Phi1=U Phi2=S            M=11  n=35   maxV=96600        top(comp,int)=(0, 0) beta(comp,int)=(0, 0) => ML<beta | brute: ML<beta AGREE  expected ML<beta
+tiny M=11 Phi1=U Phi2=U            M=11  n=36   maxV=96600        top(comp,int)=(0, 0) beta(comp,int)=(0, 0) => ML<beta | brute: ML<beta AGREE  expected ML<beta
+CONTROL no-soft M=11 (S,U)         M=11  n=33   maxV=96600        top(comp,int)=(20, 0) beta(comp,int)=(20, 20) => ML=1/M | brute: ML=1/M AGREE  control (not expected to equal beta)
+CONTROL one-soft M=11 (S,U)        M=11  n=34   maxV=96600        top(comp,int)=(0, 0) beta(comp,int)=(20, 20) => beta<ML<1/M | brute: beta<ML<1/M AGREE  control (not expected to equal beta)
+CONTROL no-coupling M=11 (S,U)     M=11  n=34   maxV=96600        top(comp,int)=(20, 0) beta(comp,int)=(40, 20) => ML=1/M | brute: ML=1/M AGREE  control (not expected to equal beta)
+CONTROL no-pin M=11 (S,U)          M=11  n=26   maxV=96600        top(comp,int)=(280, 0) beta(comp,int)=(320, 300) => ML=1/M | brute: ML=1/M AGREE  control (not expected to equal beta)
+tiny M=18 Phi1=S Phi2=S            M=18  n=53   maxV=418285       top(comp,int)=(12, 0) beta(comp,int)=(24, 12) => ML=1/M | brute: ML=1/M AGREE  expected ML=1/M
+tiny M=18 Phi1=S Phi2=U            M=18  n=54   maxV=418285       top(comp,int)=(0, 0) beta(comp,int)=(12, 0) => ML=beta | brute: ML=beta AGREE  expected ML=beta
+tiny M=18 Phi1=U Phi2=S            M=18  n=54   maxV=418285       top(comp,int)=(0, 0) beta(comp,int)=(0, 0) => ML<beta | brute: ML<beta AGREE  expected ML<beta
+tiny M=18 Phi1=U Phi2=U            M=18  n=55   maxV=418285       top(comp,int)=(0, 0) beta(comp,int)=(0, 0) => ML<beta | brute: ML<beta AGREE  expected ML<beta
+CONTROL no-soft M=18 (S,U)         M=18  n=52   maxV=418285       top(comp,int)=(12, 0) beta(comp,int)=(12, 12) => ML=1/M  control (not expected to equal beta)
+CONTROL one-soft M=18 (S,U)        M=18  n=53   maxV=418285       top(comp,int)=(0, 0) beta(comp,int)=(12, 12) => beta<ML<1/M  control (not expected to equal beta)
+CONTROL no-coupling M=18 (S,U)     M=18  n=53   maxV=418285       top(comp,int)=(12, 0) beta(comp,int)=(24, 12) => ML=1/M  control (not expected to equal beta)
+CONTROL no-pin M=18 (S,U)          M=18  n=38   maxV=418285       top(comp,int)=(336, 0) beta(comp,int)=(360, 348) => ML=1/M  control (not expected to equal beta)
+tiny M=23 Phi1=S Phi2=S            M=23  n=60   maxV=868560       top(comp,int)=(44, 0) beta(comp,int)=(88, 44) => ML=1/M  expected ML=1/M
+tiny M=23 Phi1=S Phi2=U            M=23  n=61   maxV=868560       top(comp,int)=(0, 0) beta(comp,int)=(44, 0) => ML=beta  expected ML=beta
+tiny M=23 Phi1=U Phi2=S            M=23  n=61   maxV=868560       top(comp,int)=(0, 0) beta(comp,int)=(0, 0) => ML<beta  expected ML<beta
+tiny M=23 Phi1=U Phi2=U            M=23  n=62   maxV=868560       top(comp,int)=(0, 0) beta(comp,int)=(0, 0) => ML<beta  expected ML<beta
+CONTROL no-soft M=23 (S,U)         M=23  n=59   maxV=868560       top(comp,int)=(44, 0) beta(comp,int)=(44, 44) => ML=1/M  control (not expected to equal beta)
+CONTROL one-soft M=23 (S,U)        M=23  n=60   maxV=868560       top(comp,int)=(0, 0) beta(comp,int)=(44, 44) => beta<ML<1/M  control (not expected to equal beta)
+CONTROL no-coupling M=23 (S,U)     M=23  n=60   maxV=868560       top(comp,int)=(44, 0) beta(comp,int)=(88, 44) => ML=1/M  control (not expected to equal beta)
+CONTROL no-pin M=23 (S,U)          M=23  n=40   maxV=868560       top(comp,int)=(1672, 0) beta(comp,int)=(1760, 1716) => ML=1/M  control (not expected to equal beta)
+tiny M=26 Phi1=S Phi2=S            M=26  n=70   maxV=1252125      top(comp,int)=(24, 0) beta(comp,int)=(48, 24) => ML=1/M  expected ML=1/M
+tiny M=26 Phi1=S Phi2=U            M=26  n=71   maxV=1252125      top(comp,int)=(0, 0) beta(comp,int)=(24, 0) => ML=beta  expected ML=beta
+tiny M=26 Phi1=U Phi2=S            M=26  n=71   maxV=1252125      top(comp,int)=(0, 0) beta(comp,int)=(0, 0) => ML<beta  expected ML<beta
+tiny M=26 Phi1=U Phi2=U            M=26  n=72   maxV=1252125      top(comp,int)=(0, 0) beta(comp,int)=(0, 0) => ML<beta  expected ML<beta
+CONTROL no-soft M=26 (S,U)         M=26  n=69   maxV=1252125      top(comp,int)=(24, 0) beta(comp,int)=(24, 24) => ML=1/M  control (not expected to equal beta)
+CONTROL one-soft M=26 (S,U)        M=26  n=70   maxV=1252125      top(comp,int)=(0, 0) beta(comp,int)=(24, 24) => beta<ML<1/M  control (not expected to equal beta)
+CONTROL no-coupling M=26 (S,U)     M=26  n=70   maxV=1252125      top(comp,int)=(24, 0) beta(comp,int)=(48, 24) => ML=1/M  control (not expected to equal beta)
+CONTROL no-pin M=26 (S,U)          M=26  n=47   maxV=1252125      top(comp,int)=(1056, 0) beta(comp,int)=(1104, 1080) => ML=1/M  control (not expected to equal beta)
+tiny M=33 Phi1=S Phi2=S            M=33  n=84   maxV=2551360      top(comp,int)=(40, 0) beta(comp,int)=(80, 40) => ML=1/M  expected ML=1/M
+tiny M=33 Phi1=S Phi2=U            M=33  n=85   maxV=2551360      top(comp,int)=(0, 0) beta(comp,int)=(40, 0) => ML=beta  expected ML=beta
+tiny M=33 Phi1=U Phi2=S            M=33  n=85   maxV=2551360      top(comp,int)=(0, 0) beta(comp,int)=(0, 0) => ML<beta  expected ML<beta
+tiny M=33 Phi1=U Phi2=U            M=33  n=86   maxV=2551360      top(comp,int)=(0, 0) beta(comp,int)=(0, 0) => ML<beta  expected ML<beta
+CONTROL no-soft M=33 (S,U)         M=33  n=83   maxV=2551360      top(comp,int)=(40, 0) beta(comp,int)=(40, 40) => ML=1/M  control (not expected to equal beta)
+CONTROL one-soft M=33 (S,U)        M=33  n=84   maxV=2551360      top(comp,int)=(0, 0) beta(comp,int)=(40, 40) => beta<ML<1/M  control (not expected to equal beta)
+CONTROL no-coupling M=33 (S,U)     M=33  n=84   maxV=2551360      top(comp,int)=(40, 0) beta(comp,int)=(80, 40) => ML=1/M  control (not expected to equal beta)
+CONTROL no-pin M=33 (S,U)          M=33  n=54   maxV=2551360      top(comp,int)=(2320, 0) beta(comp,int)=(2400, 2360) => ML=1/M  control (not expected to equal beta)
