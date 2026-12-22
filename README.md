@@ -97,7 +97,7 @@ been machine-checked.
 ## Citation and version history
 
 - 1.0.0, 2026-12-22: archived release, https://doi.org/10.5281/zenodo.25525018.
-- 1.0.1, 2026-12-22: adds `LonelyNPRegime.lean`, further exact checks, and the revised paper (fine-grained optimality, search version, barrier). Version DOI: see the Zenodo record linked from the concept DOI https://doi.org/10.5281/zenodo.25525017.
+- 1.0.1, 2026-12-22: adds `LonelyNPRegime.lean`, further exact checks, and the revised paper (fine-grained optimality, search version, barrier). Version DOI: https://doi.org/10.5281/zenodo.25526944 (concept DOI for all versions: https://doi.org/10.5281/zenodo.25525017).
 
 Concept DOI for all versions: https://doi.org/10.5281/zenodo.25525017. See `CITATION.cff`.
 No priority claim is made.
