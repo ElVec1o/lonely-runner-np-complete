@@ -82,5 +82,5 @@ been machine-checked.
 
 ## Citation
 
-See `CITATION.cff`. Repository URL in that file is a placeholder (https://github.com/ElVec1o/lonely-runner-np-complete)
+Archived release v1.0.0: https://doi.org/10.5281/zenodo.25525018 (concept DOI for all versions: https://doi.org/10.5281/zenodo.25525017). See `CITATION.cff`.
 to be confirmed. No priority claim is made.
