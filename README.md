@@ -83,4 +83,4 @@ been machine-checked.
 ## Citation
 
 Archived release v1.0.0: https://doi.org/10.5281/zenodo.25525018 (concept DOI for all versions: https://doi.org/10.5281/zenodo.25525017). See `CITATION.cff`.
-to be confirmed. No priority claim is made.
+No priority claim is made.
