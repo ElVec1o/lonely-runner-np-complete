@@ -4,7 +4,7 @@
 Part 1 of the proof of `ClSoundStmt` (`CLInst.lean`): decoding of the witness region, one extraction lemma per constraint
 family (a satisfying assignment `f` of `tabInst` gives the semantic fact of the family), the invariant "the assignment at time
 `t` is the coded configuration `stepT^[t] c₀`", and the induction step.  Part 2 (`CLSound2.lean`): the initial configuration, the
-final configuration and the theorem.  Plan: `programme/private/competitor_sweeps/LEAN_K7/PROGRESS.md`.
+final configuration and the theorem.  Plan: one extraction lemma per constraint family, then the induction on time.
 -/
 import LRSpectrumFull.CLInst
 

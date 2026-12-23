@@ -7,7 +7,7 @@ push/peek/pop nodes on a path of a statement), shifts the rest by an amount fixe
 `d` cells of every stack), and grows a stack by at most `d`.  `cell_step` is the cell-by-cell form used by the tableau.
 Empty stacks: Mathlib's `pop`/`peek` of `[]` give `none`, `tail [] = []`; locality is stated with the hypothesis
 `q.depth ≤ (A k).length ∨ R k = []`, which `A k = take d (S k)`, `R k = drop d (S k)` always satisfy.
-See `programme/private/competitor_sweeps/LEAN_K5/PROGRESS.md`.
+The statement list of this module is kept with the development notes.
 -/
 import Mathlib.Computability.TuringMachine.Computable
 import Mathlib.Data.Set.Finite.List

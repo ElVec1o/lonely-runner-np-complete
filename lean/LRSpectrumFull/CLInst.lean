@@ -6,7 +6,7 @@ input stack `P :: ac ++ (witness region of B+1 cells: bits* N blank*)`, as a tab
 All finite codes (stacks, views, cell values) live in the data structure `Codes A` (lists and injections into `ℕ`), so the
 generator is a plain composition of `map`/`flatMap`/`range`/`filter` over `m`, `H` and constant tables; `Codes.ofFinite`
 supplies a (noncomputable) instance from `Finite.equivFin`, and the test at the end uses a computable one.
-Constraint families F1-F10 and the membership contract: `programme/private/competitor_sweeps/LEAN_K6/PROGRESS.md`.
+Constraint families F1-F10 and the membership contract: `ClSoundStmt` and `ClCompleteStmt` below.
 -/
 import LRSpectrumFull.CLStep
 import LRSpectrumFull.CLDefs

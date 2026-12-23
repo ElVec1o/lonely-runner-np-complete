@@ -4,7 +4,7 @@
 `NPtm L`: NP for Mathlib's multi-stack machines: a Boolean verifier on pairs `(a, w)`, `w : ℕ` a witness of
 at most `(psize a + c)^c` bits, computed by a `TM2ComputableInPolyTime` machine all of whose stack
 alphabets are finite.  `SerPT α`: the serialisation `ser (enc a)` is produced by a `PT` function (needed to
-write the input into the first stack constraints of the tableau).  See `LEAN_K4/PROGRESS.md`.
+write the input into the first stack constraints of the tableau).  The statement contract of the whole K2 track is kept with the development notes.
 -/
 import LRSpectrumFull.KarpCSP
 import LRSpectrumFull.TM2W
