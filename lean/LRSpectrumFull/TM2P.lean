@@ -3,7 +3,7 @@
 
 STATUS: pilot of Stage III; stack machine over binary trees compiles to TM2 only partially; part of the Stage III development: the final statements PT.tm2, PTime.tm2, InNP.tm2 against Mathlib's Turing.TM2ComputableInPolyTime are in TM2U.lean; Mathlib's definition is taken as the meaning of polynomial time; single-tape simulation and Karp reductions are not formalised.
 
-Machine model (decided before proving; see `programme/private/competitor_sweeps/LEAN_TM1/PROGRESS.md`).
+Machine model (decided before proving; see the design notes of the development tree).
 
 * Mathlib's `Turing.TM2`: statements `push/peek/pop/load/branch/goto/halt`, one `TM2.step` runs one
   label body.  Every stack carries the one alphabet `Sym = {P, N, b0, b1}`.
