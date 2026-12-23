@@ -22,6 +22,9 @@ date-released: 2026-12-23
 repository-code: "https://github.com/ElVec1o/lonely-runner-np-complete"
 identifiers:
   - type: doi
+    value: 10.5281/zenodo.25582620
+    description: Version 1.4.0
+  - type: doi
     value: 10.5281/zenodo.25571870
     description: Version 1.3.0
   - type: doi
