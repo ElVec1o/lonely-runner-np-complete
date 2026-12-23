@@ -1,5 +1,5 @@
 #!/bin/bash
-# Compile the 52 Lean modules, the axiom check and the full axiom audit with raw `lean`, one process at a time.
+# Compile the 73 Lean modules, the axiom check and the full axiom audit with raw `lean`, one process at a time.
 # Requires: Lean v4.30.0 (see lean/lean-toolchain) and a Mathlib v4.30.0 checkout with built oleans.
 # usage: scripts/check_lean.sh /path/to/mathlib-project   (a Lake project whose .lake/packages holds Mathlib etc.)
 # Do NOT run a bare `lake build` if memory is tight: one Lean process of this project was measured at 4 to 10 GB (single module builds up to 10.2 GB).
@@ -12,12 +12,14 @@ OUT="$ROOT/out/oleans"; mkdir -p "$OUT/LRSpectrumFull"
 LP="$OUT"; for p in "$PROJ"/.lake/packages/*; do LP="$LP:$p/.lake/build/lib/lean"; done
 export LEAN_PATH="$LP"
 cd "$ROOT/lean"
-ORDER="CxCore CxBSM CxCost CxBSM2 CxBSM3 CxBSM3b CxBSM3c CxBSM4 CxBSM4b LonelyNP LonelyNPSharp LonelyNPRegime \
-LonelyNPWide LonelyNPGap LonelyNPGap2 CxGap CxNP CxLib CxRed CxGap2 CxGap3 CxGap4 CxGap5 CxGap5b CxGap5c \
-CxGap5d CxGapExp LonelyNPCert10Data LonelyNPCoprime LonelyNPCert10 LonelyNPCnf LonelyNPNS LonelyNPNS2 \
-LonelyNPNS2c LonelyNPNS2b LonelyNPCnf2 LonelyNPCop110 LonelyNPWindow LonelyNPDP LonelyNPDP2 LonelyNPReg2 \
-LonelyNPReg2b LonelyNPFixed LonelyNPSearch2 LonelyNPHunter LonelyNPHunter2 LonelyNPHunter3 LonelyNPHunter4 \
-LonelyNPPin LonelyNPSearch LonelySpec LonelySpec2"
+ORDER="LonelyNPReg2 LonelyNPCnf LonelyNPCert10Data LonelyNP CxCore CxBSM LonelyNPWindow LonelyNPSharp \
+LonelyNPRegime LonelyNPReg2b LonelyNPPin LonelyNPDP LonelyNPCoprime TM2P CxNP CxLib CxCost CxBSM2 \
+TM2Q TM2Pb LonelyNPSearch2 LonelyNPSearch LonelyNPHunter2 LonelyNPHunter LonelyNPFixed \
+LonelyNPCert10 LonelySpec LonelyNPWide LonelyNPGap LonelyNPDP2 CxRed CxBSM3 TM2Qb LonelyNPHunter3 \
+LonelyNPCop110 LonelySpec2 LonelyNPGap2 CxGap CxBSM3b TM2R TM2S LonelyNPHunter4 LonelyNPNS2c \
+LonelyNPNS CxGap2 CxBSM3c LonelyNPNS2 CxGap3 CxBSM4 LonelyNPNS2b LonelyNPCnf2 CxGap4 CxBSM4b CxGap5 \
+CxBSM5 CxGap5b CxBSM5b CxGap5c CxBSM5c CxGap5d CxBSM5d CxGapExp CxBSM5e CxBSM6 TM2T CxBSM7 CxBSM7b \
+CxBSM8 CxBSM7c CxBSM8b CxBSM8c CxBSM9 TM2U"
 for F in $ORDER; do
   echo "== LRSpectrumFull/$F"; lean --root=. -o "$OUT/LRSpectrumFull/$F.olean" "LRSpectrumFull/$F.lean"
 done
