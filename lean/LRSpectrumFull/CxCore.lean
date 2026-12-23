@@ -7,7 +7,7 @@ IMPORTANT STATUS NOTE.  `PT` is a *syntactic stand-in for polynomial time*: an i
 on functions `D → D` of binary trees of natural numbers, with a small list of constructors, each of
 which is (on paper) a polynomial-time operation on standard binary encodings.  The statement
 "every `PT` function is computable in polynomial time on a multitape Turing machine" (soundness,
-`PT ⊆ FP`) is the routine induction over the constructors; it is **NOT formalised** here.  What the
+`PT ⊆ FP`) is the routine induction over the constructors; it is not proved in this file; the Turing-machine statement is `PT.tm2` in `TM2U.lean` (multi-stack, Mathlib's `TM2ComputableInPolyTime`).  What the
 kernel checks is membership in `PT`, the output-size metatheorem `PT.size_le` (every `PT` function
 has polynomially bounded output size, with an explicit normal form `(s + c)^c`), and the closure
 properties and library lemmas below.
@@ -166,8 +166,8 @@ def iterC (c : ℕ) (g h cnt : D → D) (x : D) : D :=
   (fun s => D.clip B (h (D.p x s)))^[min (cnt x).toNat B] (D.clip B (g x))
 
 /-- **The class `PT`**: 19 constructors, no side conditions.  Each constructor is a polynomial-time
-operation on standard encodings; that inclusion (`PT ⊆ FP` on Turing machines) is a routine
-induction that is NOT formalised in this file.  `mapP`, `sumL`, `prodL`, `joinL`, `enumL` are list
+operation on standard encodings; the corresponding Turing-machine statement is `PT.tm2` in `TM2U.lean`
+(not proved in this file).  `mapP`, `sumL`, `prodL`, `joinL`, `enumL` are list
 primitives added on purpose: each costs one line of the paper induction and saves a clip-elimination
 proof.  `iter` is the only loop. -/
 inductive PT : (D → D) → Prop

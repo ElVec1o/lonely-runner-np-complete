@@ -12,7 +12,9 @@ Main statements.
 * `initList_eq`, `haltList_eq`: Mathlib's initial and halting configurations are `cfgS l` with the
   label `lab P 0` resp. `none`, state `none`.
 * `PT.tm2`: every `PT` function `F : D → D` is `TM2ComputableInPolyTime ser ser F`.
-* `PTime.tm2`, `InNP.tm2`: the transports to encoded functions and to NP verifiers.
+* `PTime.tm2`: the transport to encoded functions.
+* `InNP.tm2`: the verifier of an `InNP` language is polynomial-time computable.  `InNP` allows arbitrary witness
+  types, so this is not claimed to be NP membership in general; see `TM2V` (`lonely_np_tm2`) for LONELY.
 -/
 import LRSpectrumFull.TM2T
 import LRSpectrumFull.CxBSM9

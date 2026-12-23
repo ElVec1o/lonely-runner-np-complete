@@ -21,9 +21,8 @@ terms of `iter` without re-proving their bodies.
 * `PT_compile_noprim`: every function of class `PT` is computed by a prim-free BSM program with
   polynomial weight.
 
-What is not done.  Nothing here mentions a Turing machine; the weights are those of `Instr.eff`.
-A Turing-machine simulation of each remaining instruction within a constant times its weight is
-not proved.
+Scope.  Nothing in this file mentions a Turing machine; the weights are those of `Instr.eff`.  The
+simulation by a multi-stack Turing machine is `TM2T` (`sim_runsW`) and the packaging is `TM2U` (`PT.tm2`).
 -/
 import LRSpectrumFull.CxBSM8c
 import LRSpectrumFull.CxBSM7c
