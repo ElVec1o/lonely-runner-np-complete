@@ -1,5 +1,5 @@
 #!/bin/bash
-# Set the release date of version 1.2.0 (run once, from any directory, on the commit that will be tagged).
+# Set the release date of the version being released (1.2.0, 1.2.1, ...; run once, from any directory, on the commit that will be tagged).
 # No argument. The date is today's UTC date (`date -u +%F`), so that it is never in the future for GitHub or Zenodo.
 # Steps: replace every "<date to be filled at release>" in README.md and RESULTS.md; set date-released in CITATION.cff
 # and delete its RELEASE comment line; regenerate SHA256SUMS; verify it with shasum -a 256 -c.

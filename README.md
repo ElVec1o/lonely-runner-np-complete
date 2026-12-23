@@ -1,6 +1,6 @@
 # Deciding loneliness is NP-complete: papers, Lean 4 sources and exact checks
 
-Author: Vico Bonfioli (GitHub: ElVec1o). Version 1.2.0 (2026-12-22). Earlier versions: 1.0.0 and 1.0.1 (both 2026-12-22).
+Author: Vico Bonfioli (GitHub: ElVec1o). Version 1.2.1 (<date to be filled at release>). Earlier versions: 1.0.0, 1.0.1 and 1.2.0 (all 2026-12-22).
 Not peer reviewed; no human referee has read these papers. Licence: code Apache-2.0, papers and text CC-BY-4.0 (see `LICENSE.md`).
 
 ## What this archive is
@@ -115,6 +115,7 @@ human referee; only the parts listed in `RESULTS.md` have been machine-checked.
 - Concept DOI (all versions): https://doi.org/10.5281/zenodo.25525017
 - 1.0.0: https://doi.org/10.5281/zenodo.25525018
 - 1.0.1: https://doi.org/10.5281/zenodo.25526944
-- 1.2.0 (this release, 2026-12-22 UTC): version DOI 10.5281/zenodo.25546805. (An intermediate state numbered 1.1.0 was not archived; its content is in 1.2.0.)
+- 1.2.0 (2026-12-22 UTC): version DOI 10.5281/zenodo.25546805. (An intermediate state numbered 1.1.0 was not archived; its content is in 1.2.0.)
+- 1.2.1 (this release, <date to be filled at release>): corrections only; the version DOI is assigned by Zenodo at deposit and is listed under the concept DOI. Changes: the credit and framing of the spectrum statements of Paper B and of `RESULTS.md` were corrected. The values 5/33 (six speeds, {1,5,6,11,16,17}), 3/23 (seven speeds, {1,2,3,4,5,7,18}), 5/37, 9/65 and the classifications of the sets with ML < 1/n for n = 4,...,7 are in print (Jain-Kravitz, Cordella, Yi-Gill-Kim-Bu, Fan-Sun); in this archive the exhaustive windows (as computed data, including n = 8), the exact Lean certification of the two values and the denominator lemma in its uniform form are ours, and no priority is claimed. No theorem, Lean file or check program was changed. See "Corrections in v1.2.1" in `RESULTS.md` and `build-record/CHANGES.txt`.
 
 See `CITATION.cff`. No priority claim is made.

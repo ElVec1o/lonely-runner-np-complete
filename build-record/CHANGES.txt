@@ -45,3 +45,4 @@ Version 1.2.0 (the v1.0.0 and v1.0.1 records above are kept unchanged):
    checks/README.md, checks/per_state_theorem/nsk.rs and checks/coprime_shifts_review/basem_check.py were corrected; no code logic
    was changed. scripts/set_release_date.sh (no argument) fills the release date (UTC) and regenerates SHA256SUMS.
    README.md now lists the 37 Lean files with their line counts. The Lean files were not touched.
+7. Version 1.2.1 (corrections only, no code or Lean change): Paper B (paper/long-B.tex, long-B.pdf), RESULTS.md (rows SV-1 to SV-4, DL-2, DL-3, NOT CLAIMED, new section "Corrections in v1.2.1"), README.md, CITATION.cff and .zenodo.json (version 1.2.1), PROVENANCE.md (one sentence on the sources read), scripts/set_release_date.sh (comment only). Reason: the values 5/33 and 3/23 and the n<=7 classifications are in print (Jain-Kravitz, Cordella, Yi-Gill-Kim-Bu, Fan-Sun); the credit wording was corrected.
