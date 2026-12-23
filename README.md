@@ -100,7 +100,7 @@ this project was measured at 4 to 10 GB (single module builds up to 10.2 GB); do
 2. Run the audit from `lean/`: `lake env lean LRSpectrumFull/AxiomAudit.lean`. The file takes every theorem declared in each of 52
    modules and asks the kernel for its axioms; it fails to compile if any theorem depends on an axiom other than `propext`,
    `Classical.choice`, `Quot.sound` (in particular on `sorryAx` or a `native_decide` axiom). The recorded run covers 52 modules and
-   3,692 theorem constants (kernel constants declared as theorems in the 52 modules, including auxiliary and generated theorems; about 1,250 of them are written as `theorem` or `lemma` in the sources) (to be re-confirmed at release). Negative control: a scratch theorem proved by `sorry` and one proved by
+   3,692 theorem constants (kernel constants declared as theorems in the 52 modules, including auxiliary and generated theorems; about 1,250 of them are written as `theorem` or `lemma` in the sources). Negative control: a scratch theorem proved by `sorry` and one proved by
    `native_decide` are rejected.
 3. No file contains `sorry`, none declares an axiom, `native_decide` appears only in comments and docstrings, never in code.
 
@@ -109,7 +109,7 @@ reductions at the level of the predicate "some real t has distance at least delt
 function algebra `PT` that stands in for polynomial time, polynomial-time maps. The soundness of `PT` on Turing machines and Karp's
 theorem are not formalised. Everything else is a paper proof reviewed by a second AI run with exact code, or a finite computation.
 
-The Lean files of version 1.2.0 were built module by module in the development project; the standalone compilation of the
+The Lean files of versions 1.2.0 and 1.2.1 were built module by module in the development project; the standalone compilation of the
 archive layout was not repeated (the import lines were checked by reading them). The Lean files of 1.0.0 and 1.0.1 are in
 `lean/LRSpectrumFull/` as development copies; compared with the copies of 1.0.1 only the import lines differ.
 
@@ -132,6 +132,6 @@ human referee; only the parts listed in `RESULTS.md` have been machine-checked.
 - 1.0.0: https://doi.org/10.5281/zenodo.25525018
 - 1.0.1: https://doi.org/10.5281/zenodo.25526944
 - 1.2.0 (2026-12-22 UTC): version DOI 10.5281/zenodo.25546805. (An intermediate state numbered 1.1.0 was not archived; its content is in 1.2.0.)
-- 1.2.1 (this release, 2026-12-23): corrections only; the version DOI is assigned by Zenodo at deposit and is listed under the concept DOI. Changes: the credit and framing of the spectrum statements of Paper B and of `RESULTS.md` were corrected. The values 5/33 (six speeds, {1,5,6,11,16,17}), 3/23 (seven speeds, {1,2,3,4,5,7,18}), 5/37, 9/65 and the classifications of the sets with ML < 1/n for n = 4,...,7 are in print (Jain-Kravitz, Cordella, Yi-Gill-Kim-Bu, Fan-Sun); in this archive the exhaustive windows (as computed data, including n = 8), the exact Lean certification of the two values and the denominator lemma in its uniform form are ours, and no priority is claimed. No theorem of 1.2.0 and no check program was changed. Further, sixteen Lean files finished after the 1.2.0 assembly are added (the existence of the fixed data for every rational c>1, the certificate row 1/10 with its pairwise coprime corollary, the tree-corrected existence bound with the discrete correctness of the dyadic search, a cost semantics and a stack machine for the function algebra PT); the audit file now covers 52 modules and 3,692 theorem constants; the function algebra remains a stand-in, Turing-machine soundness is not formalised. See "Corrections in v1.2.1" in `RESULTS.md` and `build-record/CHANGES.txt`.
+- 1.2.1 (this release, 2026-12-23): corrections and the fold-in of further Lean files; the version DOI is assigned by Zenodo at deposit and is listed under the concept DOI. Changes: the credit and framing of the spectrum statements of Paper B and of `RESULTS.md` were corrected. The values 5/33 (six speeds, {1,5,6,11,16,17}), 3/23 (seven speeds, {1,2,3,4,5,7,18}), 5/37, 9/65 and the classifications of the sets with ML < 1/n for n = 4,...,7 are in print (Jain-Kravitz, Cordella, Yi-Gill-Kim-Bu, Fan-Sun); in this archive the exhaustive windows (as computed data, including n = 8), the exact Lean certification of the two values and the denominator lemma in its uniform form are ours, and no priority is claimed. No theorem of 1.2.0 and no check program was changed. Further, sixteen Lean files finished after the 1.2.0 assembly are added (the existence of the fixed data for every rational c>1, the certificate row 1/10 with its pairwise coprime corollary, the tree-corrected existence bound with the discrete correctness of the dyadic search, a cost semantics and a stack machine for the function algebra PT); the audit file now covers 52 modules and 3,692 theorem constants; the function algebra remains a stand-in, Turing-machine soundness is not formalised. See "Corrections in v1.2.1" in `RESULTS.md` and `build-record/CHANGES.txt`.
 
 See `CITATION.cff`. No priority claim is made.
