@@ -73,3 +73,17 @@ import LRSpectrumFull.TM2S
 import LRSpectrumFull.TM2T
 import LRSpectrumFull.TM2U
 import LRSpectrumFull.TM2V
+import LRSpectrumFull.TM2W
+import LRSpectrumFull.KarpSS
+import LRSpectrumFull.KarpX1
+import LRSpectrumFull.KarpCSP
+import LRSpectrumFull.CLDefs
+import LRSpectrumFull.CLStep
+import LRSpectrumFull.CLInst
+import LRSpectrumFull.CLInst2
+import LRSpectrumFull.CLSound
+import LRSpectrumFull.CLSound2
+import LRSpectrumFull.CLComplete
+import LRSpectrumFull.CLComplete2
+import LRSpectrumFull.CLPTime
+import LRSpectrumFull.NPComplete

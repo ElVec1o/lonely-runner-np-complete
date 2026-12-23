@@ -72,6 +72,20 @@ import LRSpectrumFull.TM2S
 import LRSpectrumFull.TM2T
 import LRSpectrumFull.TM2U
 import LRSpectrumFull.TM2V
+import LRSpectrumFull.TM2W
+import LRSpectrumFull.KarpSS
+import LRSpectrumFull.KarpX1
+import LRSpectrumFull.KarpCSP
+import LRSpectrumFull.CLDefs
+import LRSpectrumFull.CLStep
+import LRSpectrumFull.CLInst
+import LRSpectrumFull.CLInst2
+import LRSpectrumFull.CLSound
+import LRSpectrumFull.CLSound2
+import LRSpectrumFull.CLComplete
+import LRSpectrumFull.CLComplete2
+import LRSpectrumFull.CLPTime
+import LRSpectrumFull.NPComplete
 
 /-!
 # Axiom audit of the Lonely Runner / NP-hardness development
@@ -111,6 +125,6 @@ def auditModule (m : Name) : CoreM String := do
 end AxiomAudit
 
 #eval show CoreM Unit from do
-  let mods : List Name := [`LRSpectrumFull.LonelyNP, `LRSpectrumFull.LonelyNPSharp, `LRSpectrumFull.LonelyNPRegime, `LRSpectrumFull.LonelyNPWide, `LRSpectrumFull.LonelyNPGap, `LRSpectrumFull.LonelyNPGap2, `LRSpectrumFull.LonelyNPWindow, `LRSpectrumFull.LonelyNPPin, `LRSpectrumFull.LonelySpec, `LRSpectrumFull.LonelyNPDP, `LRSpectrumFull.LonelyNPDP2, `LRSpectrumFull.LonelyNPCoprime, `LRSpectrumFull.LonelyNPNS, `LRSpectrumFull.LonelyNPNS2, `LRSpectrumFull.LonelyNPNS2b, `LRSpectrumFull.LonelyNPNS2c, `LRSpectrumFull.LonelyNPSearch, `LRSpectrumFull.LonelyNPSearch2, `LRSpectrumFull.LonelyNPReg2, `LRSpectrumFull.LonelyNPReg2b, `LRSpectrumFull.LonelyNPCnf, `LRSpectrumFull.LonelyNPCnf2, `LRSpectrumFull.CxCore, `LRSpectrumFull.CxNP, `LRSpectrumFull.CxLib, `LRSpectrumFull.CxRed, `LRSpectrumFull.CxGap, `LRSpectrumFull.CxGap2, `LRSpectrumFull.CxGap3, `LRSpectrumFull.CxGap4, `LRSpectrumFull.CxGap5, `LRSpectrumFull.CxGap5b, `LRSpectrumFull.CxGap5c, `LRSpectrumFull.CxGap5d, `LRSpectrumFull.LonelySpec2, `LRSpectrumFull.CxGapExp, `LRSpectrumFull.LonelyNPFixed, `LRSpectrumFull.LonelyNPCert10Data, `LRSpectrumFull.LonelyNPCert10, `LRSpectrumFull.LonelyNPCop110, `LRSpectrumFull.LonelyNPHunter, `LRSpectrumFull.LonelyNPHunter2, `LRSpectrumFull.LonelyNPHunter3, `LRSpectrumFull.LonelyNPHunter4, `LRSpectrumFull.CxCost, `LRSpectrumFull.CxBSM, `LRSpectrumFull.CxBSM2, `LRSpectrumFull.CxBSM3, `LRSpectrumFull.CxBSM3b, `LRSpectrumFull.CxBSM3c, `LRSpectrumFull.CxBSM4, `LRSpectrumFull.CxBSM4b, `LRSpectrumFull.CxBSM5, `LRSpectrumFull.CxBSM5b, `LRSpectrumFull.CxBSM5c, `LRSpectrumFull.CxBSM5d, `LRSpectrumFull.CxBSM5e, `LRSpectrumFull.CxBSM6, `LRSpectrumFull.CxBSM7, `LRSpectrumFull.CxBSM7b, `LRSpectrumFull.CxBSM7c, `LRSpectrumFull.CxBSM8, `LRSpectrumFull.CxBSM8b, `LRSpectrumFull.CxBSM8c, `LRSpectrumFull.CxBSM9, `LRSpectrumFull.TM2P, `LRSpectrumFull.TM2Pb, `LRSpectrumFull.TM2Q, `LRSpectrumFull.TM2Qb, `LRSpectrumFull.TM2R, `LRSpectrumFull.TM2S, `LRSpectrumFull.TM2T, `LRSpectrumFull.TM2U, `LRSpectrumFull.TM2V]
+  let mods : List Name := [`LRSpectrumFull.LonelyNP, `LRSpectrumFull.LonelyNPSharp, `LRSpectrumFull.LonelyNPRegime, `LRSpectrumFull.LonelyNPWide, `LRSpectrumFull.LonelyNPGap, `LRSpectrumFull.LonelyNPGap2, `LRSpectrumFull.LonelyNPWindow, `LRSpectrumFull.LonelyNPPin, `LRSpectrumFull.LonelySpec, `LRSpectrumFull.LonelyNPDP, `LRSpectrumFull.LonelyNPDP2, `LRSpectrumFull.LonelyNPCoprime, `LRSpectrumFull.LonelyNPNS, `LRSpectrumFull.LonelyNPNS2, `LRSpectrumFull.LonelyNPNS2b, `LRSpectrumFull.LonelyNPNS2c, `LRSpectrumFull.LonelyNPSearch, `LRSpectrumFull.LonelyNPSearch2, `LRSpectrumFull.LonelyNPReg2, `LRSpectrumFull.LonelyNPReg2b, `LRSpectrumFull.LonelyNPCnf, `LRSpectrumFull.LonelyNPCnf2, `LRSpectrumFull.CxCore, `LRSpectrumFull.CxNP, `LRSpectrumFull.CxLib, `LRSpectrumFull.CxRed, `LRSpectrumFull.CxGap, `LRSpectrumFull.CxGap2, `LRSpectrumFull.CxGap3, `LRSpectrumFull.CxGap4, `LRSpectrumFull.CxGap5, `LRSpectrumFull.CxGap5b, `LRSpectrumFull.CxGap5c, `LRSpectrumFull.CxGap5d, `LRSpectrumFull.LonelySpec2, `LRSpectrumFull.CxGapExp, `LRSpectrumFull.LonelyNPFixed, `LRSpectrumFull.LonelyNPCert10Data, `LRSpectrumFull.LonelyNPCert10, `LRSpectrumFull.LonelyNPCop110, `LRSpectrumFull.LonelyNPHunter, `LRSpectrumFull.LonelyNPHunter2, `LRSpectrumFull.LonelyNPHunter3, `LRSpectrumFull.LonelyNPHunter4, `LRSpectrumFull.CxCost, `LRSpectrumFull.CxBSM, `LRSpectrumFull.CxBSM2, `LRSpectrumFull.CxBSM3, `LRSpectrumFull.CxBSM3b, `LRSpectrumFull.CxBSM3c, `LRSpectrumFull.CxBSM4, `LRSpectrumFull.CxBSM4b, `LRSpectrumFull.CxBSM5, `LRSpectrumFull.CxBSM5b, `LRSpectrumFull.CxBSM5c, `LRSpectrumFull.CxBSM5d, `LRSpectrumFull.CxBSM5e, `LRSpectrumFull.CxBSM6, `LRSpectrumFull.CxBSM7, `LRSpectrumFull.CxBSM7b, `LRSpectrumFull.CxBSM7c, `LRSpectrumFull.CxBSM8, `LRSpectrumFull.CxBSM8b, `LRSpectrumFull.CxBSM8c, `LRSpectrumFull.CxBSM9, `LRSpectrumFull.TM2P, `LRSpectrumFull.TM2Pb, `LRSpectrumFull.TM2Q, `LRSpectrumFull.TM2Qb, `LRSpectrumFull.TM2R, `LRSpectrumFull.TM2S, `LRSpectrumFull.TM2T, `LRSpectrumFull.TM2U, `LRSpectrumFull.TM2V, `LRSpectrumFull.TM2W, `LRSpectrumFull.KarpSS, `LRSpectrumFull.KarpX1, `LRSpectrumFull.KarpCSP, `LRSpectrumFull.CLDefs, `LRSpectrumFull.CLStep, `LRSpectrumFull.CLInst, `LRSpectrumFull.CLInst2, `LRSpectrumFull.CLSound, `LRSpectrumFull.CLSound2, `LRSpectrumFull.CLComplete, `LRSpectrumFull.CLComplete2, `LRSpectrumFull.CLPTime, `LRSpectrumFull.NPComplete]
   for m in mods do
     IO.println (← AxiomAudit.auditModule m)

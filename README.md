@@ -1,6 +1,6 @@
 # Deciding loneliness is NP-complete: papers, Lean 4 sources and exact checks
 
-Author: Vico Bonfioli (GitHub: ElVec1o). Version 1.3.0 (2026-12-23). Earlier versions: 1.0.0, 1.0.1 and 1.2.0 (all 2026-12-22) and 1.2.1 (2026-12-23).
+Author: Vico Bonfioli (GitHub: ElVec1o). Version 1.4.0 (2026-12-23). Earlier versions: 1.0.0, 1.0.1 and 1.2.0 (all 2026-12-22) and 1.2.1 and 1.3.0 (both 2026-12-23).
 Not peer reviewed; no human referee has read these papers. Licence: code Apache-2.0, papers and text CC-BY-4.0 (see `LICENSE.md`).
 
 ## What this archive is
@@ -11,7 +11,7 @@ computational complexity of deciding ML(V) >= delta with binary speeds, the Lean
 the Rust programs and logs of exact computational checks, and two index files. Nothing here bears on the truth of the
 conjecture. The long papers are archived long versions; short papers will follow as separate repositories.
 
-- Paper A (`paper/long-A.pdf`, 71 pages): NP-completeness for every fixed rational delta in (0,1/2), also strict and for
+- Paper A (`paper/long-A.pdf`, 74 pages): NP-completeness for every fixed rational delta in (0,1/2), also strict and for
   thresholds 1/ceil(|V|^gamma); DP-completeness of the exact value; inapproximability; gaps in (1/4,1/2); pairwise coprime
   speeds; a Pi_2-hardness result for all starting positions modulo a result of Haviv and Regev. The hardness is weak: a
   pseudo-polynomial algorithm exists.
@@ -21,20 +21,29 @@ conjecture. The long papers are archived long versions; short papers will follow
 ## Structure
 
 - `paper/` : `long-A.tex`, `long-A.pdf`, `long-B.tex`, `long-B.pdf`; `archive/paper_v1.0.1.pdf` is the paper of version 1.0.1.
-- `lean/` : the Lean 4 project. `lean/LRSpectrumFull/` holds 75 files (74 modules and `AxiomAudit.lean`), `lean/LRSpectrumFull.lean`
+- `lean/` : the Lean 4 project. `lean/LRSpectrumFull/` holds 89 files (88 modules and `AxiomAudit.lean`), `lean/LRSpectrumFull.lean`
   imports all of them, `CheckAxioms.lean` is the `#print axioms` file of version 1.0.x, `lakefile.toml`, `lean-toolchain`
-  (Lean v4.30.0) and `lake-manifest.json` (Mathlib v4.30.0). The Lean files are byte-identical to the files of the development tree (in 1.3.0 two comment passages of `CxCore.lean` were corrected, see the citation chain below); three comment lines
-  (`LonelyNPPin.lean` lines 623 and 1073, `CxRed.lean` line 662) are historic comments naming internal review runs; code unchanged.
+  (Lean v4.30.0) and `lake-manifest.json` (Mathlib v4.30.0). The Lean files are byte-identical to the files of the development tree (in 1.3.0 two comment passages of `CxCore.lean` were corrected, see the citation chain below); seven comment lines
+  (`LonelyNPPin.lean` lines 623 and 1073, `CxRed.lean` line 662, `CLDefs.lean` line 7, `CLStep.lean` line 10, `CLInst.lean` line 9, `CLSound.lean` line 7) are historic comments naming internal review runs or planning notes; code unchanged.
 - `checks/` : Rust sources of the exact checks and small logs; `checks/README.md` says what each program checks.
 - `RESULTS.md` : one row per numbered statement of the two papers with its hypotheses, status, imports, location and related work.
   `PROVENANCE.md` : how the results were produced and checked, run by run, what was not run, and what was not read.
 - `build-record/` : logs of the clean checks of 1.0.0 and 1.0.1 and `CHANGES.txt`. `scripts/check_lean.sh`, `scripts/set_release_date.sh` (release bookkeeping), `SHA256SUMS`.
 
-## The 75 Lean files (`lean/LRSpectrumFull/`, line counts by `wc -l`)
+## The 89 Lean files (`lean/LRSpectrumFull/`, line counts by `wc -l`)
 
 | File | Lines |
 |---|---|
-| `AxiomAudit.lean` | 116 |
+| `AxiomAudit.lean` | 130 |
+| `CLComplete.lean` | 198 |
+| `CLComplete2.lean` | 243 |
+| `CLDefs.lean` | 179 |
+| `CLInst.lean` | 322 |
+| `CLInst2.lean` | 97 |
+| `CLPTime.lean` | 320 |
+| `CLSound.lean` | 331 |
+| `CLSound2.lean` | 226 |
+| `CLStep.lean` | 427 |
 | `CxBSM.lean` | 368 |
 | `CxBSM2.lean` | 345 |
 | `CxBSM3.lean` | 321 |
@@ -69,6 +78,9 @@ conjecture. The long papers are archived long versions; short papers will follow
 | `CxLib.lean` | 249 |
 | `CxNP.lean` | 429 |
 | `CxRed.lean` | 713 |
+| `KarpCSP.lean` | 653 |
+| `KarpSS.lean` | 163 |
+| `KarpX1.lean` | 275 |
 | `LonelyNP.lean` | 2149 |
 | `LonelyNPCert10.lean` | 283 |
 | `LonelyNPCert10Data.lean` | 835 |
@@ -100,6 +112,7 @@ conjecture. The long papers are archived long versions; short papers will follow
 | `LonelyNPWindow.lean` | 306 |
 | `LonelySpec.lean` | 435 |
 | `LonelySpec2.lean` | 214 |
+| `NPComplete.lean` | 219 |
 | `TM2P.lean` | 219 |
 | `TM2Pb.lean` | 159 |
 | `TM2Q.lean` | 372 |
@@ -109,7 +122,8 @@ conjecture. The long papers are archived long versions; short papers will follow
 | `TM2T.lean` | 190 |
 | `TM2U.lean` | 116 |
 | `TM2V.lean` | 42 |
-| total (75 files) | 31838 |
+| `TM2W.lean` | 116 |
+| total (89 files) | 35621 |
 
 ## Checking the Lean files and the audit
 
@@ -119,18 +133,18 @@ this project was measured at 4 to 10 GB (single module builds up to 10.2 GB); do
 1. Build the modules one after the other, in dependency order, for instance `cd lean && lake build LRSpectrumFull.LonelyNP`, then
    the next module, and so on, or with an existing Mathlib project `PROJ` run `scripts/check_lean.sh PROJ` (raw `lean`, one
    process at a time, in dependency order).
-2. Run the audit from `lean/`: `lake env lean LRSpectrumFull/AxiomAudit.lean`. The file takes every theorem declared in each of 74
+2. Run the audit from `lean/`: `lake env lean LRSpectrumFull/AxiomAudit.lean`. The file takes every theorem declared in each of 88
    modules and asks the kernel for its axioms; it fails to compile if any theorem depends on an axiom other than `propext`,
-   `Classical.choice`, `Quot.sound` (in particular on `sorryAx` or a `native_decide` axiom). The recorded run covers 74 modules and
-   4,616 theorem constants (kernel constants declared as theorems in the 74 modules, including auxiliary and generated theorems; about 1,250 of them are written as `theorem` or `lemma` in the sources). Negative control: a scratch theorem proved by `sorry` and one proved by
+   `Classical.choice`, `Quot.sound` (in particular on `sorryAx` or a `native_decide` axiom). The recorded run covers 88 modules and
+   5,215 theorem constants (kernel constants declared as theorems in the 88 modules, including auxiliary and generated theorems; 1,743 of them are written as `theorem` or `lemma` at the start of a line in the sources). Negative control: a scratch theorem proved by `sorry` and one proved by
    `native_decide` are rejected.
 3. No file contains `sorry`, none declares an axiom, `native_decide` appears only in comments and docstrings, never in code.
 
 What Lean checks, and what it does not, is stated in the Lean sections of the papers and in `RESULTS.md`. In short: the correctness of the
 reductions at the level of the predicate "some real t has distance at least delta from the integers for every speed", and, in an explicit
-function algebra `PT` that stands in for polynomial time, polynomial-time maps. Since 1.3.0 the stack machine BSM into which `PT` compiles is simulated by a pc-indexed multi-stack machine of Mathlib's `Turing.TM2` (five stacks over a four-letter alphabet, input and output on one stack). Every function `F` in `PT` is computed in polynomial time by such a machine in the sense of Mathlib's `Turing.TM2ComputableInPolyTime` (theorem `PT.tm2`; the input is the binary serialisation `ser` of the tree, the polynomial bounds the number of Mathlib TM2 steps until the machine halts with exactly the output; a run of BSM weight W costs at most 11 W + 1 steps). Consequently every map proved to be in `PTime`, including the reductions, is polynomial-time computable in Mathlib's sense on the binary encodings (`ser` composed with `enc`) of its arguments (`PTime.tm2`), and the verifier `checkLonely` is polynomial-time computable in that sense with witness bound (s+3)^3, hence LONELY is in NP in this model (`LonelyCx.lonely_np_tm2`). Mathlib's definition is taken as the meaning of polynomial time; the polynomial is existential (degree and constants are not stated). Only the direction from `PT` to multi-stack machines is proved. Not formalised: the simulation of multi-stack machines by single-tape machines; Karp's theorem and the NP-hardness of PARTITION and 3-SAT (cited); the converse direction; the generic `InNP` of `CxNP` allows arbitrary witness types and is not claimed to mean NP in general (`InNP.tm2` is not used for the membership of LONELY in NP). Everything else is a paper proof reviewed by a second AI run with exact code, or a finite computation.
+function algebra `PT` that stands in for polynomial time, polynomial-time maps. Since 1.3.0 the stack machine BSM into which `PT` compiles is simulated by a pc-indexed multi-stack machine of Mathlib's `Turing.TM2` (five stacks over a four-letter alphabet, input and output on one stack). Every function `F` in `PT` is computed in polynomial time by such a machine in the sense of Mathlib's `Turing.TM2ComputableInPolyTime` (theorem `PT.tm2`; the input is the binary serialisation `ser` of the tree, the polynomial bounds the number of Mathlib TM2 steps until the machine halts with exactly the output; a run of BSM weight W costs at most 11 W + 1 steps). Consequently every map proved to be in `PTime`, including the reductions, is polynomial-time computable in Mathlib's sense on the binary encodings (`ser` composed with `enc`) of its arguments (`PTime.tm2`), and the verifier `checkLonely` is polynomial-time computable in that sense with witness bound (s+3)^3, hence LONELY is in NP in this model (`LonelyCx.lonely_np_tm2`). Mathlib's definition is taken as the meaning of polynomial time; the polynomial is existential (degree and constants are not stated). Only the direction from `PT` to multi-stack machines is proved. Since 1.4.0 the chain from the machine class to LONELY is formalised as well. LONELY is NP-complete relative to the class `NPtm` of languages with a verifier that is polynomial-time on Mathlib's multi-stack Turing machines (finite alphabets, polynomial witness length): membership (`lonely_npTm`) and hardness for every language of a type with a polynomial-time serialisation (`lonely_np_complete`) are machine-checked, the hardness reduction being the composition tableau -> TCSP -> EXACT-ONE -> SUBSET-SUM -> PARTITION -> LONELY (`CLStep` to `CLPTime`, `KarpCSP`, `KarpX1`, `KarpSS`, `CxRed`); the same holds for LONELY with a fixed threshold at every rational delta in (0,1/2) (`lonelyδ_np_complete`); for languages of lists of bits and of naturals the statement needs no side condition (`lonely_np_complete_bool`, `lonely_np_complete_nat`). `NPtm` is NP on Mathlib's multi-stack machines with finite alphabets: a Boolean verifier on pairs (input, witness number) computed by a `TM2ComputableInPolyTime` machine, witnesses of at most `(psize a + c)^c` bits; the side condition `SerPT` says that the serialisation of the instances is produced by a `PT` function; the instances are binary trees serialised over four letters. Nothing is cited for the chain from `NPtm` to LONELY beyond Mathlib's definitions. The class `InNPD` of `TM2W` (every binary tree is a legal witness; `lonely_inNPD`, `InNPD.tm2`, `InNPD.of_red`) replaces the generic `InNP`, whose witness type is arbitrary and which is not claimed to mean NP in general. Not claimed: single-tape machines (the simulation of multi-stack machines by single-tape machines is not formalised), independence of the encoding, strong NP-hardness (LONELY has a pseudo-polynomial decider), the converse direction (every function computable in polynomial time in Mathlib's sense lies in `PT`), the textbook equality NPtm = NP. The reduction is non-uniform in the machine: Lean proves that a reduction exists for every `NPtm` language and does not extract it as a program from the verifier. `InNPD.tm2` does not record that the work-stack alphabets are finite; the finite-alphabet machine form is stated for `NPtm` (`lonely_np_complete_tm`). Everything else is a paper proof reviewed by a second AI run with exact code, or a finite computation.
 
-The Lean files of versions 1.2.0, 1.2.1 and 1.3.0 were built module by module in the development project; the standalone compilation of the
+The Lean files of versions 1.2.0, 1.2.1, 1.3.0 and 1.4.0 were built module by module in the development project; the standalone compilation of the
 archive layout was not repeated (the import lines were checked by reading them). The Lean files of 1.0.0 and 1.0.1 are in
 `lean/LRSpectrumFull/` as development copies; compared with the copies of 1.0.1 only the import lines differ.
 
@@ -154,6 +168,7 @@ human referee; only the parts listed in `RESULTS.md` have been machine-checked.
 - 1.0.1: https://doi.org/10.5281/zenodo.25526944
 - 1.2.0 (2026-12-22 UTC): version DOI 10.5281/zenodo.25546805. (An intermediate state numbered 1.1.0 was not archived; its content is in 1.2.0.)
 - 1.2.1 (2026-12-23): version DOI 10.5281/zenodo.25549988; corrections and the fold-in of further Lean files. Changes: the credit and framing of the spectrum statements of Paper B and of `RESULTS.md` were corrected. The values 5/33 (six speeds, {1,5,6,11,16,17}), 3/23 (seven speeds, {1,2,3,4,5,7,18}), 5/37, 9/65 and the classifications of the sets with ML < 1/n for n = 4,...,7 are in print (Jain-Kravitz, Cordella, Yi-Gill-Kim-Bu, Fan-Sun); in this archive the exhaustive windows (as computed data, including n = 8), the exact Lean certification of the two values and the denominator lemma in its uniform form are ours, and no priority is claimed. No theorem of 1.2.0 and no check program was changed. Further, sixteen Lean files finished after the 1.2.0 assembly are added (the existence of the fixed data for every rational c>1, the certificate row 1/10 with its pairwise coprime corollary, the tree-corrected existence bound with the discrete correctness of the dyadic search, a cost semantics and a stack machine for the function algebra PT); the audit file now covers 52 modules and 3,692 theorem constants; the function algebra is a stand-in at that version. See "Corrections in v1.2.1" in `RESULTS.md` and `build-record/CHANGES.txt`.
-- 1.3.0 (this release, 2026-12-23): version DOI 10.5281/zenodo.25571870. Changes: twenty-two Lean files finished after the 1.2.1 assembly are added (CxBSM5 to CxBSM9: bit programs for the five arithmetic instructions of the stack machine BSM and the compiler of all of the function algebra `PT` without weighted arithmetic instructions; TM2P to TM2V: a pc-indexed multi-stack machine in Mathlib's `Turing.TM2` that simulates BSM with at most 11 W + 1 steps for a run of weight W; every function in `PT` and every `PTime` function is polynomial-time computable on a multi-stack machine in Mathlib's `TM2ComputableInPolyTime` sense on the binary encodings of its arguments; the verifier of LONELY is, with witness bound (s+3)^3, so LONELY is in NP in this model); the audit file now covers 74 modules and 4,616 theorem constants (75 files, 31,838 lines). Mathlib's definition is taken as the meaning of polynomial time and the polynomial is existential. Not formalised: the simulation of multi-stack machines by single-tape machines, Karp's theorem and the hardness of PARTITION in Lean, the converse direction, the equality with the textbook classes P and NP in general. No theorem or check program of 1.2.1 was changed. Correction of comments in a file of earlier versions: the header and one docstring of `CxCore.lean` in versions 1.0.x to 1.2.1 state that the Turing-machine statement for PT is not formalised; in 1.3.0 these two passages point to `PT.tm2` (`TM2U.lean`). Only comments changed; the line count of the file (975) and every declaration are unchanged. See "Changes in v1.3.0" in `RESULTS.md` and `build-record/CHANGES.txt`.
+- 1.3.0 (2026-12-23): version DOI 10.5281/zenodo.25571870. Changes: twenty-two Lean files finished after the 1.2.1 assembly are added (CxBSM5 to CxBSM9: bit programs for the five arithmetic instructions of the stack machine BSM and the compiler of all of the function algebra `PT` without weighted arithmetic instructions; TM2P to TM2V: a pc-indexed multi-stack machine in Mathlib's `Turing.TM2` that simulates BSM with at most 11 W + 1 steps for a run of weight W; every function in `PT` and every `PTime` function is polynomial-time computable on a multi-stack machine in Mathlib's `TM2ComputableInPolyTime` sense on the binary encodings of its arguments; the verifier of LONELY is, with witness bound (s+3)^3, so LONELY is in NP in this model); the audit file now covers 74 modules and 4,616 theorem constants (75 files, 31,838 lines). Mathlib's definition is taken as the meaning of polynomial time and the polynomial is existential. Not formalised: the simulation of multi-stack machines by single-tape machines, Karp's theorem and the hardness of PARTITION in Lean, the converse direction, the equality with the textbook classes P and NP in general (the statement on Karp's theorem and the hardness of PARTITION was superseded in 1.4.0, see below). No theorem or check program of 1.2.1 was changed. Correction of comments in a file of earlier versions: the header and one docstring of `CxCore.lean` in versions 1.0.x to 1.2.1 state that the Turing-machine statement for PT is not formalised; in 1.3.0 these two passages point to `PT.tm2` (`TM2U.lean`). Only comments changed; the line count of the file (975) and every declaration are unchanged. See "Changes in v1.3.0" in `RESULTS.md` and `build-record/CHANGES.txt`.
+- 1.4.0 (this release, 2026-12-23): the version DOI is assigned by Zenodo at deposit and is listed under the concept DOI. Changes: fourteen Lean files finished after the 1.3.0 assembly are added (`TM2W`: the class `InNPD` with tree witnesses and `lonely_inNPD`; `KarpSS`, `KarpX1`, `KarpCSP`: the reductions SUBSET-SUM to PARTITION, EXACT-ONE to SUBSET-SUM, TCSP to EXACT-ONE and 3-SAT to TCSP, each polynomial time in the function algebra `PT`, with the composites to LONELY; `CLDefs`, `CLStep`, `CLInst`, `CLInst2`, `CLSound`, `CLSound2`, `CLComplete`, `CLComplete2`, `CLPTime`: the class `NPtm`, the locality of a step of a Mathlib `TM2` machine, the tableau instance of a verifier machine with its soundness, completeness and polynomial-time generator; `NPComplete`: membership of LONELY in `NPtm` and the hardness and completeness theorems); the audit file now covers 88 modules and 5,215 theorem constants (89 files, 35,621 lines; the 14 added files have 3,769 lines). LONELY is NP-complete relative to the class `NPtm` of languages with a verifier that is polynomial-time on Mathlib's multi-stack Turing machines (finite alphabets, polynomial witness length), for every language of a type with a polynomial-time serialisation; the same holds for LONELY with a fixed threshold at every rational delta in (0,1/2). Not claimed: single-tape machines, independence of the encoding, strong NP-hardness, the converse direction, the textbook equality NPtm = NP, and no priority. The 74 modules of 1.3.0 are byte-identical to their 1.3.0 copies; no theorem or check program of earlier versions was changed. Corrections: the date column of three rows of `RESULTS.md` (NP-1T4 to NP-1T6) carried an unfilled date placeholder in 1.3.0 (the date is 2026-12-23); the figure "about 1,250" for the number of declarations written as `theorem` or `lemma` could not be reproduced and is replaced by the count 1,743 (89 files). See "Changes in v1.4.0" in `RESULTS.md` and `build-record/CHANGES.txt`.
 
 See `CITATION.cff`. No priority claim is made.

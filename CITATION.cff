@@ -8,13 +8,15 @@ abstract: >-
   DP-completeness of the exact value, inapproximability within every constant and within n^(1/2-epsilon), pairwise
   coprime speeds. Paper B: thresholds at the scale of the Lonely Runner Conjecture, search, pinned instances and windows.
   The correctness of the reductions is machine-checked in Lean 4 at the level of the predicate "some time is good";
-  the rest is a paper proof tested by exact computations. Not peer reviewed.
+  since version 1.4.0 Lean also contains the chain from a class NPtm of languages with polynomial-time verifiers on
+  Mathlib's multi-stack Turing machines to the loneliness problem; the rest is a paper proof tested by exact
+  computations. Not peer reviewed.
 authors:
   - family-names: Bonfioli
     given-names: Vico
     alias: ElVec1o
 license: CC-BY-4.0
-version: 1.3.0
+version: 1.4.0
 doi: 10.5281/zenodo.25525017
 date-released: 2026-12-23
 repository-code: "https://github.com/ElVec1o/lonely-runner-np-complete"
