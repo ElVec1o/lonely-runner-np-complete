@@ -24,7 +24,7 @@ conjecture. The long papers are archived long versions; short papers will follow
 - `lean/` : the Lean 4 project. `lean/LRSpectrumFull/` holds 74 files (73 modules and `AxiomAudit.lean`), `lean/LRSpectrumFull.lean`
   imports all of them, `CheckAxioms.lean` is the `#print axioms` file of version 1.0.x, `lakefile.toml`, `lean-toolchain`
   (Lean v4.30.0) and `lake-manifest.json` (Mathlib v4.30.0). The Lean files are byte-identical to the files of the development tree; four comment lines
-  (`LonelyNPPin.lean` lines 623 and 1073, `CxRed.lean` line 662, `TM2P.lean` line 7) are historic comments naming internal review runs or an internal working note; code unchanged.
+  (`LonelyNPPin.lean` lines 623 and 1073, `CxRed.lean` line 662, `TM2P.lean` line 6) are historic comments naming internal review runs or an internal working note; code unchanged.
 - `checks/` : Rust sources of the exact checks and small logs; `checks/README.md` says what each program checks.
 - `RESULTS.md` : one row per numbered statement of the two papers with its hypotheses, status, imports, location and related work.
   `PROVENANCE.md` : how the results were produced and checked, run by run, what was not run, and what was not read.
@@ -100,15 +100,15 @@ conjecture. The long papers are archived long versions; short papers will follow
 | `LonelyNPWindow.lean` | 306 |
 | `LonelySpec.lean` | 435 |
 | `LonelySpec2.lean` | 214 |
-| `TM2P.lean` | 220 |
-| `TM2Pb.lean` | 160 |
+| `TM2P.lean` | 219 |
+| `TM2Pb.lean` | 159 |
 | `TM2Q.lean` | 372 |
 | `TM2Qb.lean` | 169 |
 | `TM2R.lean` | 261 |
 | `TM2S.lean` | 242 |
 | `TM2T.lean` | 190 |
 | `TM2U.lean` | 114 |
-| total (74 files) | 31796 |
+| total (74 files) | 31794 |
 
 ## Checking the Lean files and the audit
 
@@ -159,6 +159,6 @@ human referee; only the parts listed in `RESULTS.md` have been machine-checked.
 - 1.0.1: https://doi.org/10.5281/zenodo.25526944
 - 1.2.0 (2026-12-22 UTC): version DOI 10.5281/zenodo.25546805. (An intermediate state numbered 1.1.0 was not archived; its content is in 1.2.0.)
 - 1.2.1 (2026-12-23): version DOI 10.5281/zenodo.25549988; corrections and the fold-in of further Lean files. Changes: the credit and framing of the spectrum statements of Paper B and of `RESULTS.md` were corrected. The values 5/33 (six speeds, {1,5,6,11,16,17}), 3/23 (seven speeds, {1,2,3,4,5,7,18}), 5/37, 9/65 and the classifications of the sets with ML < 1/n for n = 4,...,7 are in print (Jain-Kravitz, Cordella, Yi-Gill-Kim-Bu, Fan-Sun); in this archive the exhaustive windows (as computed data, including n = 8), the exact Lean certification of the two values and the denominator lemma in its uniform form are ours, and no priority is claimed. No theorem of 1.2.0 and no check program was changed. Further, sixteen Lean files finished after the 1.2.0 assembly are added (the existence of the fixed data for every rational c>1, the certificate row 1/10 with its pairwise coprime corollary, the tree-corrected existence bound with the discrete correctness of the dyadic search, a cost semantics and a stack machine for the function algebra PT); the audit file now covers 52 modules and 3,692 theorem constants; the function algebra remains a stand-in, Turing-machine soundness is not formalised. See "Corrections in v1.2.1" in `RESULTS.md` and `build-record/CHANGES.txt`.
-- 1.3.0 (this release, <date to be filled at release>): the version DOI is assigned by Zenodo at deposit and is listed under the concept DOI. Changes: twenty-one Lean files finished after the 1.2.1 assembly are added (CxBSM5 to CxBSM9: bit programs for the five arithmetic instructions of the stack machine BSM and the compiler of all of the function algebra `PT` without weighted arithmetic instructions; TM2P to TM2U: a pc-indexed multi-stack machine in Mathlib's `Turing.TM2` that simulates BSM with at most 11 W + 1 steps for a run of weight W, and the statements that every `PT` function, every `PTime` function and the verifier of every `InNP` language is `TM2ComputableInPolyTime`, relative to Mathlib's definition as the meaning of polynomial time); the audit file now covers 73 modules and 4,614 theorem constants (74 files, 31,796 lines). Not formalised: the simulation of multi-stack machines by single-tape machines, Karp's theorem and the hardness of PARTITION in Lean, the converse direction, the equality with the textbook classes P and NP. No theorem or check program of 1.2.1 was changed. See "Changes in v1.3.0" in `RESULTS.md` and `build-record/CHANGES.txt`.
+- 1.3.0 (this release, <date to be filled at release>): the version DOI is assigned by Zenodo at deposit and is listed under the concept DOI. Changes: twenty-one Lean files finished after the 1.2.1 assembly are added (CxBSM5 to CxBSM9: bit programs for the five arithmetic instructions of the stack machine BSM and the compiler of all of the function algebra `PT` without weighted arithmetic instructions; TM2P to TM2U: a pc-indexed multi-stack machine in Mathlib's `Turing.TM2` that simulates BSM with at most 11 W + 1 steps for a run of weight W, and the statements that every `PT` function, every `PTime` function and the verifier of every `InNP` language is `TM2ComputableInPolyTime`, relative to Mathlib's definition as the meaning of polynomial time); the audit file now covers 73 modules and 4,614 theorem constants (74 files, 31,794 lines). Not formalised: the simulation of multi-stack machines by single-tape machines, Karp's theorem and the hardness of PARTITION in Lean, the converse direction, the equality with the textbook classes P and NP. No theorem or check program of 1.2.1 was changed. See "Changes in v1.3.0" in `RESULTS.md` and `build-record/CHANGES.txt`.
 
 See `CITATION.cff`. No priority claim is made.

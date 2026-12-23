@@ -1,8 +1,7 @@
 /-
 # TM2 pilot, part 1: the serialisation, the move routine, the one-step lemmas (Stage III pilot)
 
-STATUS: pilot of Stage III; stack machine over binary trees compiles to TM2 only partially;
-Turing-machine soundness of PT NOT yet formalised.
+STATUS: pilot of Stage III; stack machine over binary trees compiles to TM2 only partially; part of the Stage III development: the final statements PT.tm2, PTime.tm2, InNP.tm2 against Mathlib's Turing.TM2ComputableInPolyTime are in TM2U.lean; Mathlib's definition is taken as the meaning of polynomial time; single-tape simulation and Karp reductions are not formalised.
 
 Machine model (decided before proving; see `programme/private/competitor_sweeps/LEAN_TM1/PROGRESS.md`).
 

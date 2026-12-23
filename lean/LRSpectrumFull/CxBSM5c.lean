@@ -2,7 +2,7 @@
 # BSM bit programs, part 3: the arithmetic meaning of the ripple-carry loop (pure number theory)
 (Stage II-b, block 1)
 
-STATUS: stack machine over binary trees; not Turing machines; Turing-machine soundness not formalised.
+STATUS: stack machine over binary trees (not itself a Turing machine); its simulation by a multi-stack Turing machine is TM2T/TM2U.
 
 Imports `CxBSM5b`.  No machine statements in this file: only the arithmetic of the abstract state
 `(a, c, acc, b)` of `nxS`.

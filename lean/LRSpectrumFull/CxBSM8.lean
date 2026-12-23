@@ -1,7 +1,7 @@
 /-
 # BSM bit programs for division, part 1: the arithmetic of long division (Stage II-b, block 2)
 
-STATUS: stack machine over binary trees; not Turing machines; Turing-machine soundness not formalised.
+STATUS: stack machine over binary trees (not itself a Turing machine); its simulation by a multi-stack Turing machine is TM2T/TM2U.
 
 Imports `CxBSM7b` (and so the bit-reversal `brevAcc` of `CxBSM5`).
 

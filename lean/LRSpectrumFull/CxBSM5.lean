@@ -2,7 +2,7 @@
 # BSM bit programs, part 1: branching on a bit, a generic loop lemma, the bit-reversal loop
 (Stage II-b, block 1)
 
-STATUS: stack machine over binary trees; not Turing machines; Turing-machine soundness not formalised.
+STATUS: stack machine over binary trees (not itself a Turing machine); its simulation by a multi-stack Turing machine is TM2T/TM2U.
 
 Imports `CxBSM4b` (machine, loop combinators, compiler).
 

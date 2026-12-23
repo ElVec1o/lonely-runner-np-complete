@@ -1,7 +1,7 @@
 /-
 # BSM: the compiler without weighted arithmetic, for ALL constructors (Stage II-b, block 2, part 4)
 
-STATUS: stack machine over binary trees; not Turing machines; Turing-machine soundness not formalised.
+STATUS: stack machine over binary trees (not itself a Turing machine); its simulation by a multi-stack Turing machine is TM2T/TM2U.
 
 Imports `CxBSM8c` (`divProg`), `CxBSM7c` (`szProg`), `CxBSM7b` (`mulProg`), `CxBSM7` (the expansion
 `Rep.ex`), `CxBSM4b` (the compiler `compile'` of all 19 constructors of `Code`), `CxBSM6` (`addProg`,

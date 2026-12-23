@@ -1,7 +1,7 @@
 /-
 # TM2 routine library, part 2: move, drop, dup as counted fragments (Stage III block 1)
 
-STATUS: Stage III block 1; Turing-machine soundness of PT NOT yet formalised.
+STATUS: Stage III block 1; part of the Stage III development: the final statements PT.tm2, PTime.tm2, InNP.tm2 against Mathlib's Turing.TM2ComputableInPolyTime are in TM2U.lean; Mathlib's definition is taken as the meaning of polynomial time; single-tape simulation and Karp reductions are not formalised.
 
 Built from the generic `readFrag` / `unloadFrag` of `TM2Q`:
 

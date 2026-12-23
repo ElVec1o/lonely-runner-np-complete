@@ -1,7 +1,7 @@
 /-
 # BSM: expanding the weighted arithmetic primitives inside ANY program (Stage II-b, block 2, part 1)
 
-STATUS: stack machine over binary trees; not Turing machines; Turing-machine soundness not formalised.
+STATUS: stack machine over binary trees (not itself a Turing machine); its simulation by a multi-stack Turing machine is TM2T/TM2U.
 
 Imports `CxBSM6` (machine, loops, compiler with `add`/`sub` bit programs, `noArith`).
 

@@ -1,7 +1,7 @@
 /-
 # TM2 routine library, part 4: the eight light BSM instructions (Stage III block 3)
 
-STATUS: Stage III block 3; Turing-machine soundness of PT NOT yet formalised.
+STATUS: Stage III block 3; part of the Stage III development: the final statements PT.tm2, PTime.tm2, InNP.tm2 against Mathlib's Turing.TM2ComputableInPolyTime are in TM2U.lean; Mathlib's definition is taken as the meaning of polynomial time; single-tape simulation and Karp reductions are not formalised.
 
 Over the five stacks `Fin 5`, alphabet `Sym`, local state `Option Sym`.  `lightStmt tg i` is the statement a
 pc-indexed machine installs at ONE label for the light instruction `i`; `tg : ℤ → Λ` sends a pc offset `o`

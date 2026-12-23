@@ -1,7 +1,7 @@
 /-
 # BSM bit programs for multiplication (Stage II-b, block 2, part 2)
 
-STATUS: stack machine over binary trees; not Turing machines; Turing-machine soundness not formalised.
+STATUS: stack machine over binary trees (not itself a Turing machine); its simulation by a multi-stack Turing machine is TM2T/TM2U.
 
 Imports `CxBSM7` (expansion of primitives, `Rep`) and so `CxBSM6`, `CxBSM5*` (`addProg`, `loopZ_run`).
 

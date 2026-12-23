@@ -1,7 +1,7 @@
 /-
 # TM2 routine library, part 1: counted fragments, sequencing, read and unload (Stage III block 1)
 
-STATUS: Stage III block 1; Turing-machine soundness of PT NOT yet formalised.
+STATUS: Stage III block 1; part of the Stage III development: the final statements PT.tm2, PTime.tm2, InNP.tm2 against Mathlib's Turing.TM2ComputableInPolyTime are in TM2U.lean; Mathlib's definition is taken as the meaning of polynomial time; single-tape simulation and Karp reductions are not formalised.
 
 A *fragment* is a label graph over Mathlib's `TM2.Stmt` (one alphabet `Sym` on every stack, local
 state `Option Sym`) whose body is parametrised by an embedding of its labels into a larger machine and

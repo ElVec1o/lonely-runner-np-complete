@@ -2,7 +2,7 @@
 # BSM bit programs, part 6: the compiler with `add` and `sub` replaced by bit programs
 (Stage II-b, block 1)
 
-STATUS: stack machine over binary trees; not Turing machines; Turing-machine soundness not formalised.
+STATUS: stack machine over binary trees (not itself a Turing machine); its simulation by a multi-stack Turing machine is TM2T/TM2U.
 
 Imports `CxBSM5e` (and through it the machine, the loop combinators and `compile'`).
 

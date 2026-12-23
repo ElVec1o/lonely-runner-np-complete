@@ -2,7 +2,7 @@
 # BSM bit programs, part 5: truncated subtraction `subProg`
 (Stage II-b, block 1)
 
-STATUS: stack machine over binary trees; not Turing machines; Turing-machine soundness not formalised.
+STATUS: stack machine over binary trees (not itself a Turing machine); its simulation by a multi-stack Turing machine is TM2T/TM2U.
 
 Imports `CxBSM5d`.
 

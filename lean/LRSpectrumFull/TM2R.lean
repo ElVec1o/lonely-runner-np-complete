@@ -1,7 +1,7 @@
 /-
 # TM2 routine library, part 3: the generic data fragment for `roll k`, `dup k`, `drop` (Stage III block 2)
 
-STATUS: Stage III block 2; Turing-machine soundness of PT NOT yet formalised.
+STATUS: Stage III block 2; part of the Stage III development: the final statements PT.tm2, PTime.tm2, InNP.tm2 against Mathlib's Turing.TM2ComputableInPolyTime are in TM2U.lean; Mathlib's definition is taken as the meaning of polynomial time; single-tape simulation and Karp reductions are not formalised.
 
 Five stacks `Fin 5`: stack 0 holds the BSM stack serialised as `serL S` (top value first), stacks 1, 2, 3
 are scratch, stack 4 is the counter.  The canonical configuration `cfgS X` has `X` on stack 0 and all
