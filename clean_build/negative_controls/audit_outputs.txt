@@ -1,0 +1,8 @@
+== NegAuditBoth (exit 1)
+NegAuditBoth.lean:28:0: error: AXIOM AUDIT FAILED: negS depends on sorryAx
+== NegAuditS (exit 1)
+NegAuditS.lean:27:0: error: AXIOM AUDIT FAILED: negS depends on sorryAx
+== NegAuditN (exit 1)
+NegAuditN.lean:27:0: error: AXIOM AUDIT FAILED: negN depends on negN._native.native_decide.ax_1_1
+== NegAuditMissing (exit 1)
+NegAuditMissing.lean:27:0: error: module NegTypo is not imported

@@ -1,0 +1,7 @@
+NegSorry 0
+NegND 0
+NegAuditBoth 1
+NegAuditS 1
+NegAuditN 1
+NegAuditMissing 1
+NEGDONE
