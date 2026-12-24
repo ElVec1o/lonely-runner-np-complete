@@ -16,7 +16,7 @@ authors:
     given-names: Vico
     alias: ElVec1o
 license: CC-BY-4.0
-version: 1.4.1
+version: 1.4.2
 doi: 10.5281/zenodo.25525017
 date-released: 2026-12-24
 repository-code: "https://github.com/ElVec1o/lonely-runner-np-complete"
@@ -42,3 +42,12 @@ identifiers:
   - type: doi
     value: 10.5281/zenodo.25525018
     description: Version 1.0.0
+references:
+  - type: article
+    title: "Polynomial-time soundness, NP membership and NP-hardness for the lonely runner problem in Lean 4, relative to NP on Mathlib's multi-stack Turing machines (finite alphabets)"
+    authors:
+      - family-names: Bonfioli
+        given-names: Vico
+    doi: 10.5281/zenodo.25599222
+    repository-code: "https://github.com/ElVec1o/lonely-runner-lean-formalisation"
+    notes: "Companion paper P6 about the Lean formalisation of the chain; not peer reviewed; concept DOI, version 1.0.0 is 10.5281/zenodo.25599223."
