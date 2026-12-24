@@ -74,7 +74,7 @@ Further counts from the appendix of Paper A: one exact decider was validated aga
 | Pinning lemma and pinned theorem | pinning for 4 <= a <= 150 and 4 <= a <= 60; 256 clause sets at three variables in two runs, 800 and 400 random formulas at four variables, no mismatch; controls fail |
 | Units-in-a-short-segment lemma | 215,760 exact cases, no violation |
 | Section on the window | from 3000 to 120,000 exact cases per statement, no failure; controls fail |
-| Dilated-anchor corollary and remark | 30,109 barrier instances, 0 violations; tightness of {1,...,a-1,a+1,2a} computed for 4 <= a <= 72 |
+| Dilated-anchor corollary and remark | 30,109 barrier instances, 0 violations; tightness of {1,...,a-1,a+1,2a} computed for 4 <= a <= 72 (the criterion "tight iff 6 | a, for every a >= 2" is Theorem V of A1, checked in Lean there: theoremV_tight_iff, in the Lean sources of doi 10.5281/zenodo.24531012, not in this archive) |
 | Type I alternative, pairwise-estimator limit, degree-three remark | arithmetic on 7002 sets; 4912 pair measures; 97,584 accepted halving runs, no failure |
 | Spectrum windows | ML on all primitive sets in the windows of the spectrum table (6.55 * 10^7 sets, n = 3,...,8); 5/33 and 3/23 by two deciders; denominator bound, 0 violations; controls fail |
 
