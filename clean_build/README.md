@@ -15,6 +15,7 @@ theorem, a `native_decide` theorem, a misspelled module) are rejected by the aud
 - Mathlib and its dependencies were not rebuilt; their oleans were built locally from the stated revisions and are trusted.
 - The Lean toolchain and kernel are trusted.
 - The `lake build` / `lake env lean` route of the README, manifest resolution from scratch and the upstream Mathlib cache were not exercised.
+  (Added in 1.4.4: a `lake build` route was exercised on GitHub CI for the 88 modules, on sources of the development project that are byte-identical to these; see `CI_RECORD.md`. This record of the clean-copy run itself is unchanged.)
 - The run was made by the author on the author's machine; it is not independent.
 - The commands of `scripts/check_lean.sh` were run one by one, not the script file itself. Same command lines and order; the
   differences are the olean output directory (`<WORK>/out` instead of `out/oleans`) and that each module ran in its own

@@ -10,15 +10,15 @@ abstract: >-
   The correctness of the reductions is machine-checked in Lean 4 at the level of the predicate "some time is good";
   since version 1.4.0 Lean also contains the chain from a class NPtm of languages with polynomial-time verifiers on
   Mathlib's multi-stack Turing machines to the loneliness problem; the rest is a paper proof tested by exact
-  computations. Not peer reviewed.
+  computations. Since 1.4.4 the folder clean_build/ also records a rebuild of the 88 Lean modules on GitHub CI (CI_RECORD.md). Not peer reviewed.
 authors:
   - family-names: Bonfioli
     given-names: Vico
     alias: ElVec1o
 license: CC-BY-4.0
-version: 1.4.3
+version: 1.4.4
 doi: 10.5281/zenodo.25525017
-date-released: 2026-12-24
+date-released: 2027-01-01
 repository-code: "https://github.com/ElVec1o/lonely-runner-np-complete"
 identifiers:
   - type: doi
